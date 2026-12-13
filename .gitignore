@@ -1,0 +1,25 @@
+# Datasets are never committed (licences). See README for download steps.
+data/
+*.flac
+*.tar
+*.tar.gz
+*.npy
+*.npz
+
+# Model weights (versioned by name, distributed separately)
+models/
+*.pt
+*.pth
+*.joblib
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Local
+.env
+.claude/settings.local.json

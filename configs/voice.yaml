@@ -1,0 +1,88 @@
+# Pehchaan voice module (pehchaan-voice-0.1): every tunable value lives here.
+model_version: pehchaan-voice-0.1
+seed: 42
+
+paths:
+  # Datasets live OUTSIDE the repo (licences, size, OneDrive sync). Override with env PEHCHAAN_DATA.
+  data_root: C:/Users/kasha/pehchaan-data
+  asvspoof5: raw/asvspoof5          # relative to data_root
+  lums_urdu: raw/lums_urdu
+  work: work                        # extracted audio, caches, manifest
+  results: results                  # relative to repo root: metrics, figures, experiment log
+  models: models                    # relative to repo root (git-ignored weights)
+
+audio:
+  sample_rate: 16000
+  window_s: 4.0                     # training window and inference window
+  hop_s: 2.0                        # inference hop
+  target_rms_dbfs: -23.0            # RMS loudness normalisation target
+  trim_top_db: 40.0                 # silence below (peak - top_db) at the edges is trimmed
+  trim_frame_ms: 25
+  min_duration_s: 0.5               # shorter clips (after trim) are rejected
+
+subset:
+  # Target sizes from the plan. The sampler takes what has been downloaded and records the real counts.
+  train: 20000
+  dev: 5000
+  eval: 10000
+  urdu: 4000
+  balance_train: false              # sprint: too few real clips in the downloaded prefix to balance; weighted loss instead
+
+augment:
+  enabled: true
+  copies_per_clip: 1                # one augmented copy per training clip (offline)
+  codecs: [opus, amr, mp3]          # skipped (and logged) if the local ffmpeg lacks the encoder
+  p_codec: 0.5
+  p_narrowband: 0.3                 # 8 kHz down/up
+  p_noise: 0.4
+  snr_db: [5, 30]
+  p_reverb: 0.2
+  p_gain: 0.5
+  gain_db: [-6, 6]
+  p_speed: 0.2
+  speed: [0.95, 1.05]
+
+models:
+  lfcc_rf:
+    n_lfcc: 20
+    n_filters: 20
+    n_fft: 512
+    win_ms: 20
+    hop_ms: 10
+    n_estimators: 300
+    max_depth: null
+  aasist:
+    epochs: 30
+    batch_size: 24
+    lr: 1.0e-4
+    weight_decay: 1.0e-4
+    patience: 5
+    max_minutes: 8                # wall-clock training budget (sprint); logged as stop reason
+  xlsr:
+    hf_name: facebook/wav2vec2-xls-r-300m
+    freeze_frontend: true           # 8 GB GPU: front end frozen, back end trained. Reported as such.
+    epochs: 15
+    batch_size: 16
+    lr: 1.0e-4
+    lr_frontend: 1.0e-6
+    weight_decay: 1.0e-4
+    patience: 5
+    max_minutes: 10
+
+bands:
+  # Calibrated probability that the speech is synthetic -> band.
+  # PLACEHOLDER thresholds until aligned with the face module's contract.
+  high: 0.70                        # >= high  -> signs_consistent_with_ai_generation
+  low: 0.30                         # <  low   -> no_signs_detected ; between -> inconclusive
+
+evaluation:
+  # ASVspoof 5 eval attacks that are adversarial (Wang et al., arXiv:2408.08739, Table 2).
+  adversarial_attacks: [A18, A20, A23, A27, A30, A31, A32]
+  phone_codecs: [C08, C09, C10]     # opus_nb, amr_nb, speex_nb (8 kHz)
+  whatsapp_codecs: [C01]            # opus_wb
+  ci_level: 0.95
+
+api:
+  max_upload_mb: 25
+  max_duration_s: 600
+  allowed_ext: [.wav, .mp3, .ogg, .opus, .m4a, .flac]
