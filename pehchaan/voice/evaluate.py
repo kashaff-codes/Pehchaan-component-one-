@@ -162,9 +162,11 @@ def figures(all_r: dict):
         a2.plot(_det_axis(fpr), _det_axis(1 - tpr), label=f"{NICE[m]} (EER {R['eval_all']['eer']:.3f})")
     a1.plot([0, 1], [0, 1], "k:", lw=0.8); a1.set_xlabel("False positive rate (real called fake)"); a1.set_ylabel("True positive rate")
     a1.set_title("ROC, ASVspoof 5 eval subset"); a1.legend(fontsize=8)
-    ticks = [0.01, 0.02, 0.05, 0.1, 0.2, 0.4]
-    a2.set_xticks(_det_axis(np.array(ticks))); a2.set_xticklabels([f"{t:.0%}" for t in ticks])
-    a2.set_yticks(_det_axis(np.array(ticks))); a2.set_yticklabels([f"{t:.0%}" for t in ticks])
+    ticks = [0.001, 0.01, 0.05, 0.2, 0.5]
+    lims = _det_axis(np.array([0.0005, 0.7]))
+    for setl, sett, setlab in ((a2.set_xlim, a2.set_xticks, a2.set_xticklabels), (a2.set_ylim, a2.set_yticks, a2.set_yticklabels)):
+        setl(*lims); sett(_det_axis(np.array(ticks))); setlab([f"{t:.1%}" if t < 0.01 else f"{t:.0%}" for t in ticks])
+    a2.grid(alpha=0.3)
     a2.set_xlabel("False positive rate"); a2.set_ylabel("False negative rate"); a2.set_title("DET"); a2.legend(fontsize=8)
     fig.tight_layout(); fig.savefig(fd / "roc_det_eval.png", dpi=150); plt.close(fig)
 
