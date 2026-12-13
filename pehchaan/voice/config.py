@@ -34,6 +34,12 @@ def load(path: str | None = None) -> Cfg:
     p["work"] = str(data_root / p["work"])
     p["results"] = str(REPO_ROOT / p["results"])
     p["models"] = str(REPO_ROOT / p["models"])
+    if os.environ.get("PEHCHAAN_QUICK"):
+        # smoke-test mode (e.g. a quick Colab check): tiny subsets, one short epoch per network
+        cfg["subset"].update(train=2000, dev=800, eval=1500, urdu=600)
+        for m in ("aasist", "xlsr"):
+            cfg["models"][m].update(epochs=1, max_minutes=1.5)
+        cfg["models"]["lfcc_rf"]["n_estimators"] = min(cfg["models"]["lfcc_rf"].get("n_estimators", 300), 100)
     return cfg
 
 
