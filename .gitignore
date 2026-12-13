@@ -7,7 +7,7 @@ data/
 *.npz
 
 # Model weights (versioned by name, distributed separately)
-models/
+/models/
 *.pt
 *.pth
 *.joblib
