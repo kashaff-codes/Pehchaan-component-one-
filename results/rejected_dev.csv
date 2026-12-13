@@ -1,0 +1,4 @@
+speaker,file,gender,codec,codec_q,codec_seed,attack_tag,attack,key,tmp,label,split,dataset,language,licence,path,generator,sha256,raw_duration_s,trimmed_duration_s,raw_rms_db,lead_sil_s,trail_sil_s,error,rejected
+D_3606,D_0000162457,F,-,-,-,AC1,A11,spoof,-,1,dev,asvspoof5,en,ODC-By-1.0,C:\Users\kasha\pehchaan-data\work\asvspoof5\D_0000162457.flac,A11,,,,,,,too_short,True
+D_0323,D_0000207733,F,-,-,-,AC3,A11,spoof,-,1,dev,asvspoof5,en,ODC-By-1.0,C:\Users\kasha\pehchaan-data\work\asvspoof5\D_0000207733.flac,A11,,,,,,,too_short,True
+D_0003,D_0000052312,F,-,-,-,-,bonafide,bonafide,-,0,dev,asvspoof5,en,ODC-By-1.0,C:\Users\kasha\pehchaan-data\work\asvspoof5\D_0000052312.flac,bonafide,,,,,,,too_short,True

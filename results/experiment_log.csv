@@ -1,0 +1,4 @@
+timestamp,model,settings,n_train,epochs,dev_eer,dev_f1,train_time_s,frontend
+2026-12-13T17:28:27,lfcc_rf,"{""n_lfcc"": 20, ""n_filters"": 20, ""n_fft"": 512, ""win_ms"": 20, ""hop_ms"": 10, ""n_estimators"": 300, ""max_depth"": null}",16102,,0.15655442470243225,0.8936518771331059,46.3,LFCC
+2026-12-13T17:47:38,aasist,"{""epochs"": 30, ""batch_size"": 12, ""lr"": 0.0001, ""weight_decay"": 0.0001, ""patience"": 5, ""max_minutes"": 8, ""stopped"": ""time_budget""}",16102,2,0.30864056120982114,0.7763443977388028,546.7,sinc
+2026-12-13T18:02:57,xlsr,"{""hf_name"": ""facebook/wav2vec2-xls-r-300m"", ""freeze_frontend"": true, ""epochs"": 15, ""batch_size"": 12, ""lr"": 0.0001, ""lr_frontend"": 1e-06, ""weight_decay"": 0.0001, ""patience"": 5, ""max_minutes"": 10, ""stopped"": ""time_budget""}",16102,3,0.009934218848829852,0.9935249935249935,650.7,XLS-R frozen

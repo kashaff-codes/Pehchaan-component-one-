@@ -1,0 +1,17 @@
+file,path,speaker,generator,label,dataset,language,licence,split,attack,codec,attack_tag,gender,key,sha256,raw_duration_s,trimmed_duration_s,raw_rms_db,lead_sil_s,trail_sil_s,error,rejected
+275,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_09\275.wav,Speaker_09,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+38,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_15\38.wav,Speaker_15,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+306,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_01\306.wav,Speaker_01,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+39,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_01\39.wav,Speaker_01,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+138,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_15\138.wav,Speaker_15,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+114,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_01\114.wav,Speaker_01,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+299,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_01\299.wav,Speaker_01,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+39,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_09\39.wav,Speaker_09,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+273,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_15\273.wav,Speaker_15,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+262,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_09\262.wav,Speaker_09,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+13,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_01\13.wav,Speaker_01,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+339,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_01\339.wav,Speaker_01,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+329,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_15\329.wav,Speaker_15,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+116,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_01\116.wav,Speaker_01,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+448,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_05\448.wav,Speaker_05,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True
+314,C:\Users\kasha\pehchaan-data\raw\lums_urdu\Spoofed_Tacotron\Speaker_16\314.wav,Speaker_16,tacotron,1,lums_urdu,ur,CC-BY-NC-4.0 (non-commercial),urdu_test,tacotron,-,-,unknown,spoof,,,,,,,too_short,True

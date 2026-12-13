@@ -1,0 +1,8 @@
+{
+  "codecs_available": [
+    "opus",
+    "amr",
+    "mp3"
+  ],
+  "n": 8051
+}
