@@ -1,0 +1,27 @@
+{
+  "modality": "audio",
+  "score": 1.0,
+  "label": "signs_consistent_with_ai_generation",
+  "statement": "Signs consistent with AI generation were detected. This is a screening result, not proof.",
+  "sha256": "5e8e18303d17ddfd82ec2599f52f9984675a0feaf3f9e45f2fc34f72f63ddf3c",
+  "model_version": "pehchaan-voice-0.1",
+  "timestamp": "2026-12-13T23:05:56+05:00",
+  "duration_s": 6.67,
+  "segments": [
+    {
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "score": 1.0
+    },
+    {
+      "start_s": 2.0,
+      "end_s": 6.0,
+      "score": 0.9999
+    },
+    {
+      "start_s": 2.58,
+      "end_s": 6.58,
+      "score": 1.0
+    }
+  ]
+}
