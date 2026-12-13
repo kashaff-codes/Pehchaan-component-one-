@@ -37,8 +37,11 @@ def test_silence_trimmed_and_loudness_normalised():
     x = audio.decode(_wav_bytes(_tone(lead=1.0, trail=1.0)))
     c = audio.clean(x)
     assert len(c) < len(x) - 1.5 * 16000
-    rms_db = 20 * np.log10(np.sqrt(np.mean(c ** 2)))
-    assert abs(rms_db - (-23.0)) < 1.0
+    db = lambda v: 20 * np.log10(np.sqrt(np.mean(v ** 2)))
+    # loudness is normalised on the whole clip, then silence is trimmed (same order in training and the API),
+    # so the trimmed clip is at -23 dBFS or slightly louder, never quieter
+    assert abs(db(audio.rms_normalise(x, -23.0)) - (-23.0)) < 0.5
+    assert -23.5 < db(c) < -18.0
 
 
 def test_windows_cover_recording():
