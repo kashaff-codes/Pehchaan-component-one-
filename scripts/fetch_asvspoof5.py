@@ -50,12 +50,15 @@ def main():
     ap.add_argument("--dest", required=True)
     ap.add_argument("--files", nargs="+", required=True)
     ap.add_argument("--workers", type=int, default=16)
+    ap.add_argument("--max-mb", type=float, default=None, help="only fetch the first N MB of each archive (usable prefix)")
     args = ap.parse_args()
     dest = Path(args.dest)
     jobs, state = [], {}
     for f in args.files:
         p = dest / f
         size = total_size(f)
+        if args.max_mb:
+            size = min(size, int(args.max_mb * 1e6))
         have = p.stat().st_size if p.exists() else 0
         state[f] = {"path": p, "next": have, "pending": {}, "lock": threading.Lock(), "size": size}
         for a in range(have, size, CHUNK):

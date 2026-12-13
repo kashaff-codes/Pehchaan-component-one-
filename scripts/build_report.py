@@ -1,0 +1,403 @@
+"""Build the CCP report (HTML -> PDF via headless Edge) from results files only.
+
+Every number and every data-dependent sentence is computed from results/results.json,
+results/experiment_log.csv and results/manifest.csv. Narrative sections follow the project plan.
+
+    python scripts/build_report.py            # writes results/Pehchaan_Voice_CCP_Report.html (+ .pdf)
+"""
+from __future__ import annotations
+
+import base64
+import html
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+import os
+RD = Path(os.environ.get("PEHCHAAN_RESULTS", ROOT / "results"))
+NICE = {"lfcc_rf": "LFCC + Random Forest", "aasist": "AASIST", "xlsr": "XLS-R + AASIST"}
+COLAB = "https://colab.research.google.com/github/kashaff-codes/Pehchaan-component-one-/blob/main/notebooks/Pehchaan_Voice_CCP.ipynb"
+ADV = ["A18", "A20", "A23", "A27", "A30", "A31", "A32"]
+ATTACK_DESC = {  # Wang et al., arXiv:2408.08739, Table 2
+    "A17": "TTS: ZMM-TTS", "A18": "A17 + Malafide (adversarial)", "A19": "TTS: MaryTTS",
+    "A20": "A12 + Malafide (adversarial)", "A21": "TTS: ToucanTTS + BigVGAN", "A22": "TTS: ToucanTTS variant",
+    "A23": "A09 + Malafide (adversarial)", "A24": "VC: ASR-based", "A25": "VC: DiffVC",
+    "A26": "VC: ASR-based + genuine noise", "A27": "A26 + Malacopula (adversarial)", "A28": "TTS: YourTTS",
+    "A29": "TTS: XTTS", "A30": "A18 + Malafide + Malacopula (adversarial)", "A31": "A22 + Malacopula (adversarial)",
+    "A32": "A25 + Malacopula (adversarial)"}
+CODEC_DESC = {"-": "no codec", "C01": "Opus wideband (WhatsApp-type)", "C02": "AMR wideband", "C03": "Speex wideband",
+              "C04": "EnCodec (neural)", "C05": "MP3", "C06": "M4A/AAC", "C07": "MP3 + EnCodec",
+              "C08": "Opus narrowband 8 kHz", "C09": "AMR narrowband 8 kHz", "C10": "Speex narrowband 8 kHz",
+              "C11": "device/channel (Bluetooth, cable)"}
+
+
+def pct(v):
+    return "n/a" if v is None or v != v else f"{100 * v:.1f}%"
+
+
+def num(v, d=3):
+    return "n/a" if v is None or v != v else f"{v:.{d}f}"
+
+
+def esc(s):
+    return html.escape(str(s))
+
+
+def table(headers, rows, cls=""):
+    h = "".join(f"<th>{esc(x)}</th>" for x in headers)
+    b = "".join("<tr>" + "".join(f"<td>{x}</td>" for x in r) + "</tr>" for r in rows)
+    return f'<table class="{cls}"><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table>'
+
+
+def img(name, caption, width="100%"):
+    p = RD / "figures" / name
+    if not p.exists():
+        return ""
+    b64 = base64.b64encode(p.read_bytes()).decode()
+    return f'<figure><img src="data:image/png;base64,{b64}" style="width:{width}"><figcaption>{esc(caption)}</figcaption></figure>'
+
+
+def main():
+    res = json.loads((RD / "results.json").read_text())
+    man = pd.read_csv(RD / "manifest.csv", dtype={"codec": str, "attack_tag": str})
+    log = pd.read_csv(RD / "experiment_log.csv") if (RD / "experiment_log.csv").exists() else pd.DataFrame()
+    ext = json.loads((RD / "extract.json").read_text()) if (RD / "extract.json").exists() else {}
+    aug = json.loads((RD / "augmentation.json").read_text()) if (RD / "augmentation.json").exists() else {}
+    M = res["models"]
+    models = [m for m in ["lfcc_rf", "aasist", "xlsr"] if m in M]
+    dep = res.get("deployed", {})
+    best = dep.get("model", models[0])
+    cnt = lambda c, l: int(((man.cache == c) & (man.label == l)).sum())
+
+    # ------------------------------------------------------------------ computed findings
+    F = {}
+    evm = {m: M[m].get("eval_all", {}) for m in models}
+    best_eval = min(models, key=lambda m: evm[m].get("eer", 9) if evm[m].get("eer") is not None else 9)
+    F["best_eval"] = best_eval
+    pa = M[best].get("per_attack", {})
+    hard = sorted(pa, key=lambda a: -(pa[a].get("eer") or 0))[:3]
+    easy = sorted(pa, key=lambda a: (pa[a].get("eer") or 1))[:3]
+    att_eer = lambda a: f"{a} ({pct(pa[a].get('eer'))})"
+    rB = M[best]
+    eng_fpr = rB.get("subgroup_fpr", {}).get("language=en", {})
+    ur_fpr = rB.get("subgroup_fpr", {}).get("language=ur", {})
+
+    def sent_urdu():
+        if not rB.get("urdu_all"):
+            return "The Urdu transfer test could not be run in this version."
+        u, e = rB["urdu_all"], rB.get("eval_all", {})
+        s = (f"On the LUMS Urdu set, the deployed {NICE[best]} model reaches an EER of {pct(u.get('eer'))}, against "
+             f"{pct(e.get('eer'))} on the English ASVspoof 5 eval subset. ")
+        if ur_fpr and eng_fpr:
+            s += (f"At the dev-chosen threshold it flags {pct(ur_fpr['fpr'])} of genuine Urdu clips as synthetic "
+                  f"(95% CI {pct(ur_fpr['ci_lo'])}–{pct(ur_fpr['ci_hi'])}), compared with {pct(eng_fpr['fpr'])} of genuine English clips "
+                  f"(95% CI {pct(eng_fpr['ci_lo'])}–{pct(eng_fpr['ci_hi'])}). ")
+            if ur_fpr["ci_lo"] > eng_fpr["ci_hi"]:
+                s += ("The intervals do not overlap: an English-trained detector accuses genuine Urdu speakers of being fake "
+                      "significantly more often. In a fraud or legal setting that discredits real people, which is the harm Pehchaan exists to prevent.")
+            elif ur_fpr["ci_hi"] < eng_fpr["ci_lo"]:
+                s += "Genuine Urdu speech is flagged significantly less often than English at this threshold, so the Urdu errors are mostly missed fakes."
+            else:
+                s += "The confidence intervals overlap, so this sample does not show a significant difference in false alarms by language."
+        return s
+
+    def sent_adv():
+        a, n = rB.get("adversarial", {}), rB.get("non_adversarial", {})
+        if not a.get("n"):
+            return ""
+        d = (a.get("eer") or 0) - (n.get("eer") or 0)
+        return (f"Against the seven adversarial attacks (Malafide/Malacopula) the deployed model's EER is {pct(a.get('eer'))}, "
+                f"against {pct(n.get('eer'))} for the non-adversarial ones ({'+' if d >= 0 else ''}{100 * d:.1f} points). "
+                + ("Attackers can therefore make the detector's job measurably harder on purpose." if d > 0.02 else
+                   "In this sample the adversarial filters did not make detection markedly harder for this model."))
+
+    def sent_phone():
+        p, c = rB.get("phone_call", {}), rB.get("clean_english", {})
+        if not p.get("n"):
+            return ""
+        return (f"On 8 kHz phone codecs (Opus-NB, AMR-NB, Speex-NB; C08–C10) the EER is {pct(p.get('eer'))}, against "
+                f"{pct(c.get('eer'))} on uncompressed audio; on Opus wideband (C01, the WhatsApp-type condition) it is "
+                f"{pct(rB.get('whatsapp_c01', {}).get('eer'))}.")
+
+    def sent_cal():
+        d, e = rB.get("dev", {}), rB.get("eval_all", {})
+        if e.get("cllr") is None:
+            return ""
+        s = f"Calibrated on dev, the deployed model's Cllr is {num(d.get('cllr'))} bits on dev and {num(e.get('cllr'))} bits on eval. "
+        s += ("A Cllr above 1 bit on eval means the scores are worse than uninformative as probabilities under the shift to unseen attacks and codecs, "
+              "so the calibrated score must not be read as a literal probability outside the conditions it was calibrated on."
+              if e["cllr"] > 1 else
+              "A Cllr below 1 bit means the calibrated scores remain informative as probabilities on unseen data, although the gap to dev shows the cost of the domain shift.")
+        return s
+
+    def sent_shortcut():
+        sc = res.get("shortcut_check", {})
+        r = sc.get("raw_duration_silence_loudness", {}).get("eval_eer")
+        t = sc.get("after_trim_duration", {}).get("eval_eer")
+        if r is None:
+            return ""
+        return (f"A classifier given only duration, edge silence and loudness of the raw files reaches an eval EER of {pct(r)}; "
+                f"given only the duration after our trimming it reaches {pct(t)}. "
+                + ("The raw data therefore carries a non-voice shortcut, which is why the pipeline trims silence, normalises loudness and feeds fixed 4-second windows."
+                   if r < 0.4 else "The non-voice cues carry little label information in this subset."))
+
+    # ------------------------------------------------------------------ sections
+    css = """
+    @page { size: A4; margin: 18mm 16mm; }
+    body { font-family: 'Segoe UI', Calibri, Arial, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1a1a1a; max-width: 900px; margin: auto; }
+    h1 { font-size: 20pt; margin-bottom: 4px; } h2 { font-size: 14pt; margin-top: 22px; border-bottom: 1px solid #ccc; padding-bottom: 3px; }
+    h3 { font-size: 11.5pt; margin-top: 14px; }
+    table { border-collapse: collapse; width: 100%; margin: 8px 0 12px; font-size: 9pt; page-break-inside: avoid; }
+    th, td { border: 1px solid #d0d0d0; padding: 3px 6px; text-align: left; vertical-align: top; }
+    th { background: #f2f2f2; } figure { margin: 10px 0; page-break-inside: avoid; } figcaption { font-size: 9pt; color: #555; }
+    .meta { color: #555; } .note { background: #fafafa; border-left: 3px solid #999; padding: 6px 10px; font-size: 9.5pt; }
+    code { font-size: 9pt; background: #f4f4f4; padding: 0 3px; } .small td, .small th { font-size: 8.5pt; }
+    """
+    H = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Pehchaan Voice Module: Information Security CCP Report</title><style>{css}</style></head><body>"]
+    H.append("<h1>Pehchaan Voice Module: Detecting Cloned and Synthetic Speech as a Defence Against Vishing</h1>")
+    H.append("<p class='meta'>CSC-407 Information Security, Complex Computing Problem (CCP) · Instructor: Dr. Taha Jilani · "
+             "Domain: Social Engineering (voice impersonation)<br>Team: Kashaf Fatima (02-134231-045) and Muntaha Jabbar (02-134231-054), BSCS-8A · "
+             f"Model version: <code>{esc(res['model_version'])}</code><br>Code: https://github.com/kashaff-codes/Pehchaan-component-one- · "
+             f"Executable Colab notebook: {COLAB}</p>")
+
+    H.append("<h2>Abstract</h2>")
+    e_best = M[best].get("eval_all", {})
+    H.append(f"<p>Voice cloning lets an attacker impersonate a relative, a manager or a bank officer on a phone or WhatsApp call and push the victim into "
+             f"sending money or reading out a one-time code. We build Pehchaan's voice module, a detector that screens speech for signs of text-to-speech (TTS) "
+             f"or voice-conversion (VC) synthesis, and evaluate it as a security control rather than a classifier alone. Three models of increasing capacity "
+             f"(LFCC + Random Forest, AASIST, XLS-R + AASIST) are trained on ASVspoof 5 and tested on 16 attacks never seen in training, including adversarial attacks, "
+             f"on phone and messaging codecs, and on Urdu speech from the LUMS Urdu deepfake set. The deployed model ({NICE[best]}, selected on dev) reaches an EER of "
+             f"{pct(e_best.get('eer'))} on the English eval subset. {sent_urdu()} Results feed a three-band response procedure (hold and verify, human review, proceed with care) "
+             f"with a hashed evidence report, served through a FastAPI endpoint and an MCP tool.</p>")
+
+    H.append("<h2>1. Introduction: problem definition and threat model</h2>")
+    H.append("<p>Impersonation calls (fake bank officers, relatives in trouble, officials) are already common in Pakistan, and voice cloning removes the last "
+             "cue victims rely on: the familiar voice. A few minutes of public audio (voice notes, videos, social media) is enough for modern TTS or VC systems "
+             "to produce a convincing clone.</p>")
+    H.append("<p><b>Attack chain.</b> (1) The attacker collects the target's voice from public audio. (2) A TTS or VC model produces a cloned voice. "
+             "(3) The attacker calls the victim by phone or WhatsApp as the target. (4) The victim is pushed to act fast: send money, read out an OTP or share account details.</p>")
+    H.append("<p><b>Scope.</b> In: fully synthetic speech from TTS and VC systems over clean, phone-quality and compressed channels, in English and Urdu. "
+             "Out (future work): replayed recordings, real recordings with a few words spliced in, and speaker identity (whether the voice belongs to a specific enrolled person).</p>")
+    H.append("<p><b>The detector is an attack surface too.</b> An attacker can add small, deliberately crafted changes to cloned audio to fool detectors. "
+             "ASVspoof 5 contains such adversarial attacks (Malafide, Malacopula), and we measure them separately.</p>")
+
+    H.append("<h2>2. CIA triad analysis</h2>")
+    H.append(table(["Property", "What the attack does", "What the detector protects"], [
+        ["<b>Integrity</b> (primary)", "Forges who is speaking: the audio is not what it claims to be.", "Flags speech that shows signs of synthesis before the victim acts."],
+        ["<b>Confidentiality</b>", "Extracts OTPs, passwords, account and personal data.", "Stops the call from being trusted long enough to leak data."],
+        ["<b>Availability</b>", "A detector with too many false alarms blocks real calls: a denial of service on genuine people.",
+         "We report the false-positive rate on real speech per subgroup and keep an 'inconclusive' band for human review."]]))
+    H.append("<p>The availability row is why we report false positives (real voice called fake) and false negatives (fake voice let through) separately rather than accuracy alone: "
+             "in this setting the two errors harm different people.</p>")
+
+    H.append("<h2>3. Literature review</h2>")
+    H.append("<p><b>ASVspoof.</b> The ASVspoof challenges define the standard task and metric (EER) for spoofing countermeasures. ASVspoof 5 [1]–[3] moves to crowdsourced, "
+             "non-studio speech from about 2,000 speakers, 32 attack algorithms, adversarial attacks and codec conditions, and keeps train, dev and eval attacks disjoint "
+             "(A01–A08, A09–A16, A17–A32). Its baselines are hard: AASIST reaches about 29% EER on the full eval set, and most top systems were poorly calibrated.</p>")
+    H.append("<p><b>AASIST</b> [7] operates on raw waveforms with a sinc filter bank and spectro-temporal graph attention, and is the official ASVspoof 5 baseline. "
+             "<b>LFCC</b> features [8] with simple classifiers are the traditional baseline and remain competitive on known attacks. "
+             "<b>Self-supervised front ends</b>: Tak et al. [5] showed that wav2vec 2.0 with an AASIST back end and augmentation generalises far better to unseen attacks; "
+             "XLS-R [9] is its multilingual version, pretrained on 128 languages including Urdu.</p>")
+    H.append("<p><b>Urdu deepfake audio.</b> Munir et al. [4] built the LUMS Urdu deepfake set (Tacotron and VITS fakes) and found an English-trained AASIST-L at chance level "
+             "(about 50% EER) on it, with human listeners little better. Owais et al. [6] study deepfake detection for low-resource languages with Urdu as the case study. "
+             "A detector that works for Urdu speakers is an open gap, and the Urdu transfer test is this project's novelty.</p>")
+
+    H.append("<h2>4. Methodology</h2><h3>4.1 Dataset and preprocessing</h3>")
+    H.append(table(["Dataset", "Role", "Licence"], [
+        ["ASVspoof 5 [3]", "Training (A01–A08), dev (A09–A16), English test (A17–A32, codecs C01–C11)", "ODC-By 1.0: commercial use with attribution; speakers' personality/privacy rights not covered"],
+        ["LUMS Urdu deepfake audio [4]", "Urdu test only (17 speakers; bonafide, Tacotron, VITS)", "<b>CC BY-NC 4.0: non-commercial only</b> (flagged in the manifest)"]]))
+    H.append(f"<p><b>Subset actually used.</b> The full ASVspoof 5 release is 142 GB. We downloaded one archive per split (two for eval) in parallel byte ranges and used the complete "
+             f"utterances in the downloaded portion: {ext.get('train', 'n/a')} train, {ext.get('dev', 'n/a')} dev and {ext.get('eval', 'n/a')} eval utterances were available, "
+             f"and the protocol files gave each one's speaker, attack, codec and label. Official speaker-disjoint partitions were kept; nothing was re-split. "
+             "Dev and eval were sampled stratified by attack and codec so every condition present stays present.</p>")
+    H.append(table(["Set", "Real", "Synthetic", "Total"], [
+        [c, cnt(c, 0), cnt(c, 1), cnt(c, 0) + cnt(c, 1)] for c in ["train", "dev", "eval", "urdu_test"] if ((man.cache == c).any())]))
+    tr_att = ", ".join(sorted(man[(man.cache == "train") & (man.label == 1)].attack.unique()))
+    ev_att = ", ".join(sorted(man[(man.cache == "eval") & (man.label == 1)].attack.unique()))
+    ev_cod = ", ".join(sorted(man[man.cache == "eval"].codec.astype(str).unique()))
+    H.append(f"<p>Training attacks present: {tr_att}. Eval attacks present: {ev_att}. Eval codec conditions present: {ev_cod}. "
+             f"The training set is imbalanced (about {cnt('train', 1) / max(1, cnt('train', 0)):.1f} fakes per real clip), handled by a class-weighted loss.</p>")
+    H.append("<p><b>Shared preprocessing.</b> One module (<code>pehchaan/voice/audio.py</code>) prepares every clip in training, evaluation and the API: decode and reject unreadable "
+             "files; convert to mono 16 kHz; RMS loudness normalisation to −23 dBFS so volume cannot give the answer away; trim leading and trailing silence; quantise to 16-bit; "
+             "cut or repeat-pad to a fixed 4-second window (training), or slide a 4-second window with a 2-second hop (inference). A unit test proves the training and API paths "
+             "produce bit-identical audio. Exact duplicates were removed by SHA-256.</p>")
+    H.append("<p><b>Missing values, encoding, normalisation, balancing.</b> Audio has no missing fields; files that fail to decode or have under 0.5 s of speech after "
+             "trimming are rejected and listed (<code>results/rejected_*.csv</code>). Labels are encoded real = 0, synthetic = 1; metadata (speaker, gender, attack, codec, "
+             "language, licence, split) is kept per clip in the data manifest. Normalisation is per clip (loudness) and, for XLS-R, per-utterance zero mean and unit variance. "
+             "Class imbalance is handled with class weights (weighted binary cross-entropy for the networks, balanced class weights for the Random Forest), and the data is never "
+             "re-balanced by discarding real speech. There is no leakage: train, dev and eval come from the official speaker-disjoint partitions with disjoint attacks, and the "
+             "Urdu set is used for testing only.</p>")
+    H.append(f"<p><b>Augmentation (training only, both classes).</b> One augmented copy of every training clip, with random codec round trips "
+             f"({', '.join(aug.get('codecs_available', [])) or 'none available'}), 8 kHz band limiting, coloured noise at 5–30 dB SNR, synthetic room reverberation, "
+             "gain (±6 dB) and speed (±5%) changes. Test sets are never augmented: codec robustness is measured on ASVspoof 5's fixed codec conditions.</p>")
+    H.append(f"<p><b>Shortcut check.</b> {sent_shortcut()}</p>")
+
+    H.append("<h3>4.2 AI model development</h3>")
+    H.append(table(["Model", "Input", "Design", "Question it answers"], [
+        ["1. LFCC + Random Forest", "Hand-made features", "20 LFCCs + Δ + ΔΔ per frame; mean and std over the clip (120 numbers); 300-tree Random Forest, balanced class weights",
+         "Does a classic method work? Feature importances show which bands give fakes away."],
+        ["2. AASIST [7]", "Raw waveform", "Fixed mel-spaced sinc filter bank (70 bands), 6 residual blocks, spectral and temporal graph attention, heterogeneous stacking graph attention with a master node; trained from scratch",
+         "Does a purpose-built spoofing network do better? Comparable with the ASVspoof 5 baseline."],
+        ["3. XLS-R + AASIST [5], [9]", "Raw waveform", "XLS-R 300M (multilingual wav2vec 2.0) front end, learnable weighted sum of its 25 layers, projection to 128, AASIST graph back end",
+         "Does multilingual self-supervised pretraining generalise better to unseen attacks, codecs and Urdu?"]]))
+    xl = json.loads(log[log.model == "xlsr"].settings.iloc[-1]) if len(log) and (log.model == "xlsr").any() else {}
+    H.append("<p><b>Training.</b> Class-weighted binary cross-entropy; Adam (lr 1e-4, weight decay 1e-4); mixed precision on an RTX 4070 Laptop GPU (8 GB); early stopping on dev EER; "
+             "seed 42; every run logged. " + ("The XLS-R front end was <b>frozen</b> (only the layer weights and back end were trained) to fit 8 GB of GPU memory and the time budget; "
+             "fine-tuning it is the first planned improvement. " if xl.get("freeze_frontend", True) else "") +
+             "Training was time-boxed for this submission; the stop reason of every run is in the experiment log. Scores are calibrated with Platt scaling fitted on dev "
+             "(balanced class weights, so the output is the probability of synthetic speech at equal priors), and the decision threshold is the dev EER point. "
+             "A recording's score is its highest 4-second segment score.</p>")
+    if len(log):
+        rows = []
+        for _, r in log.iterrows():
+            st = json.loads(r.settings) if isinstance(r.settings, str) else {}
+            rows.append([NICE.get(r.model, r.model), esc(r.frontend), r.n_train, "" if pd.isna(r.epochs) else int(r.epochs),
+                         pct(r.dev_eer), pct(r.dev_f1), f"{r.train_time_s:.0f}", esc(st.get("stopped", "n/a"))])
+        H.append("<h3>Experiment log</h3>" + table(["Model", "Front end", "Train clips (incl. augmented)", "Epochs", "Dev EER", "Dev F1", "Train time (s)", "Stopped by"], rows))
+
+    H.append("<h2>5. Results: threat detection and performance evaluation</h2>")
+    H.append("<p class='note'>All models were selected and calibrated on dev only; the eval and Urdu sets were scored once. FPR = real speech flagged as synthetic; "
+             "FNR = synthetic speech let through; both at the dev-chosen threshold. Cllr in bits (0 = perfect, 1 = uninformative).</p>")
+    rows = []
+    for m in models:
+        for t, lab in [("eval_all", "English eval (all)"), ("clean_english", "Clean English (no codec)"), ("non_adversarial", "Unseen, non-adversarial attacks"),
+                       ("adversarial", "Adversarial attacks"), ("phone_call", "Phone call codecs (C08–C10)"), ("whatsapp_c01", "Opus WB (C01)"), ("urdu_all", "Urdu (LUMS)")]:
+            d = M[m].get(t)
+            if d and d.get("n"):
+                rows.append([NICE[m], lab, d["n"], pct(d.get("eer")), num(d.get("auc")), num(d.get("cllr")), pct(d.get("accuracy")),
+                             pct(d.get("precision")), pct(d.get("recall")), pct(d.get("f1")), pct(d.get("fpr")), pct(d.get("fnr"))])
+    H.append("<h3>5.1 Main metrics</h3>" + table(["Model", "Test", "n", "EER", "AUC", "Cllr", "Acc", "Prec", "Recall", "F1", "FPR", "FNR"], rows, "small"))
+    H.append(img("roc_det_eval.png", "Figure 1. ROC and DET curves on the ASVspoof 5 eval subset (unseen attacks, all codec conditions)."))
+    H.append(f"<p>{NICE[best_eval]} has the lowest EER on the English eval subset. "
+             + " ".join(f"{NICE[m]}: {pct(evm[m].get('eer'))}." for m in models) + "</p>")
+    cm_rows = []
+    for m in models:
+        for t, lab in [("eval_all", "English eval"), ("urdu_all", "Urdu")]:
+            d = M[m].get(t)
+            if d and d.get("n"):
+                cm_rows.append([NICE[m], lab, d.get("tn"), d.get("fp"), d.get("fn"), d.get("tp"), pct(d.get("fpr")), pct(d.get("fnr"))])
+    H.append("<h3>5.2 Confusion matrices (threshold fixed on dev)</h3>"
+             + table(["Model", "Test set", "TN (real → real)", "FP (real → fake: false alarm)", "FN (fake → real: missed attack)", "TP (fake → fake)", "FPR", "FNR"], cm_rows, "small")
+             + "<p>A false positive accuses a genuine caller of being synthetic (an availability and fairness cost); a false negative lets a cloned voice through (an integrity "
+               "and confidentiality cost). The threshold is the dev equal-error point, so on dev the two rates are equal; on unseen data they drift apart, which the table shows.</p>")
+    cmp_rows = [["Wang et al. [1], [2] (ASVspoof 5 official baseline)", "AASIST", "ASVspoof 5 full eval (A17–A32, all codecs)", "≈ 29% EER (published)"],
+                ["Munir et al. [4]", "AASIST-L, English-trained", "LUMS Urdu deepfake set", "≈ 50% EER (published; chance level)"],
+                ["Munir et al. [4]", "Human listeners", "LUMS Urdu deepfake set", "AUC 0.63 (published)"]]
+    for m in models:
+        if M[m].get("eval_all", {}).get("n"):
+            cmp_rows.append(["This work", NICE[m], "ASVspoof 5 eval subset (A17–A32, all codecs)", f"{pct(M[m]['eval_all'].get('eer'))} EER, AUC {num(M[m]['eval_all'].get('auc'))}"])
+        if M[m].get("urdu_all", {}).get("n"):
+            cmp_rows.append(["This work", NICE[m] + ", English-trained", "LUMS Urdu subset", f"{pct(M[m]['urdu_all'].get('eer'))} EER, AUC {num(M[m]['urdu_all'].get('auc'))}"])
+    H.append("<h3>5.3 Comparison with previous work</h3>" + table(["Work", "Model", "Test data", "Result"], cmp_rows, "small")
+             + "<p>Our eval figures are on a stratified subset of the ASVspoof 5 eval set and trained on a fraction of its training data, so they are indicative rather than "
+               "a like-for-like leaderboard comparison; the Urdu row is directly comparable in setting (English-trained detector, LUMS Urdu fakes) to Munir et al.</p>")
+
+    attacks = sorted({a for m in models for a in M[m].get("per_attack", {})})
+    if attacks:
+        rows = [[f"{a}{'*' if a in ADV else ''}", esc(ATTACK_DESC.get(a, ''))] + [pct(M[m].get("per_attack", {}).get(a, {}).get("eer")) for m in models]
+                + [next((M[m]["per_attack"][a]["n_fake"] for m in models if a in M[m].get("per_attack", {})), "")] for a in attacks]
+        H.append("<h3>5.4 Performance per attack category (unseen attacks A17–A32)</h3>"
+                 + table(["Attack", "Type [1]"] + [NICE[m] + " EER" for m in models] + ["n fake"], rows, "small"))
+        H.append("<p>* adversarial attack. Each row compares that attack's fakes with all genuine eval clips. "
+                 f"For the deployed model the hardest attacks are {', '.join(att_eer(a) for a in hard)} "
+                 f"and the easiest are {', '.join(att_eer(a) for a in easy)}. {sent_adv()}</p>")
+        H.append(img("per_attack_eer.png", "Figure 2. Per-attack EER on attacks never seen in training."))
+    codecs = sorted({c for m in models for c in M[m].get("per_codec", {})})
+    if codecs:
+        rows = [[esc(c), esc(CODEC_DESC.get(c, ""))] + [pct(M[m].get("per_codec", {}).get(c, {}).get("eer")) for m in models]
+                + [next((M[m]["per_codec"][c]["n"] for m in models if c in M[m].get("per_codec", {})), "")] for c in codecs]
+        H.append("<h3>5.5 Channel robustness: per-codec results</h3>" + table(["Codec", "Condition"] + [NICE[m] + " EER" for m in models] + ["n"], rows, "small"))
+        H.append(f"<p>{sent_phone()}</p>")
+    if any(M[m].get("urdu_per_generator") for m in models):
+        rows = [[NICE[m], esc(g), pct(d.get("eer")), pct(d.get("fpr")), pct(d.get("fnr")), d["n"]] for m in models for g, d in M[m].get("urdu_per_generator", {}).items()]
+        H.append("<h3>5.6 Urdu transfer (English-trained models on LUMS Urdu)</h3>" + table(["Model", "Generator", "EER", "FPR", "FNR", "n"], rows))
+        H.append(f"<p>{sent_urdu()}</p>")
+    rows = [[NICE[m], esc(g), d["n_real"], d["false_alarms"], pct(d["fpr"]), f"{pct(d['ci_lo'])}–{pct(d['ci_hi'])}"] for m in models for g, d in M[m].get("subgroup_fpr", {}).items()]
+    if rows:
+        H.append("<h3>5.7 Fairness: false-positive rate on real speech by subgroup</h3>" + table(["Model", "Group", "Real clips", "False alarms", "FPR", "95% CI (Wilson)"], rows))
+    H.append("<h3>5.8 Calibration</h3>" + f"<p>{sent_cal()}</p>" + img("reliability_eval.png", "Figure 3. Reliability diagram on eval (calibrated on dev).", "60%"))
+    lat = res.get("latency_ms_per_4s_segment", {})
+    if lat:
+        rows = [[NICE[m], num(d.get("cpu_ms"), 1), num(d.get("cuda_ms"), 1)] for m, d in lat.items()]
+        H.append("<h3>5.9 Detection time</h3>" + table(["Model", "CPU ms per 4 s segment", "GPU ms per 4 s segment"], rows)
+                 + "<p>Every model scores a 4-second segment far faster than real time on GPU, so streaming scoring during a live call is feasible; CPU figures bound a phone or server without a GPU.</p>")
+    H.append(img("lfcc_rf_importance.png", "Figure 4. LFCC + Random Forest: most important features.", "70%"))
+
+    H.append("<h2>6. Security response and mitigation</h2>")
+    H.append("<p>No detector is perfect, so the response is a procedure: the score decides when verification steps kick in, and every check produces an evidence report.</p>")
+    H.append(table(["Band (calibrated score)", "Label and fixed wording", "Action"], [
+        [f"≥ {dep.get('bands', {}).get('high', 0.7)}", "<code>signs_consistent_with_ai_generation</code>: “Signs consistent with AI generation were detected. This is a screening result, not proof.”", "Hold the transaction; verify the caller on a number already saved."],
+        [f"{dep.get('bands', {}).get('low', 0.3)} – {dep.get('bands', {}).get('high', 0.7)}", "<code>inconclusive</code>: “The result is inconclusive. A person should review it before any action is taken.”", "Human review; no automatic decision."],
+        [f"&lt; {dep.get('bands', {}).get('low', 0.3)}", "<code>no_signs_detected</code>: “No signs of AI generation were detected. This does not prove the content is real.”", "Proceed with normal care; never presented as proof the voice is real."]]))
+    H.append("<ol><li><b>Out-of-band verification.</b> On a high or inconclusive result, hang up and call back on a saved number, or ask a family code word agreed in advance. "
+             "This is the cheapest and strongest defence; the detector tells you when to use it.</li>"
+             "<li><b>Transaction hold.</b> Banks and mobile wallets hold any transfer requested during a flagged call until the customer confirms through their app or branch.</li>"
+             "<li><b>Human review.</b> Inconclusive results always go to a person. The system never takes an automatic decision against someone.</li>"
+             "<li><b>Evidence preservation.</b> The report's SHA-256, segment timestamps, scores and model version support a complaint to the NCCIA under PECA 2016 "
+             "(sections to be cited from the current text of PECA and its 2025 amendment).</li>"
+             "<li><b>Detector hardening.</b> Re-test against new cloning tools as they appear, monitor adversarial attacks (Section 5.4), and retrain on schedule.</li></ol>")
+    H.append("<p><b>Evidence report and deployment.</b> The API (<code>POST /v1/voice/check</code>, plus <code>/health</code> and <code>/v1/voice/model-info</code>) accepts WAV, MP3, "
+             "OGG/Opus, M4A and FLAC with size and length caps, rejects files that do not decode, runs the exact training preprocessing and returns:</p>")
+    H.append("<pre style='font-size:8.5pt;background:#f6f6f6;padding:8px'>" + esc(json.dumps({
+        "modality": "audio", "score": "&lt;calibrated probability&gt;", "label": "signs_consistent_with_ai_generation",
+        "statement": "Signs consistent with AI generation were detected. This is a screening result, not proof.", "duration_s": "&lt;seconds&gt;",
+        "segments": [{"start_s": 0.0, "end_s": 4.0, "score": "&lt;score&gt;"}], "sha256": "&lt;hash of the uploaded file&gt;",
+        "model_version": res["model_version"], "timestamp": "&lt;ISO time, +05:00&gt;"}, indent=2)).replace("&amp;lt;", "&lt;").replace("&amp;gt;", "&gt;") + "</pre>")
+    H.append("<p>An MCP tool, <code>check_audio</code>, exposes the same check to AI assistants, beside the face module's <code>check_image</code>. "
+             "Audio is processed in memory and never stored or logged; only the hash, scores and timestamp are returned.</p>")
+    ex = RD / "api_example.json"
+    if ex.exists():
+        H.append("<p><b>API on a real file.</b></p><pre style='font-size:8.5pt;background:#f6f6f6;padding:8px'>" + esc(ex.read_text()) + "</pre>")
+
+    H.append("<h2>7. Discussion</h2>")
+    H.append("<p><b>False positives versus false negatives.</b> In fraud prevention a missed fake (false negative) costs the victim money; a false alarm (false positive) costs a genuine "
+             "caller trust and, in a legal setting, can discredit a real person. The three-band design limits the harm of both: high scores trigger cheap verification rather than "
+             "accusation, and the inconclusive band sends uncertain cases to a person.</p>")
+    H.append(f"<p><b>The Urdu gap.</b> {sent_urdu()} None of the models saw Urdu in training; a small Urdu fine-tune on consented or licensed speech is the next step.</p>")
+    H.append(f"<p><b>Adversarial robustness.</b> {sent_adv()} Detector hardening (Section 6) is therefore an ongoing process, not a one-off.</p>")
+    H.append(f"<p><b>Calibration.</b> {sent_cal()}</p>")
+    H.append("<p><b>Privacy versus retraining.</b> Not storing audio protects users but prevents learning from real attacks. Retraining on user audio would require explicit, "
+             "revocable consent and a retention policy; we leave it off by default.</p>")
+    H.append("<p><b>Regulation.</b> PECA 2016 (and its 2025 amendment) frames the complaint route; the EU AI Act's transparency rules for synthetic media point the same way as the "
+             "fixed wording here: results are screening results, clearly labelled. Both texts should be checked in their current form before citing specific provisions.</p>")
+    H.append("<p><b>Limitations.</b> (i) The training subset is a fraction of ASVspoof 5, limited by download bandwidth; (ii) training was time-boxed, and the XLS-R front end was frozen; "
+             "(iii) the Urdu set has 17 speakers and only two generators, and contains some duplicate files; (iv) replay and partial fakes are out of scope; "
+             "(v) the consented WhatsApp round-trip test and Swagger screenshots are pending; (vi) LUMS Urdu is non-commercial, so a commercial version must re-source Urdu data.</p>")
+
+    H.append("<h2>8. Conclusion and next steps</h2>")
+    H.append(f"<p>We built a working, versioned voice-screening component (<code>{esc(res['model_version'])}</code>) with one shared preprocessing path, three models, "
+             "a full evaluation on unseen attacks, codecs, adversarial attacks and Urdu, and a security response that turns scores into actions and evidence. "
+             "Next: train on the full ASVspoof 5 training set and fine-tune the XLS-R front end; add a small consented Urdu fine-tune; run the consented WhatsApp round-trip test; "
+             "live enrolment for speaker matching; streaming scoring during calls; and merging with the face module under one Pehchaan API with C2PA checks and CEREBRO integration.</p>")
+
+    H.append("<h2>References</h2><ol style='font-size:9.5pt'>"
+             "<li>X. Wang et al., “ASVspoof 5: Crowdsourced speech data, deepfakes, and adversarial attacks at scale,” arXiv:2408.08739, 2024.</li>"
+             "<li>X. Wang et al., “ASVspoof 5: Design, collection and validation of resources for spoofing, deepfake, and adversarial attack detection using crowdsourced speech,” arXiv:2502.08857, 2025.</li>"
+             "<li>ASVspoof 5 organising committee, “ASVspoof 5 database,” Zenodo, 2024, doi: 10.5281/zenodo.14498691.</li>"
+             "<li>S. Munir et al., “Deepfake defense: Constructing and evaluating a specialized Urdu deepfake audio dataset,” in <i>Findings of ACL 2024</i>, Bangkok, Thailand, 2024, pp. 14470–14480, doi: 10.18653/v1/2024.findings-acl.861.</li>"
+             "<li>H. Tak et al., “Automatic speaker verification spoofing and deepfake detection using wav2vec 2.0 and data augmentation,” in <i>Proc. Odyssey 2022</i>, Beijing, China, 2022, doi: 10.21437/Odyssey.2022-16.</li>"
+             "<li>M. Owais et al., “Deepfake audio detection in low-resource languages: A case study of Urdu,” <i>IEEE Access</i>, vol. 14, pp. 12407–12421, 2026, doi: 10.1109/ACCESS.2026.3654621.</li>"
+             "<li>J.-w. Jung et al., “AASIST: Audio anti-spoofing using integrated spectro-temporal graph attention networks,” in <i>Proc. IEEE ICASSP</i>, 2022.</li>"
+             "<li>M. Sahidullah, T. Kinnunen and C. Hanilçi, “A comparison of features for synthetic speech detection,” in <i>Proc. Interspeech</i>, 2015.</li>"
+             "<li>A. Babu et al., “XLS-R: Self-supervised cross-lingual speech representation learning at scale,” in <i>Proc. Interspeech</i>, 2022.</li></ol>")
+    H.append("<p class='meta' style='font-size:8.5pt'>Every number in this report was generated from the project's results files by <code>scripts/build_report.py</code>.</p></body></html>")
+
+    out = RD / "Pehchaan_Voice_CCP_Report.html"
+    out.write_text("\n".join(H), encoding="utf-8")
+    print("wrote", out)
+    edge = next((p for p in [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"] if Path(p).exists()), None)
+    if edge and sys.platform == "win32":
+        pdf = RD / "Pehchaan_Voice_CCP_Report.pdf"
+        import tempfile
+        prof = tempfile.mkdtemp(prefix="edge_pdf_")  # separate profile, so a running Edge doesn't swallow the job
+        subprocess.run([edge, "--headless", "--disable-gpu", "--no-pdf-header-footer", f"--user-data-dir={prof}",
+                        f"--print-to-pdf={pdf}", out.as_uri()], timeout=180)
+        print("wrote", pdf, pdf.exists())
+
+
+if __name__ == "__main__":
+    main()

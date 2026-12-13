@@ -53,7 +53,7 @@ models:
     max_depth: null
   aasist:
     epochs: 30
-    batch_size: 24
+    batch_size: 12                  # 24 spills past 8 GB VRAM into shared memory (~10x slower)
     lr: 1.0e-4
     weight_decay: 1.0e-4
     patience: 5
@@ -62,7 +62,7 @@ models:
     hf_name: facebook/wav2vec2-xls-r-300m
     freeze_frontend: true           # 8 GB GPU: front end frozen, back end trained. Reported as such.
     epochs: 15
-    batch_size: 16
+    batch_size: 12
     lr: 1.0e-4
     lr_frontend: 1.0e-6
     weight_decay: 1.0e-4
