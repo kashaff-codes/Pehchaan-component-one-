@@ -32,8 +32,10 @@ def R(*p) -> Path:
 def done(step: str) -> bool:
     cache = Path(config.load().paths.work) / "cache"
     return {
-        "extract": (R("extract.json")).exists(),
-        "manifest": data.manifest_path().exists(),
+        # results/ is committed to git, so a fresh clone has the marker files but none of the data:
+        # each data step also needs its files under the work folder before it counts as done
+        "extract": R("extract.json").exists() and any((Path(config.load().paths.work) / "asvspoof5").glob("*.flac")),
+        "manifest": data.manifest_path().exists() and (cache / "train.npy").exists(),
         "augment": (cache / "train_aug.npy").exists() or not config.load().augment.enabled,
         "train_lfcc_rf": R("scores", "lfcc_rf_dev.csv").exists(),
         "train_aasist": R("scores", "aasist_dev.csv").exists(),
