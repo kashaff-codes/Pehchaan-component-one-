@@ -8,6 +8,7 @@ results/experiment_log.csv and results/manifest.csv. Narrative sections follow t
 from __future__ import annotations
 
 import base64
+import re
 import html
 import json
 import subprocess
@@ -58,7 +59,34 @@ def img(name, caption, width="100%"):
     if not p.exists():
         return ""
     b64 = base64.b64encode(p.read_bytes()).decode()
-    return f'<figure><img src="data:image/png;base64,{b64}" style="width:{width}"><figcaption>{esc(caption)}</figcaption></figure>'
+    return f'<figure><img src="data:image/png;base64,{b64}" data-file="{p.as_uri()}" style="width:{width}"><figcaption>{esc(caption)}</figcaption></figure>'
+
+
+ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
+
+
+def ieee(h: str) -> str:
+    """IEEE conventions: Roman-numeral sections, lettered subsections, 'Abstract—', 'Fig. n', [n] references."""
+    sec = {}
+    def h2(m):
+        n = int(m.group(1)); sec[n] = ROMAN[n - 1]
+        return f"<h2>{ROMAN[n - 1]}. {m.group(2).upper()}</h2>"
+    h = re.sub(r"<h2>(\d+)\. ([^<]+)</h2>", h2, h)
+    letters = "ABCDEFGHIJKLMNOP"
+    h = re.sub(r"<h3>(\d+)\.(\d+) ([^<]+)</h3>", lambda m: f"<h3>{letters[int(m.group(2)) - 1]}. {m.group(3)}</h3>", h)
+    h = re.sub(r"Section (\d+)\.(\d+)", lambda m: f"Section {ROMAN[int(m.group(1)) - 1]}-{letters[int(m.group(2)) - 1]}", h)
+    h = re.sub(r"Section (\d+)\b", lambda m: f"Section {ROMAN[int(m.group(1)) - 1]}", h)
+    h = re.sub(r"Figure (\d+)\.", r"Fig. \1.", h)
+    h = h.replace("<h2>Abstract</h2>\n<p>", "<p class='abstract'><b><i>Abstract</i>—</b>", 1)
+    h = h.replace("<h2>I. ", "<p class='keywords'><b><i>Index Terms</i>—</b>voice cloning, vishing, social engineering, speech deepfake detection, "
+                  "anti-spoofing, ASVspoof 5, XLS-R, AASIST, Urdu, CIA triad.</p>\n<h2>I. ", 1)
+    h = h.replace("<h2>References</h2>", "<h2>REFERENCES</h2>")
+    m = re.search(r"<h2>REFERENCES</h2><ol[^>]*>(.*?)</ol>", h, re.S)
+    if m:
+        items = re.findall(r"<li>(.*?)</li>", m.group(1), re.S)
+        refs = "".join(f"<p class='ref'>[{i}] {t}</p>" for i, t in enumerate(items, 1))
+        h = h[:m.start()] + "<h2>REFERENCES</h2>" + refs + h[m.end():]
+    return h
 
 
 def main():
@@ -148,19 +176,21 @@ def main():
     # ------------------------------------------------------------------ sections
     css = """
     @page { size: A4; margin: 18mm 16mm; }
-    body { font-family: 'Segoe UI', Calibri, Arial, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1a1a1a; max-width: 900px; margin: auto; }
-    h1 { font-size: 20pt; margin-bottom: 4px; } h2 { font-size: 14pt; margin-top: 22px; border-bottom: 1px solid #ccc; padding-bottom: 3px; }
-    h3 { font-size: 11.5pt; margin-top: 14px; }
-    table { border-collapse: collapse; width: 100%; margin: 8px 0 12px; font-size: 9pt; page-break-inside: avoid; }
+    body { font-family: 'Times New Roman', Times, serif; font-size: 10pt; line-height: 1.45; color: #1a1a1a; max-width: 900px; margin: auto; }
+    h1 { font-size: 22pt; margin-bottom: 4px; text-align: center; font-weight: normal; } h2 { font-variant: small-caps; text-align: center; font-weight: normal; page-break-after: avoid; } h3 { font-style: italic; font-weight: normal; page-break-after: avoid; } .abstract, .keywords { font-size: 9pt; font-weight: bold; } .ref { font-size: 8pt; margin: 0 0 2px; } .authors, .meta, .keywords-c { text-align: center; } p { text-align: justify; } h2 { font-size: 10pt; margin-top: 12px; }
+    h3 { font-size: 10pt; margin-top: 8px; margin-bottom: 2px; }
+    table { border-collapse: collapse; width: 100%; margin: 6px 0 8px; font-size: 7.5pt; page-break-inside: avoid; }
     th, td { border: 1px solid #d0d0d0; padding: 3px 6px; text-align: left; vertical-align: top; }
     th { background: #f2f2f2; } figure { margin: 10px 0; page-break-inside: avoid; } figcaption { font-size: 9pt; color: #555; }
     .meta { color: #555; } .note { background: #fafafa; border-left: 3px solid #999; padding: 6px 10px; font-size: 9.5pt; }
-    code { font-size: 9pt; background: #f4f4f4; padding: 0 3px; } .small td, .small th { font-size: 8.5pt; }
+    code { font-size: 9pt; background: #f4f4f4; padding: 0 3px; } .small td, .small th { font-size: 7.5pt; } td p, th p { margin: 0; }
     """
     H = [f"<!DOCTYPE html><html><head><meta charset='utf-8'><title>Pehchaan Voice Module: Information Security CCP Report</title><style>{css}</style></head><body>"]
     H.append("<h1>Pehchaan Voice Module: Detecting Cloned and Synthetic Speech as a Defence Against Vishing</h1>")
+    H.append("<p class='authors'>Kashaf Fatima (02-134231-045) and Muntaha Jabbar (02-134231-054)<br>"
+             "<i>Department of Computer Science, Bahria University, Karachi Campus</i> · BSCS-8A</p>")
     H.append("<p class='meta'>CSC-407 Information Security, Complex Computing Problem (CCP) · Instructor: Dr. Taha Jilani · "
-             "Domain: Social Engineering (voice impersonation)<br>Team: Kashaf Fatima (02-134231-045) and Muntaha Jabbar (02-134231-054), BSCS-8A · "
+             "Domain: Social Engineering (voice impersonation)<br>"
              f"Model version: <code>{esc(res['model_version'])}</code><br>Code: https://github.com/kashaff-codes/Pehchaan-component-one- · "
              f"Executable Colab notebook: {COLAB}</p>")
 
@@ -178,6 +208,14 @@ def main():
     H.append("<p>Impersonation calls (fake bank officers, relatives in trouble, officials) are already common in Pakistan, and voice cloning removes the last "
              "cue victims rely on: the familiar voice. A few minutes of public audio (voice notes, videos, social media) is enough for modern TTS or VC systems "
              "to produce a convincing clone.</p>")
+    H.append("<p><b>Organisational scenario.</b> Consider a bank whose call centre, IT help desk and finance team run on interconnected servers, desktops, "
+             "mobile devices and cloud applications, and which holds confidential customer information, financial records and business data. Staff verify callers "
+             "by voice and a few security questions, managers approve urgent payments by phone, and the help desk resets passwords and SIM-linked one-time codes over a call. "
+             "An attacker clones a customer's or a manager's voice from public audio and calls the call centre or an employee. If the clone is accepted, "
+             "the attacker reads customer data and OTPs (confidentiality), changes account details, resets credentials or gets a payment approved that the logs record "
+             "as legitimate (integrity), and the bank's natural reaction, blocking voice channels, would deny service to genuine customers (availability). "
+             "Firewalls, IDS and anti-malware never see this attack: it arrives as an ordinary call carrying ordinary audio. Pehchaan's voice module is the missing "
+             "control: it screens the caller's audio for signs of synthesis and triggers verification before a sensitive action goes through.</p>")
     H.append("<p><b>Attack chain.</b> (1) The attacker collects the target's voice from public audio. (2) A TTS or VC model produces a cloned voice. "
              "(3) The attacker calls the victim by phone or WhatsApp as the target. (4) The victim is pushed to act fast: send money, read out an OTP or share account details.</p>")
     H.append("<p><b>Scope.</b> In: fully synthetic speech from TTS and VC systems over clean, phone-quality and compressed channels, in English and Urdu. "
@@ -187,8 +225,8 @@ def main():
 
     H.append("<h2>2. CIA triad analysis</h2>")
     H.append(table(["Property", "What the attack does", "What the detector protects"], [
-        ["<b>Integrity</b> (primary)", "Forges who is speaking: the audio is not what it claims to be.", "Flags speech that shows signs of synthesis before the victim acts."],
-        ["<b>Confidentiality</b>", "Extracts OTPs, passwords, account and personal data.", "Stops the call from being trusted long enough to leak data."],
+        ["<b>Integrity</b> (primary)", "Forges who is speaking, then changes accounts, resets credentials or gets payments approved that the logs record as legitimate.", "Flags speech that shows signs of synthesis before the victim acts."],
+        ["<b>Confidentiality</b>", "Extracts customer data, OTPs, passwords and account details from the call centre or staff.", "Stops the call from being trusted long enough to leak data."],
         ["<b>Availability</b>", "A detector with too many false alarms blocks real calls: a denial of service on genuine people.",
          "We report the false-positive rate on real speech per subgroup and keep an 'inconclusive' band for human review."]]))
     H.append("<p>The availability row is why we report false positives (real voice called fake) and false negatives (fake voice let through) separately rather than accuracy alone: "
@@ -386,9 +424,20 @@ def main():
              "<li>A. Babu et al., “XLS-R: Self-supervised cross-lingual speech representation learning at scale,” in <i>Proc. Interspeech</i>, 2022.</li></ol>")
     H.append("<p class='meta' style='font-size:8.5pt'>Every number in this report was generated from the project's results files by <code>scripts/build_report.py</code>.</p></body></html>")
 
+    html = ieee("\n".join(H))
     out = RD / "Pehchaan_Voice_CCP_Report.html"
-    out.write_text("\n".join(H), encoding="utf-8")
+    out.write_text(html, encoding="utf-8")
+    # Word source: same HTML, figures by file path (Word does not import base64 images); deleted after export
+    word_src = RD / "_word_src.html"
+    word_src.write_text(re.sub(r'src="data:image/png;base64,[^"]+" data-file="([^"]+)"', r'src="\1"', html), encoding="utf-8")
     print("wrote", out)
+    ps1 = Path(__file__).with_name("export_word_ieee.ps1")
+    if sys.platform == "win32" and ps1.exists():
+        # IEEE two-column Word file, and the PDF exported from it, so both deliverables match
+        subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ps1), str(word_src),
+                        str(RD / "Pehchaan_Voice_CCP_Report.docx"), str(RD / "Pehchaan_Voice_CCP_Report.pdf")], timeout=600)
+        word_src.unlink(missing_ok=True)
+        return
     edge = next((p for p in [r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"] if Path(p).exists()), None)
     if edge and sys.platform == "win32":
         pdf = RD / "Pehchaan_Voice_CCP_Report.pdf"
