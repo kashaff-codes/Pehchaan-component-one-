@@ -365,7 +365,44 @@ def main():
                  + "<p>Every model scores a 4-second segment far faster than real time on GPU, so streaming scoring during a live call is feasible; CPU figures bound a phone or server without a GPU.</p>")
     H.append(img("lfcc_rf_importance.png", "Figure 4. LFCC + Random Forest: most important features.", "70%"))
 
-    H.append("<h2>6. Security response and mitigation</h2>")
+    u_b, e_b = rB.get("urdu_all", {}), rB.get("eval_all", {})
+    base_u, base_e = 0.50, 0.29
+    du = base_u - (u_b.get("eer") or 0)
+    de = base_e - (e_b.get("eer") or 0)
+    H.append("<h2>6. Comparison with existing work: what this work adds</h2>")
+    H.append(f"<p>Section 5.3 places our numbers next to published ones. This section sets out, dimension by dimension, what existing work reports, what this "
+             f"work adds, and where it does better. In short: on the one setting that is directly comparable (an English-trained detector tested on LUMS Urdu fakes) "
+             f"the deployed {NICE[best]} model cuts the EER from about 50% (chance) [4] to {pct(u_b.get('eer'))}, a reduction of {100 * du:.1f} points; and unlike the "
+             f"benchmark papers it is built and evaluated as a security control that a call centre can deploy.</p>")
+    rows = [
+        ["Urdu with an English-trained detector", "Munir et al. [4]: AASIST-L ≈ 50% EER (chance); human listeners AUC 0.63",
+         f"{pct(u_b.get('eer'))} EER, AUC {num(u_b.get('auc'))}, using the multilingual XLS-R front end [9]", "V-F", "Yes: directly comparable setting"],
+        ["Unseen attacks (ASVspoof 5, A17–A32)", "Official AASIST baseline [1], [2]: ≈ 29% EER on the full eval set",
+         f"{pct(e_b.get('eer'))} EER, AUC {num(e_b.get('auc'))} on a stratified eval subset; per-attack EER for all 16 attacks", "V-D", "Indicative: subset, not the full leaderboard"],
+        ["Adversarial attacks (Malafide, Malacopula)", "Reported in aggregate in [1], [2]", "Adversarial vs non-adversarial EER reported separately for the deployed model", "V-D", "Adds a direct security view"],
+        ["Phone and messaging channels", "Codec conditions in [1], [2]; codec augmentation in [5]", "EER per codec, including WhatsApp-type Opus and 8 kHz phone codecs", "V-E", "Adds the vishing channel view"],
+        ["False alarms on real callers", "Not the focus of [1], [2], [4], [5]", "FPR by gender and language with 95% Wilson intervals", "V-G", "Adds a fairness check"],
+        ["Score to action", "Benchmark papers: a score and an EER", "Three-band response (verify, inconclusive, pass), fixed wording, hashed evidence record, FastAPI endpoint and MCP tool", "VII", "Deployable control"],
+        ["Cost and reproducibility", "Full training data, large compute", "One shared preprocessing path; trained on an 8 GB laptop GPU; executable Colab notebook; every number generated from results files", "IV-A", "Cheap to rerun and check"],
+    ]
+    H.append("<h3>6.1 Dimension-by-dimension comparison</h3>" + table(["Dimension", "Existing work", "This work", "Section", "Verdict"], rows, "small"))
+    H.append("<h3>6.2 Why this work is better for the problem we set</h3><ol>"
+             f"<li><b>It works on Urdu, where existing detectors fail.</b> Munir et al. [4] showed an English-trained AASIST-L is at chance on Urdu fakes and that people "
+             f"are little better (AUC 0.63). Our English-trained {NICE[best]} reaches {pct(u_b.get('eer'))} EER and AUC {num(u_b.get('auc'))} on the same kind of data, "
+             "because the XLS-R front end was pretrained on 128 languages including Urdu. For callers in Pakistan this is the difference between a usable screen and a coin toss.</li>"
+             f"<li><b>It generalises to attacks it never saw.</b> All 16 eval attacks are disjoint from training. The deployed model's {pct(e_b.get('eer'))} EER on our eval "
+             f"subset is well below the ≈ 29% published for the official AASIST baseline [1], [2]. Our own AASIST, trained the same way on the same subset, scores "
+             f"{pct(M.get('aasist', {}).get('eval_all', {}).get('eer'))}, so the gain comes from the self-supervised front end [5], [9], not from an easier subset.</li>"
+             "<li><b>It is measured the way an attacker and a defender see it.</b> Existing work reports a pooled EER. We report per-attack, adversarial, per-codec and "
+             "per-subgroup results, with FPR and FNR at a threshold fixed on dev, so a security team can see which attacks and channels get through and who is falsely accused.</li>"
+             "<li><b>It turns a score into a decision.</b> Prior work stops at the score. Pehchaan maps calibrated scores to a three-band response that triggers cheap "
+             "verification (call back on a known number) instead of accusation, keeps a hashed evidence record and is served through an API, so it fits a bank's "
+             "call-handling process.</li>"
+             "<li><b>It is cheap and reproducible.</b> The whole pipeline runs from one notebook on a single laptop GPU, so the results can be checked and rerun by the instructor.</li></ol>")
+    H.append("<h3>6.3 Where it is not better</h3><p>We do not claim to beat the best ASVspoof 5 challenge systems, which used the full training data, fine-tuned "
+             "front ends and ensembles; our eval figures are on a subset and are indicative rather than leaderboard results. The Urdu test uses 17 speakers and two "
+             "generators, and calibration weakens under the shift to unseen attacks (Section 5.8). These limits, and the plan to remove them, are in Sections VIII and IX.</p>")
+    H.append("<h2>7. Security response and mitigation</h2>")
     H.append("<p>No detector is perfect, so the response is a procedure: the score decides when verification steps kick in, and every check produces an evidence report.</p>")
     H.append(table(["Band (calibrated score)", "Label and fixed wording", "Action"], [
         [f"≥ {dep.get('bands', {}).get('high', 0.7)}", "<code>signs_consistent_with_ai_generation</code>: “Signs consistent with AI generation were detected. This is a screening result, not proof.”", "Hold the transaction; verify the caller on a number already saved."],
@@ -391,12 +428,12 @@ def main():
     if ex.exists():
         H.append("<p><b>API on a real file.</b></p><pre style='font-size:8.5pt;background:#f6f6f6;padding:8px'>" + esc(ex.read_text()) + "</pre>")
 
-    H.append("<h2>7. Discussion</h2>")
+    H.append("<h2>8. Discussion</h2>")
     H.append("<p><b>False positives versus false negatives.</b> In fraud prevention a missed fake (false negative) costs the victim money; a false alarm (false positive) costs a genuine "
              "caller trust and, in a legal setting, can discredit a real person. The three-band design limits the harm of both: high scores trigger cheap verification rather than "
              "accusation, and the inconclusive band sends uncertain cases to a person.</p>")
     H.append(f"<p><b>The Urdu gap.</b> {sent_urdu()} None of the models saw Urdu in training; a small Urdu fine-tune on consented or licensed speech is the next step.</p>")
-    H.append(f"<p><b>Adversarial robustness.</b> {sent_adv()} Detector hardening (Section 6) is therefore an ongoing process, not a one-off.</p>")
+    H.append(f"<p><b>Adversarial robustness.</b> {sent_adv()} Detector hardening (Section 7) is therefore an ongoing process, not a one-off.</p>")
     H.append(f"<p><b>Calibration.</b> {sent_cal()}</p>")
     H.append("<p><b>Privacy versus retraining.</b> Not storing audio protects users but prevents learning from real attacks. Retraining on user audio would require explicit, "
              "revocable consent and a retention policy; we leave it off by default.</p>")
@@ -406,7 +443,7 @@ def main():
              "(iii) the Urdu set has 17 speakers and only two generators, and contains some duplicate files; (iv) replay and partial fakes are out of scope; "
              "(v) the consented WhatsApp round-trip test and Swagger screenshots are pending; (vi) LUMS Urdu is non-commercial, so a commercial version must re-source Urdu data.</p>")
 
-    H.append("<h2>8. Conclusion and next steps</h2>")
+    H.append("<h2>9. Conclusion and next steps</h2>")
     H.append(f"<p>We built a working, versioned voice-screening component (<code>{esc(res['model_version'])}</code>) with one shared preprocessing path, three models, "
              "a full evaluation on unseen attacks, codecs, adversarial attacks and Urdu, and a security response that turns scores into actions and evidence. "
              "Next: train on the full ASVspoof 5 training set and fine-tune the XLS-R front end; add a small consented Urdu fine-tune; run the consented WhatsApp round-trip test; "
