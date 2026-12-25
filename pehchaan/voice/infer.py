@@ -43,7 +43,7 @@ class VoiceDetector:
             self.torch = torch
             self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
             self.model = build(self.name)
-            self.model.load_state_dict(torch.load(mdir / "model.pt", map_location="cpu"))
+            self.model.load_state_dict(torch.load(mdir / "model.pt", map_location="cpu", weights_only=True, mmap=True))
             self.model.to(self.device).eval()
 
     def _raw_scores(self, windows: list[np.ndarray]) -> np.ndarray:

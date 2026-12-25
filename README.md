@@ -62,6 +62,20 @@ uvicorn pehchaan.api.app:app --port 8000   # web page at http://localhost:8000/ 
 python -m pehchaan.mcp_server              # MCP (stdio): check_audio
 ```
 
+### Deploy (Hugging Face Space)
+
+`deploy/hf_space/` holds a self-contained CPU image: code, config and only the deployed model's
+weights are copied in, and XLS-R is built from its config (`PEHCHAAN_SSL_FROM_CONFIG=1`) because
+`model.pt` already holds every weight. The build loads the model once, so a broken image fails to build. It needs about 2.3 GB of RAM.
+Hugging Face now requires a PRO account for Docker Spaces; the same image runs on any Docker host.
+
+```powershell
+hf auth login
+python scripts/deploy_space.py --stage <empty folder>                         # build context only
+docker build -t pehchaan-space <folder>; docker run -p 7860:7860 pehchaan-space  # test locally
+python scripts/deploy_space.py --stage <empty folder> --push <user>/<space>   # create or update the Space
+```
+
 ## Output contract
 
 ```json

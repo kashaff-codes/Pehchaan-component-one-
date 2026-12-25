@@ -235,8 +235,14 @@ class XLSRAASIST(nn.Module):
 
     def __init__(self, hf_name="facebook/wav2vec2-xls-r-300m", freeze_frontend=True, n_samples=64000, unfreeze_top=0):
         super().__init__()
-        from transformers import Wav2Vec2Model
-        self.ssl = Wav2Vec2Model.from_pretrained(hf_name)
+        import os
+        from transformers import Wav2Vec2Config, Wav2Vec2Model
+        if os.environ.get("PEHCHAAN_SSL_FROM_CONFIG"):
+            # deployment: model.pt already holds every XLS-R weight, so build the architecture
+            # from config.json only and skip downloading the 1.2 GB pretrained checkpoint
+            self.ssl = Wav2Vec2Model(Wav2Vec2Config.from_pretrained(hf_name))
+        else:
+            self.ssl = Wav2Vec2Model.from_pretrained(hf_name)
         self.ssl.config.mask_time_prob = 0.0
         self.freeze = freeze_frontend
         if freeze_frontend:
