@@ -69,6 +69,10 @@ weights are copied in, and XLS-R is built from its config (`PEHCHAAN_SSL_FROM_CO
 `model.pt` already holds every weight. The build loads the model once, so a broken image fails to build. It needs about 2.3 GB of RAM.
 Hugging Face now requires a PRO account for Docker Spaces; the same image runs on any Docker host.
 
+To share it from this PC for free, `scripts\host_tunnel.ps1 start` runs the image plus a Cloudflare
+quick tunnel and prints a public `https://….trycloudflare.com` link (`url` reprints it, `stop` ends it).
+The link lives only while the PC and Docker run, and changes on every start.
+
 ```powershell
 hf auth login
 python scripts/deploy_space.py --stage <empty folder>                         # build context only
