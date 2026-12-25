@@ -58,7 +58,7 @@ partitions are kept; nothing is re-split.
 python scripts/run_all.py                  # extract -> manifest -> augment -> train x3 -> evaluate -> report
 python scripts/run_all.py --from evaluate  # redo from a step
 pytest -q
-uvicorn pehchaan.api.app:app --port 8000   # Swagger UI at http://localhost:8000/docs
+uvicorn pehchaan.api.app:app --port 8000   # web page at http://localhost:8000/ , Swagger UI at /docs
 python -m pehchaan.mcp_server              # MCP (stdio): check_audio
 ```
 

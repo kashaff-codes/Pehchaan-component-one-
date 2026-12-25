@@ -8,6 +8,8 @@ from __future__ import annotations
 from pathlib import Path
 
 from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from ..common import contract
 from ..voice import audio, config
@@ -15,6 +17,14 @@ from ..voice import audio, config
 cfg = config.load()
 app = FastAPI(title="Pehchaan", version=cfg.model_version,
               description="Screening for AI-generated media. Results are screening results, not proof.")
+
+STATIC = Path(__file__).with_name("static")
+app.mount("/static", StaticFiles(directory=STATIC), name="static")
+
+
+@app.get("/", include_in_schema=False)
+def index():
+    return FileResponse(STATIC / "index.html")
 
 
 @app.get("/health")
@@ -30,7 +40,7 @@ def model_info():
     except FileNotFoundError as e:
         raise HTTPException(503, str(e))
     return {"model_version": d.version, "model": d.name, "selected_by": d.meta.get("selected_by"),
-            "bands": {"low": d.bands.low, "high": d.bands.high}, "labels": contract.STATEMENTS,
+            "bands": {"low": d.bands.low, "high": d.bands.high}, "labels": contract.STATEMENTS, "actions": contract.ACTIONS,
             "window_s": cfg.audio.window_s, "hop_s": cfg.audio.hop_s, "sample_rate": audio.SR,
             "accepted": cfg.api.allowed_ext, "max_upload_mb": cfg.api.max_upload_mb,
             "max_duration_s": cfg.api.max_duration_s}

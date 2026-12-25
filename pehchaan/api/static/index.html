@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pehchaan voice check</title>
+<meta name="description" content="Screen a voice clip for signs of AI generation. A screening result, not proof.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="bar">
+  <div class="container bar__in">
+    <a class="wordmark" href="/">Pehchaan</a>
+    <span class="bar__what">Voice check</span>
+    <span class="chip chip--cool measured" id="model-chip">model loading</span>
+    <a class="bar__link" href="/docs">API reference</a>
+  </div>
+</header>
+
+<main class="container main">
+  <div class="intro">
+    <h1>Is this voice cloned?</h1>
+    <p class="lead">Upload or record a voice note. Pehchaan scores it for signs of AI generation.</p>
+  </div>
+
+  <div class="panels work">
+    <section class="panel input" aria-labelledby="in-h">
+      <h2 id="in-h">The clip</h2>
+
+      <form id="check-form" class="drop" novalidate>
+        <input id="file" name="file" type="file" class="visually-hidden" accept=".wav,.mp3,.ogg,.opus,.m4a,.flac,audio/*">
+        <label for="file" class="drop__zone" id="drop-zone">
+          <span class="drop__title">Drop an audio file here</span>
+          <span class="drop__sub" id="accepted">wav, mp3, ogg, opus, m4a or flac, up to 25 MB and 10 minutes</span>
+          <span class="btn btn--quiet drop__pick" aria-hidden="true">Choose a file</span>
+        </label>
+
+        <div class="record">
+          <button type="button" class="btn btn--quiet" id="rec-btn" aria-pressed="false">Record a clip</button>
+          <span class="record__time measured" id="rec-time" aria-live="polite"></span>
+        </div>
+
+        <div class="picked" id="picked" hidden>
+          <p class="picked__name" id="picked-name"></p>
+          <audio id="player" controls preload="metadata"></audio>
+        </div>
+
+        <button type="submit" class="btn btn--primary" id="check-btn" disabled>Check this voice</button>
+        <p class="help" id="help" aria-live="polite"></p>
+      </form>
+
+      <p class="privacy">The clip is processed in memory and is never stored or logged. Only its SHA-256 fingerprint is returned.</p>
+    </section>
+
+    <section class="panel result" aria-labelledby="out-h" aria-live="polite" aria-busy="false" id="result">
+      <h2 id="out-h">The reading</h2>
+
+      <div class="state state--empty" id="st-empty">
+        <p class="state__title">No clip checked yet.</p>
+        <p class="state__body">Choose or record a clip on the left. The score, the band it falls in and a per-segment trace appear here.</p>
+      </div>
+
+      <div class="state state--loading" id="st-loading" hidden>
+        <div class="skel skel--reading"></div>
+        <div class="skel skel--line"></div>
+        <div class="skel skel--meter"></div>
+        <div class="skel skel--trace"></div>
+        <p class="state__body">Decoding and scoring in 4 second windows.</p>
+      </div>
+
+      <div class="state state--error" id="st-error" hidden>
+        <p class="state__title">That clip could not be checked.</p>
+        <p class="state__body" id="err-msg"></p>
+      </div>
+
+      <div class="full" id="st-full" hidden>
+        <div class="verdict" id="verdict">
+          <p class="reading" id="score">0.00</p>
+          <div class="verdict__text">
+            <p class="verdict__label" id="label"></p>
+            <p class="verdict__statement" id="statement"></p>
+            <p class="verdict__action" id="action"></p>
+          </div>
+        </div>
+
+        <figure class="meter" aria-label="Where the score falls on the three bands">
+          <div class="meter__track">
+            <span class="meter__band meter__band--no" id="band-no"></span>
+            <span class="meter__band meter__band--mid" id="band-mid"></span>
+            <span class="meter__band meter__band--yes" id="band-yes"></span>
+            <span class="meter__pin" id="pin"></span>
+          </div>
+          <figcaption class="meter__keys">
+            <span>No signs detected</span>
+            <span>Inconclusive</span>
+            <span>Signs consistent with AI generation</span>
+          </figcaption>
+        </figure>
+
+        <figure class="trace">
+          <figcaption class="trace__cap">Score per window, 4 seconds each, 2 second hop</figcaption>
+          <div class="trace__plot" id="trace" role="img"></div>
+          <div class="trace__axis measured"><span>0 s</span><span id="dur-end"></span></div>
+        </figure>
+
+        <dl class="evidence">
+          <div><dt>SHA-256</dt><dd class="measured hash" id="sha"></dd></div>
+          <div><dt>Checked at</dt><dd class="measured" id="ts"></dd></div>
+          <div><dt>Duration</dt><dd class="measured" id="dur"></dd></div>
+          <div><dt>Model</dt><dd class="measured" id="ver"></dd></div>
+        </dl>
+
+        <div class="full__actions">
+          <button type="button" class="btn btn--quiet" id="copy-btn">Copy the record as JSON</button>
+          <span class="help" id="copy-help" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <p class="caveat">A screening result, not proof. Decisions about a person or a payment need a second check on a number already saved.</p>
+</main>
+
+<footer class="foot">
+  <div class="container foot__in">
+    <p>Pehchaan voice module, CSC-407 Information Security, Bahria University Karachi.</p>
+    <a href="https://github.com/kashaff-codes/Pehchaan-component-one-">Source and model card on GitHub</a>
+  </div>
+</footer>
+
+<noscript><p class="container noscript">This page needs JavaScript to send a clip. The API itself works without it: POST a file to /v1/voice/check.</p></noscript>
+<script src="/static/app.js" defer></script>
+</body>
+</html>
