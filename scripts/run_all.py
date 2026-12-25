@@ -1,4 +1,5 @@
-"""Resumable pipeline: extract -> manifest -> augment -> train x3 -> evaluate -> report.
+"""Resumable pipeline: extract -> manifest -> Urdu speaker split -> augment -> train x3 -> fusion -> evaluate
+-> per-channel calibration -> report.
 
 Each step writes its outputs and is skipped next time if they exist. Fix a failing step and re-run;
 use --from STEP to force that step and everything after it.
@@ -22,7 +23,7 @@ import pandas as pd  # noqa: E402
 
 from pehchaan.voice import config, data  # noqa: E402
 
-STEPS = ["extract", "manifest", "augment", "train_lfcc_rf", "train_aasist", "train_xlsr", "evaluate", "report"]
+STEPS = ["extract", "manifest", "urdu_split", "augment", "train_lfcc_rf", "train_aasist", "train_xlsr", "fuse", "evaluate", "channel", "report"]
 
 
 def R(*p) -> Path:
@@ -36,11 +37,14 @@ def done(step: str) -> bool:
         # each data step also needs its files under the work folder before it counts as done
         "extract": R("extract.json").exists() and any((Path(config.load().paths.work) / "asvspoof5").glob("*.flac")),
         "manifest": data.manifest_path().exists() and (cache / "train.npy").exists(),
+        "urdu_split": (cache / "urdu_train.npy").exists() or not config.load().subset.get("urdu_finetune"),
         "augment": (cache / "train_aug.npy").exists() or not config.load().augment.enabled,
         "train_lfcc_rf": R("scores", "lfcc_rf_dev.csv").exists(),
         "train_aasist": R("scores", "aasist_dev.csv").exists(),
         "train_xlsr": R("scores", "xlsr_dev.csv").exists(),
+        "fuse": R("scores", "fusion_dev.csv").exists(),
         "evaluate": R("results.json").exists(),
+        "channel": R("channel_calibration.json").exists(),
         "report": R("REPORT_DRAFT.md").exists(),
     }[step]
 
@@ -74,6 +78,8 @@ def step_manifest():
 def step_augment():
     d = data.augment_cache("train", config.load().seed)
     d.aug.value_counts().head(20).to_csv(R("augmentation_ops.csv"))
+    if (Path(config.load().paths.work) / "cache" / "urdu_train.npy").exists():
+        data.augment_cache("urdu_train", config.load().seed + 1)
 
 
 def step_train(name):
@@ -83,6 +89,11 @@ def step_train(name):
         train.run_lfcc_rf(man)
     else:
         train.run_neural(name, man)
+
+
+def _script(name, *args):
+    import subprocess
+    subprocess.run([sys.executable, str(Path(__file__).parent / name), *args], check=True)
 
 
 def step_evaluate():
@@ -96,6 +107,8 @@ def step_report():
 
 
 RUN = {"extract": step_extract, "manifest": step_manifest, "augment": step_augment,
+       "urdu_split": lambda: _script("urdu_split.py"), "fuse": lambda: _script("fuse.py"),
+       "channel": lambda: _script("channel_calibration.py"),
        "train_lfcc_rf": lambda: step_train("lfcc_rf"), "train_aasist": lambda: step_train("aasist"),
        "train_xlsr": lambda: step_train("xlsr"), "evaluate": step_evaluate, "report": step_report}
 

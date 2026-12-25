@@ -20,8 +20,9 @@ from sklearn.metrics import roc_curve
 
 from . import config, data, metrics
 
-MODELS = ["lfcc_rf", "aasist", "xlsr"]
-NICE = {"lfcc_rf": "LFCC + Random Forest", "aasist": "AASIST", "xlsr": "XLS-R + AASIST"}
+MODELS = ["lfcc_rf", "aasist", "xlsr", "fusion"]  # fusion: scripts/fuse.py (analysis only, never deployed)
+NICE = {"lfcc_rf": "LFCC + Random Forest", "aasist": "AASIST", "xlsr": "XLS-R + AASIST", "fusion": "Fusion (all three)"}
+SINGLE = ["lfcc_rf", "aasist", "xlsr"]
 
 
 def rdir(*p) -> Path:
@@ -239,10 +240,10 @@ def run(with_latency: bool = True) -> dict:
            "shortcut_check": _clean(shortcut_check(man)),
            "counts": man.groupby(["cache", "label"]).size().rename("n").reset_index().to_dict("records")}
     if with_latency:
-        out["latency_ms_per_4s_segment"] = _clean(latency(list(all_r)))
+        out["latency_ms_per_4s_segment"] = _clean(latency([m for m in all_r if m in SINGLE]))
     # deployed model = lowest dev EER (selection on dev only)
     if all_r:
-        best = min(all_r, key=lambda m: all_r[m]["dev"]["eer"])
+        best = min([m for m in all_r if m in SINGLE], key=lambda m: all_r[m]["dev"]["eer"])
         dep = {"model": best, "model_version": cfg.model_version, "calibration": all_r[best]["calibration"],
                "threshold_prob": all_r[best]["threshold_prob"], "bands": dict(cfg.bands),
                "selected_by": "lowest dev EER"}

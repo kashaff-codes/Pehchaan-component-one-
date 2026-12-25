@@ -1,4 +1,4 @@
-# Pehchaan: voice module (`pehchaan-voice-0.1`)
+# Pehchaan: voice module (`pehchaan-voice-0.2`)
 
 Screens speech for signs of cloning or synthesis, as a defence against voice-impersonation
 social engineering (vishing). Built for the Information Security CCP (CSC-407) as a real
@@ -73,7 +73,7 @@ python -m pehchaan.mcp_server              # MCP (stdio): check_audio
   "duration_s": 42.0,
   "segments": [{"start_s": 12.0, "end_s": 16.0, "score": 0.91}],
   "sha256": "<hash of the uploaded file>",
-  "model_version": "pehchaan-voice-0.1",
+  "model_version": "pehchaan-voice-0.2",
   "timestamp": "<ISO time with +05:00>"
 }
 ```

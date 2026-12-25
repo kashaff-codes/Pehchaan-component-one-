@@ -138,3 +138,10 @@ def to_int16(x: np.ndarray) -> np.ndarray:
 
 def from_int16(x: np.ndarray) -> np.ndarray:
     return (x.astype(np.float32) / 32767.0)
+
+
+def highband_ratio(x: np.ndarray, sr: int = SR, cutoff_hz: float = 4000.0) -> float:
+    """Share of spectral energy above cutoff_hz. Phone (8 kHz) audio has almost none above 4 kHz."""
+    P = np.abs(np.fft.rfft(np.asarray(x, np.float64))) ** 2
+    f = np.fft.rfftfreq(len(x), 1 / sr)
+    return float(P[f >= cutoff_hz].sum() / (P.sum() + 1e-20))

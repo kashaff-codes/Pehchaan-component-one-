@@ -1,0 +1,6 @@
+{
+  "note": "XLS-R + AASIST Urdu EER on the 11 held-out speakers, recomputed from each earlier step's saved scores",
+  "baseline v0.1": 0.1121,
+  "1b": 0.0992,
+  "2": 0.1004
+}

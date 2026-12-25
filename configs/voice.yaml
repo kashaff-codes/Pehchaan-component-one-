@@ -1,5 +1,5 @@
 # Pehchaan voice module (pehchaan-voice-0.1): every tunable value lives here.
-model_version: pehchaan-voice-0.1
+model_version: pehchaan-voice-0.2
 seed: 42
 
 paths:
@@ -22,17 +22,20 @@ audio:
 
 subset:
   # Target sizes from the plan. The sampler takes what has been downloaded and records the real counts.
-  train: 20000
+  train: 60000                    # all downloaded training clips (one full archive, flac_T_aa)
   dev: 5000
   eval: 10000
   urdu: 4000
+  urdu_finetune: true              # add the Urdu fine-tune speakers (scripts/urdu_split.py) to training
   balance_train: false              # sprint: too few real clips in the downloaded prefix to balance; weighted loss instead
 
 augment:
   enabled: true
   copies_per_clip: 1                # one augmented copy per training clip (offline)
-  codecs: [opus, amr, mp3]          # skipped (and logged) if the local ffmpeg lacks the encoder
+  codecs: [opus, amr, mp3]           # skipped (and logged) if the local ffmpeg lacks the encoder
   p_codec: 0.5
+  p_encodec: 0.0                    # neural codec round trip (EnCodec 24 kHz), as in eval codecs C04/C07
+  encodec_bandwidths: [1.5, 3.0, 6.0, 12.0]
   p_narrowband: 0.3                 # 8 kHz down/up
   p_noise: 0.4
   snr_db: [5, 30]
@@ -57,17 +60,18 @@ models:
     lr: 1.0e-4
     weight_decay: 1.0e-4
     patience: 5
-    max_minutes: 8                # wall-clock training budget (sprint); logged as stop reason
+    max_minutes: 45                 # wall-clock training budget; logged as stop reason
   xlsr:
     hf_name: facebook/wav2vec2-xls-r-300m
-    freeze_frontend: true           # 8 GB GPU: front end frozen, back end trained. Reported as such.
+    freeze_frontend: true           # 8 GB GPU: lower layers frozen; see unfreeze_top
+    unfreeze_top: 4                 # fine-tune only the top k transformer layers (0 = fully frozen)
     epochs: 15
     batch_size: 12
     lr: 1.0e-4
-    lr_frontend: 1.0e-6
+    lr_frontend: 1.0e-5             # learning rate of the unfrozen XLS-R layers
     weight_decay: 1.0e-4
-    patience: 5
-    max_minutes: 10
+    patience: 4
+    max_minutes: 40
 
 bands:
   # Calibrated probability that the speech is synthetic -> band.

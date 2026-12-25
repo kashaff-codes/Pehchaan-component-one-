@@ -27,6 +27,10 @@ class VoiceDetector:
         self.version = self.meta["model_version"]
         c = self.meta["calibration"]
         self.cal = Calibrator(c["a"], c["b"])
+        # per-channel calibration (scripts/channel_calibration.py): phone-band audio gets its own
+        n = self.meta.get("calibration_narrowband")
+        self.cal_nb = Calibrator(n["a"], n["b"]) if n else None
+        self.nb_cut = self.meta.get("nb_highband_ratio_cut")
         b = self.meta.get("bands") or dict(cfg.bands)
         self.bands = contract.Bands(low=b["low"], high=b["high"])
         mdir = p.parent / self.name
@@ -66,7 +70,10 @@ class VoiceDetector:
         if len(c) / audio.SR < cfg.audio.min_duration_s:
             raise audio.AudioDecodeError("too little speech after trimming silence")
         wins = audio.inference_windows(c)
-        probs = self.cal.prob(self._raw_scores([w.audio for w in wins]))
+        cal = self.cal
+        if self.cal_nb is not None and audio.highband_ratio(c) < self.nb_cut:
+            cal = self.cal_nb  # phone-band (8 kHz) audio
+        probs = cal.prob(self._raw_scores([w.audio for w in wins]))
         segs = [contract.Segment(w.start_s, w.end_s, float(p)) for w, p in zip(wins, probs)]
         score = float(max(probs))  # recording score = highest segment score
         r = contract.make_result(modality="audio", score=score, bands=self.bands, sha256=contract.sha256_bytes(data),

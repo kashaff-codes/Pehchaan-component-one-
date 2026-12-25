@@ -173,7 +173,7 @@ def _prep_one(path: str):
         return path, None, {"error": f"{type(e).__name__}: {str(e)[:80]}"}
 
 
-def preprocess(df: pd.DataFrame, name: str, workers: int = 8) -> pd.DataFrame:
+def preprocess(df: pd.DataFrame, name: str, workers: int = 4) -> pd.DataFrame:
     """Cache clips for a split into work/cache/<name>.npy; returns manifest rows (dedup by sha256)."""
     cache = Path(config.load().paths.work) / "cache"
     cache.mkdir(parents=True, exist_ok=True)
@@ -207,19 +207,39 @@ def _aug_one(args):
     return audio.to_int16(audio.fix_length(y, len(clip))), d
 
 
-def augment_cache(name: str = "train", seed: int = 42, workers: int = 8) -> pd.DataFrame:
-    """Offline augmentation of the cached training clips -> <name>_aug.npy (same row order)."""
+def augment_cache(name: str = "train", seed: int = 42, workers: int = 4, chunk: int = 2000) -> pd.DataFrame:
+    """Offline augmentation of the cached training clips -> <name>_aug.npy (same row order).
+
+    Streams: the input is memory-mapped and the output written chunk by chunk to a memory-mapped
+    .npy, so RAM stays at a few hundred MB whatever the size of the training set."""
     from .augment import available_codecs
     cache = Path(config.load().paths.work) / "cache"
-    X = np.load(cache / f"{name}.npy")
-    jobs = [(X[i], seed * 1_000_003 + i) for i in range(len(X))]
-    out, desc = [], []
+    X = np.load(cache / f"{name}.npy", mmap_mode="r")
+    tmp = cache / f"{name}_aug.tmp.npy"
+    out = np.lib.format.open_memmap(tmp, mode="w+", dtype=np.int16, shape=X.shape)
+    desc = []
+    c = config.load().augment
+    rng_e = np.random.default_rng(seed + 7)
+    sel_all = np.where(rng_e.random(len(X)) < c.get("p_encodec", 0))[0] if c.get("p_encodec", 0) > 0 else np.array([], int)
     with ProcessPoolExecutor(max_workers=workers) as ex:
-        for y, d in tqdm(ex.map(_aug_one, jobs, chunksize=16), total=len(jobs), desc="augment"):
-            out.append(y); desc.append(d)
-    np.save(cache / f"{name}_aug.npy", np.stack(out))
-    info = {"codecs_available": available_codecs(), "n": len(out)}
-    (Path(config.path("results")) / "augmentation.json").write_text(json.dumps(info, indent=2))
+        for s0 in tqdm(range(0, len(X), chunk), desc=f"augment {name}"):
+            jobs = [(np.array(X[i]), seed * 1_000_003 + i) for i in range(s0, min(len(X), s0 + chunk))]
+            res = list(ex.map(_aug_one, jobs, chunksize=16))
+            out[s0:s0 + len(res)] = np.stack([r[0] for r in res])
+            desc += [r[1] for r in res]
+    # neural codec (EnCodec) on a share of the augmented copies; after an MP3 round trip this is C07-like
+    if len(sel_all):
+        from .augment import encodec_roundtrip_batch
+        for s0 in range(0, len(sel_all), chunk):
+            sel = sel_all[s0:s0 + chunk]
+            y, d = encodec_roundtrip_batch(audio.from_int16(out[sel]), rng_e, c.encodec_bandwidths)
+            out[sel] = audio.to_int16(y)
+            for k, i in enumerate(sel):
+                desc[i] = (desc[i] + "+" if desc[i] != "none" else "") + d[k]
+    out.flush(); del out
+    tmp.replace(cache / f"{name}_aug.npy")
+    info = {"codecs_available": available_codecs(), "n": len(X), "encodec": int(len(sel_all))}
+    (Path(config.path("results")) / ("augmentation.json" if name == "train" else f"augmentation_{name}.json")).write_text(json.dumps(info, indent=2))
     return pd.DataFrame({"aug": desc})
 
 

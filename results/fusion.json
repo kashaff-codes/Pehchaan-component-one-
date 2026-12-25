@@ -1,0 +1,13 @@
+{
+  "models": [
+    "lfcc_rf",
+    "aasist",
+    "xlsr"
+  ],
+  "weights": {
+    "lfcc_rf": 1.0595,
+    "aasist": -0.1734,
+    "xlsr": 3.0846
+  },
+  "bias": 12.2309
+}

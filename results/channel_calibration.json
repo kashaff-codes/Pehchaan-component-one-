@@ -1,0 +1,131 @@
+{
+  "model": "xlsr",
+  "calibration_narrowband": {
+    "a": 2.307692153224034,
+    "b": 8.634841472119987,
+    "method": "platt_balanced_on_dev_phone"
+  },
+  "threshold_prob_narrowband": 0.39972183370137315,
+  "nb_highband_ratio_cut": 0.0007895325937544131,
+  "detector_balanced_acc_on_dev": 0.9626776065639384,
+  "dev_phone_eer": 0.022108561899833262,
+  "rows": [
+    {
+      "codec": "all",
+      "n": 10002,
+      "share_routed_narrowband": 0.3707258548290342,
+      "fpr_global": 0.08553580009610764,
+      "fnr_global": 0.017422042671379877,
+      "fpr_per_channel": 0.08361364728495915,
+      "fnr_per_channel": 0.01830576947355132
+    },
+    {
+      "codec": "-",
+      "n": 2318,
+      "share_routed_narrowband": 0.08369283865401209,
+      "fpr_global": 0.01744186046511628,
+      "fnr_global": 0.01609322974472808,
+      "fpr_per_channel": 0.01744186046511628,
+      "fnr_per_channel": 0.01609322974472808
+    },
+    {
+      "codec": "C01",
+      "n": 737,
+      "share_routed_narrowband": 0.23202170963364993,
+      "fpr_global": 0.04430379746835443,
+      "fnr_global": 0.0069084628670120895,
+      "fpr_per_channel": 0.04430379746835443,
+      "fnr_per_channel": 0.0069084628670120895
+    },
+    {
+      "codec": "C02",
+      "n": 735,
+      "share_routed_narrowband": 0.1292517006802721,
+      "fpr_global": 0.07586206896551724,
+      "fnr_global": 0.01694915254237288,
+      "fpr_per_channel": 0.07586206896551724,
+      "fnr_per_channel": 0.01694915254237288
+    },
+    {
+      "codec": "C03",
+      "n": 694,
+      "share_routed_narrowband": 0.1037463976945245,
+      "fpr_global": 0.08571428571428572,
+      "fnr_global": 0.018050541516245487,
+      "fpr_per_channel": 0.08571428571428572,
+      "fnr_per_channel": 0.018050541516245487
+    },
+    {
+      "codec": "C04",
+      "n": 703,
+      "share_routed_narrowband": 0.12233285917496443,
+      "fpr_global": 0.22377622377622378,
+      "fnr_global": 0.014285714285714285,
+      "fpr_per_channel": 0.22377622377622378,
+      "fnr_per_channel": 0.014285714285714285
+    },
+    {
+      "codec": "C05",
+      "n": 697,
+      "share_routed_narrowband": 0.08751793400286945,
+      "fpr_global": 0.04929577464788732,
+      "fnr_global": 0.014414414414414415,
+      "fpr_per_channel": 0.04929577464788732,
+      "fnr_per_channel": 0.014414414414414415
+    },
+    {
+      "codec": "C06",
+      "n": 629,
+      "share_routed_narrowband": 0.2766295707472178,
+      "fpr_global": 0.015037593984962405,
+      "fnr_global": 0.02217741935483871,
+      "fpr_per_channel": 0.015037593984962405,
+      "fnr_per_channel": 0.02217741935483871
+    },
+    {
+      "codec": "C07",
+      "n": 723,
+      "share_routed_narrowband": 0.12309820193637622,
+      "fpr_global": 0.37748344370860926,
+      "fnr_global": 0.015734265734265736,
+      "fpr_per_channel": 0.37748344370860926,
+      "fnr_per_channel": 0.015734265734265736
+    },
+    {
+      "codec": "C08",
+      "n": 718,
+      "share_routed_narrowband": 1.0,
+      "fpr_global": 0.08571428571428572,
+      "fnr_global": 0.02422145328719723,
+      "fpr_per_channel": 0.07857142857142857,
+      "fnr_per_channel": 0.02768166089965398
+    },
+    {
+      "codec": "C09",
+      "n": 622,
+      "share_routed_narrowband": 1.0,
+      "fpr_global": 0.07246376811594203,
+      "fnr_global": 0.022727272727272728,
+      "fpr_per_channel": 0.07246376811594203,
+      "fnr_per_channel": 0.028925619834710745
+    },
+    {
+      "codec": "C10",
+      "n": 725,
+      "share_routed_narrowband": 1.0,
+      "fpr_global": 0.10526315789473684,
+      "fnr_global": 0.015706806282722512,
+      "fpr_per_channel": 0.08552631578947369,
+      "fnr_per_channel": 0.017452006980802792
+    },
+    {
+      "codec": "C11",
+      "n": 701,
+      "share_routed_narrowband": 1.0,
+      "fpr_global": 0.024390243902439025,
+      "fnr_global": 0.025951557093425604,
+      "fpr_per_channel": 0.024390243902439025,
+      "fnr_per_channel": 0.02768166089965398
+    }
+  ]
+}

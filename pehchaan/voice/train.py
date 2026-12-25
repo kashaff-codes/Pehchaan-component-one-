@@ -51,11 +51,19 @@ def train_arrays(man: pd.DataFrame):
     tr = man[man.cache == "train"].sort_values("cache_index")
     X = data.load_cache("train")
     y = tr.label.to_numpy()
-    aug_p = Path(config.load().paths.work) / "cache" / "train_aug.npy"
-    if config.load().augment.enabled and aug_p.exists():
-        Xa = np.load(aug_p, mmap_mode="r")
-        return [X, Xa], np.concatenate([y, y])
-    return [X], y
+    cache = Path(config.load().paths.work) / "cache"
+    arrays, ys = [X], [y]
+    aug = config.load().augment.enabled
+    if aug and (cache / "train_aug.npy").exists():
+        arrays.append(np.load(cache / "train_aug.npy", mmap_mode="r")); ys.append(y)
+    # Urdu fine-tune speakers (scripts/urdu_split.py); their speakers never appear in urdu_test
+    ur = man[man.cache == "urdu_train"].sort_values("cache_index")
+    if config.load().subset.get("urdu_finetune") and len(ur):
+        yu = ur.label.to_numpy()
+        arrays.append(data.load_cache("urdu_train")); ys.append(yu)
+        if aug and (cache / "urdu_train_aug.npy").exists():
+            arrays.append(np.load(cache / "urdu_train_aug.npy", mmap_mode="r")); ys.append(yu)
+    return arrays, np.concatenate(ys)
 
 
 def caches_to_score(man: pd.DataFrame) -> list[str]:
@@ -96,7 +104,7 @@ def build(name: str):
     n = audio.window_samples()
     if name == "aasist":
         return AASIST(n)
-    return XLSRAASIST(c["hf_name"], c["freeze_frontend"], n)
+    return XLSRAASIST(c["hf_name"], c["freeze_frontend"], n, c.get("unfreeze_top", 0))
 
 
 @torch.no_grad()
@@ -121,7 +129,7 @@ def run_neural(name: str, man: pd.DataFrame, max_minutes: float | None = None):
     pos_w = torch.tensor([(y == 0).sum() / max(1, (y == 1).sum())], device=device, dtype=torch.float32)
     lossf = nn.BCEWithLogitsLoss(pos_weight=pos_w)
     params = [p for p in model.parameters() if p.requires_grad]
-    if name == "xlsr" and not c["freeze_frontend"]:
+    if name == "xlsr" and (not c["freeze_frontend"] or c.get("unfreeze_top")):
         ssl = set(id(p) for p in model.ssl.parameters())
         groups = [{"params": [p for p in params if id(p) in ssl], "lr": c["lr_frontend"]},
                   {"params": [p for p in params if id(p) not in ssl], "lr": c["lr"]}]
@@ -179,6 +187,7 @@ def run_neural(name: str, man: pd.DataFrame, max_minutes: float | None = None):
     settings = dict(c); settings["stopped"] = stopped
     log_run({"timestamp": datetime.now().isoformat(timespec="seconds"), "model": name, "settings": json.dumps(settings),
              "n_train": len(y), "epochs": ep, "dev_eer": e, "dev_f1": f1, "train_time_s": round(train_time, 1),
-             "frontend": "sinc" if name == "aasist" else ("XLS-R frozen" if c["freeze_frontend"] else "XLS-R fine-tuned")})
+             "frontend": "sinc" if name == "aasist" else (f"XLS-R top {c.get('unfreeze_top')} layers fine-tuned" if c.get("unfreeze_top")
+                                                       else "XLS-R frozen" if c["freeze_frontend"] else "XLS-R fine-tuned")})
     print(f"[{name}] best dev EER {e:.4f} F1 {f1:.4f} ({train_time:.0f}s, {stopped})")
     del model; torch.cuda.empty_cache()

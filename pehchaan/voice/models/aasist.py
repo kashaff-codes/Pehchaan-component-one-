@@ -229,9 +229,11 @@ class XLSRAASIST(nn.Module):
 
     With freeze_frontend=True the SSL model is frozen and a learnable softmax-weighted sum of its
     hidden layers feeds the back end (fits an 8 GB GPU); otherwise the front end is fine-tuned.
+    unfreeze_top=k (with freeze_frontend=True) fine-tunes only the top k transformer layers: the
+    frozen lower layers need no gradients or stored activations, so this still fits 8 GB.
     """
 
-    def __init__(self, hf_name="facebook/wav2vec2-xls-r-300m", freeze_frontend=True, n_samples=64000):
+    def __init__(self, hf_name="facebook/wav2vec2-xls-r-300m", freeze_frontend=True, n_samples=64000, unfreeze_top=0):
         super().__init__()
         from transformers import Wav2Vec2Model
         self.ssl = Wav2Vec2Model.from_pretrained(hf_name)
@@ -240,6 +242,11 @@ class XLSRAASIST(nn.Module):
         if freeze_frontend:
             self.ssl.requires_grad_(False)
             self.ssl.eval()
+        self.unfreeze_top = int(unfreeze_top or 0)
+        if freeze_frontend and self.unfreeze_top:
+            for layer in self.ssl.encoder.layers[-self.unfreeze_top:]:
+                layer.requires_grad_(True)
+            self.ssl.encoder.layer_norm.requires_grad_(True)
         n_layers = self.ssl.config.num_hidden_layers + 1
         self.layer_w = nn.Parameter(torch.zeros(n_layers))
         d = self.ssl.config.hidden_size
@@ -260,7 +267,7 @@ class XLSRAASIST(nn.Module):
 
     def _ssl(self, x):
         x = (x - x.mean(dim=1, keepdim=True)) / (x.std(dim=1, keepdim=True) + 1e-7)
-        if self.freeze:
+        if self.freeze and not self.unfreeze_top:
             with torch.no_grad():
                 hs = self.ssl(x, output_hidden_states=True).hidden_states
         else:

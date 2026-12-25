@@ -18,6 +18,7 @@ CODEC_ARGS = {
     "opus": (["-c:a", "libopus"], "ogg", 16000, [6, 12, 16, 24, 32]),
     "amr": (["-c:a", "libopencore_amrnb"], "amr", 8000, [4.75, 7.95, 12.2]),
     "mp3": (["-c:a", "libmp3lame"], "mp3", 16000, [16, 32, 64]),
+    "aac": (["-c:a", "aac"], "adts", 16000, [16, 32, 64]),
 }
 
 
@@ -27,7 +28,7 @@ def available_codecs() -> list[str]:
         out = subprocess.run([_ffmpeg_exe(), "-hide_banner", "-encoders"], capture_output=True, text=True, timeout=30).stdout
     except Exception:
         return []
-    want = {"opus": "libopus", "amr": "libopencore_amrnb", "mp3": "libmp3lame"}
+    want = {"opus": "libopus", "amr": "libopencore_amrnb", "mp3": "libmp3lame", "aac": " aac "}
     return [k for k, enc in want.items() if enc in out and k in config.load().augment.codecs]
 
 
@@ -97,3 +98,32 @@ def augment(x: np.ndarray, rng: np.random.Generator) -> tuple[np.ndarray, str]:
         g = rng.uniform(*c.gain_db); x = x * 10 ** (g / 20); ops.append(f"gain{g:+.0f}dB")
     x = np.clip(x, -1, 1).astype(np.float32)
     return x, "+".join(ops) or "none"
+
+
+def encodec_roundtrip_batch(X: np.ndarray, rng: np.random.Generator, bandwidths, batch: int = 16) -> tuple[np.ndarray, list[str]]:
+    """Neural-codec round trip (EnCodec 24 kHz, as in ASVspoof 5 conditions C04 and C07) on a batch of
+    16 kHz float clips; each clip gets a random bandwidth. Runs on the GPU when there is one."""
+    import torch
+    from transformers import EncodecModel
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    m = EncodecModel.from_pretrained("facebook/encodec_24khz").to(device).eval()
+    n = X.shape[1]
+    out = np.empty_like(X, dtype=np.float32)
+    bws = rng.choice(np.asarray(bandwidths, dtype=float), size=len(X))
+    for bw in sorted(set(bws.tolist())):
+        idx = np.where(bws == bw)[0]
+        for i in range(0, len(idx), batch):
+            j = idx[i:i + batch]
+            x24 = resample_poly(X[j], 3, 2, axis=1).astype(np.float32)
+            t = torch.from_numpy(x24).unsqueeze(1).to(device)
+            with torch.no_grad():
+                enc = m.encode(t, bandwidth=float(bw))
+                y = m.decode(enc.audio_codes, enc.audio_scales)[0]
+            y16 = resample_poly(y.squeeze(1).float().cpu().numpy(), 2, 3, axis=1)
+            if y16.shape[1] < n:
+                y16 = np.pad(y16, ((0, 0), (0, n - y16.shape[1])))
+            out[j] = np.clip(y16[:, :n], -1, 1)
+    del m
+    if device.type == "cuda":
+        torch.cuda.empty_cache()
+    return out, [f"encodec{b:g}k" for b in bws]

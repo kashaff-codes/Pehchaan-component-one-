@@ -11,7 +11,7 @@ import pandas as pd
 
 from . import config, data
 
-NICE = {"lfcc_rf": "LFCC + Random Forest", "aasist": "AASIST", "xlsr": "XLS-R + AASIST"}
+NICE = {"lfcc_rf": "LFCC + Random Forest", "aasist": "AASIST", "xlsr": "XLS-R + AASIST", "fusion": "Fusion (all three)"}
 
 
 def f(v, pct=True):
