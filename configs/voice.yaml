@@ -1,5 +1,5 @@
-# Pehchaan voice module (pehchaan-voice-0.1): every tunable value lives here.
-model_version: pehchaan-voice-0.2
+# Pehchaan voice module: every tunable value lives here.
+model_version: pehchaan-voice-0.3
 seed: 42
 
 paths:
@@ -27,7 +27,9 @@ subset:
   eval: 10000
   urdu: 4000
   urdu_finetune: true              # add the Urdu fine-tune speakers (scripts/urdu_split.py) to training
-  balance_train: false              # sprint: too few real clips in the downloaded prefix to balance; weighted loss instead
+  balance_train: false
+  modern_tts: true                  # v0.3: add modern TTS engines (scripts/make_modern_tts.py, add_modern_tts.py)
+  tts_repeat: 2                     # each tts_train clip (and its augmented copy) appears this many times per epoch              # sprint: too few real clips in the downloaded prefix to balance; weighted loss instead
 
 augment:
   enabled: true
@@ -70,8 +72,9 @@ models:
     lr: 1.0e-4
     lr_frontend: 1.0e-5             # learning rate of the unfrozen XLS-R layers
     weight_decay: 1.0e-4
-    patience: 4
-    max_minutes: 40
+    patience: 2
+    max_minutes: 150
+    init_from: pehchaan-voice-0.2/xlsr/model.pt   # v0.3 continues from v0.2 (relative to models/)
 
 bands:
   # Calibrated probability that the speech is synthetic -> band.

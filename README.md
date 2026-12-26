@@ -1,4 +1,4 @@
-# Pehchaan: voice module (`pehchaan-voice-0.2`)
+# Pehchaan: voice module (`pehchaan-voice-0.3`)
 
 Screens speech for signs of cloning or synthesis, as a defence against voice-impersonation
 social engineering (vishing). Built for the Information Security CCP (CSC-407) as a real
@@ -8,6 +8,25 @@ shares only the output contract in `pehchaan/common/contract.py`.
 **A result is a screening result, not proof.** A high score holds the transaction until the caller
 is verified another way, an inconclusive score goes to a person, and a low score never proves the
 voice is real.
+
+## v0.3: modern TTS engines
+
+v0.2 missed some current voices (a Google Translate clip scored 0.007). v0.3 adds speech from five current
+engines (Microsoft neural voices, Piper, Meta MMS-TTS, Google TTS, Kokoro-82M; English, Urdu, Hindi) and
+continues training from v0.2. Google TTS and Kokoro are never trained on. Whole files, scored like the API:
+
+| Test set | v0.2 flagged | v0.3 flagged |
+|---|---|---|
+| Unseen engine: Kokoro-82M (300 files) | 7.7% | 82.7% |
+| Unseen engine: Google TTS (270) | 59.3% | 100% |
+| Trained engines, unseen voices and texts (902) | 73.6% | 99.9% |
+| Real English speech, false alarms (400) | 1.5% | 4.2% |
+| Real Urdu speech, false alarms (400) | 21.0% | 16.2% |
+
+The cost: ASVspoof 5 eval EER 4.3% -> 4.8% and Urdu EER 2.6% -> 4.1% (clip level). Commercial cloning
+services (e.g. ElevenLabs) are untested. Rebuild the set with `scripts/make_modern_tts.py`, cache it with
+`scripts/add_modern_tts.py`, retrain with `run_all.py --only train_xlsr`, and compare versions with
+`scripts/eval_files.py --versions pehchaan-voice-0.2 pehchaan-voice-0.3`.
 
 ## Layout
 
@@ -91,7 +110,7 @@ python scripts/deploy_space.py --stage <empty folder> --push <user>/<space>   # 
   "duration_s": 42.0,
   "segments": [{"start_s": 12.0, "end_s": 16.0, "score": 0.91}],
   "sha256": "<hash of the uploaded file>",
-  "model_version": "pehchaan-voice-0.2",
+  "model_version": "pehchaan-voice-0.3",
   "timestamp": "<ISO time with +05:00>"
 }
 ```

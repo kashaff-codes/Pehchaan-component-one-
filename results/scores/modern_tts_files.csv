@@ -1,0 +1,2273 @@
+group,generator,speaker,label,pehchaan-voice-0.2,pehchaan-voice-0.3,file
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0577,1.0,en_02815165.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.047,1.0,en_0693d3b2.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,1.0,1.0,en_07fe2d97.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0133,1.0,en_08dacea0.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.2929,1.0,en_169d56dd.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0424,1.0,en_173d531b.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.8559,1.0,en_35a5d106.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0329,1.0,en_3aa2039a.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0303,1.0,en_3ac83072.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,1.0,1.0,en_43f77e49.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9688,1.0,en_45a813b7.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.5649,1.0,en_5530a812.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0254,1.0,en_5bffb748.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0016,1.0,en_5c1c3016.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0185,1.0,en_5d0462c2.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.5441,1.0,en_6163bbe4.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9448,1.0,en_68b3d5c5.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9999,1.0,en_6c82bb70.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.3984,1.0,en_6d0a4ad1.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.5634,1.0,en_710ade5c.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.257,1.0,en_7a3c27af.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.6057,1.0,en_7d93520e.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.1762,1.0,en_7f2d2ec3.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.4158,1.0,en_8105ee02.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.1594,1.0,en_913c0eaa.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.298,1.0,en_93a3e93c.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0136,1.0,en_95d9ddd4.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9991,1.0,en_bef7d80d.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0231,1.0,en_c11fee5b.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,1.0,1.0,en_cf2feaac.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0646,1.0,en_d12fb722.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9585,1.0,en_d3c54856.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,1.0,1.0,en_dcc4a1ba.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,1.0,1.0,en_e35bdad2.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0026,0.9998,en_e528843f.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0699,1.0,en_e6dc4094.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9986,1.0,en_e86e59e6.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9991,1.0,en_e9047be8.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0882,1.0,en_ed6549a2.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.9987,1.0,en_ede27d45.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0577,1.0,en_edff0372.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.0632,1.0,en_f40b9686.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.2617,1.0,en_f876051a.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.4631,1.0,en_fef87fc3.mp3
+"seen engine, unseen voice/text: edge",edge,en-CA-ClaraNeural,1,0.4512,1.0,en_ff87f59f.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9727,1.0,en_0119b787.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.2905,1.0,en_08dacea0.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9996,1.0,en_0d1c9939.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.1396,1.0,en_0f231115.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0143,1.0,en_169d56dd.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.059,1.0,en_236d8791.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0942,1.0,en_23f2b673.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.2138,1.0,en_3021a055.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0148,1.0,en_3c0341e2.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0153,1.0,en_433d97b1.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.222,1.0,en_45a813b7.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.1727,1.0,en_4c52787f.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9507,1.0,en_4defa496.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.04,1.0,en_5bffb748.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.2413,1.0,en_5d0462c2.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.3869,1.0,en_6163bbe4.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0045,1.0,en_61901881.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.7757,1.0,en_68b3d5c5.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0122,1.0,en_6ff320ec.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.1981,1.0,en_7d7be6f8.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9992,1.0,en_7d93520e.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.1627,1.0,en_82925420.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.6708,1.0,en_85e58489.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0476,1.0,en_866769f3.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.1131,1.0,en_913c0eaa.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9994,1.0,en_9468d395.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.041,1.0,en_a65615d9.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0177,1.0,en_a7ae32b2.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.8184,1.0,en_aeb9816c.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.5217,1.0,en_b8fd96b6.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0564,1.0,en_bc8ceaa5.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.2617,1.0,en_be6aa786.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.144,1.0,en_be70b54a.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,1.0,1.0,en_bef7d80d.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9998,1.0,en_c0539073.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,1.0,1.0,en_c2d090c5.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.3926,1.0,en_cb5bbac6.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.2241,1.0,en_e16f6da3.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,1.0,1.0,en_e249e1ec.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0179,1.0,en_ed0a2f2a.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0109,1.0,en_f07ff498.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9999,1.0,en_f2ef4aed.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.0031,1.0,en_f40b9686.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.9998,1.0,en_fcd97902.mp3
+"seen engine, unseen voice/text: edge",edge,en-HK-SamNeural,1,0.959,1.0,en_ff87f59f.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_02815165.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_08dacea0.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.9987,1.0,en_0bac0666.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.3671,1.0,en_12676925.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_158bc914.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_236d8791.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_23f2b673.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_29329879.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_3aa2039a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_3ee0756a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_433d97b1.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_5530a812.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_562136ce.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.4158,1.0,en_59ab67ad.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.9994,1.0,en_5a1dc5ef.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_5bffb748.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.5232,1.0,en_5c1c3016.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_687e4d64.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_6a16cf69.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_6b09e522.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_6b626988.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_7a3c27af.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_7e8a0505.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_7f2d2ec3.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.4916,1.0,en_84a141d1.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.0481,1.0,en_99c7c14f.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_ad1812eb.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_ad70b34a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_ad71107d.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_b1633258.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_b214005a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_bb80f8dd.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_bef7d80d.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_c000a663.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.4482,1.0,en_c0539073.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_c7ef7660.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_cb9212a9.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_e16f6da3.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.5112,1.0,en_e31d80d9.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_e528843f.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_ed0a2f2a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_f411a6bc.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.9991,1.0,en_f9a2c77a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,1.0,1.0,en_fef4c915.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-AbeoNeural,1,0.3211,1.0,en_fef87fc3.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.1546,1.0,en_01c2b840.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.0545,1.0,en_02815165.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9744,1.0,en_07fe2d97.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_08dacea0.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.5172,1.0,en_1134711a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.4661,1.0,en_12676925.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.5081,1.0,en_173d531b.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_29329879.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_2f86ff8a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9856,1.0,en_3021a055.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9073,1.0,en_35768d1f.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9968,1.0,en_433d97b1.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_45a813b7.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.8388,1.0,en_4c52787f.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9532,1.0,en_4defa496.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9999,1.0,en_5530a812.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9705,1.0,en_5bffb748.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.0257,1.0,en_5c1c3016.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_63ad3c5d.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9994,1.0,en_6a16cf69.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_6d0a4ad1.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.828,1.0,en_749d9c86.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_7d7be6f8.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9997,1.0,en_84a141d1.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.0558,1.0,en_913c0eaa.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.0515,1.0,en_9468d395.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.0653,1.0,en_97f5ce97.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_a043f0f8.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.641,1.0,en_b1633258.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9996,1.0,en_bcbca229.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_be70b54a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_c41d1bc5.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.2348,1.0,en_d12aad4e.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9375,1.0,en_d3c54856.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9957,1.0,en_d87dd93d.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9857,1.0,en_dc2cc2de.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_dcc4a1ba.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9717,1.0,en_e249e1ec.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_ec55b4e4.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.9882,1.0,en_ed6549a2.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_ede27d45.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.7382,1.0,en_faad800d.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,1.0,1.0,en_fcd97902.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.3588,1.0,en_fd45a51a.mp3
+"seen engine, unseen voice/text: edge",edge,en-NG-EzinneNeural,1,0.7563,1.0,en_ff87f59f.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,1.0,1.0,en_0d1c9939.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0808,1.0,en_15f813ac.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0174,1.0,en_169d56dd.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0296,1.0,en_215d83c0.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.1119,1.0,en_236d8791.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0161,1.0,en_23f2b673.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0646,1.0,en_2f531447.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0125,1.0,en_2f86ff8a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,1.0,1.0,en_3f945ab0.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.9906,1.0,en_5d0462c2.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0043,1.0,en_5d84cef9.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0027,0.9998,en_61505f5b.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.8237,1.0,en_6b626988.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,1.0,1.0,en_6c82bb70.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.2782,1.0,en_6ff320ec.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.8618,1.0,en_75245046.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.9979,1.0,en_7d93520e.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.2758,1.0,en_7f2d2ec3.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.1381,1.0,en_8105ee02.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0336,1.0,en_93a3e93c.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.1038,1.0,en_95d9ddd4.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0299,1.0,en_a043f0f8.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.9063,1.0,en_aeb9816c.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.7143,1.0,en_b8981851.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0211,1.0,en_bd02a647.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.5097,1.0,en_be70b54a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0092,1.0,en_bef7d80d.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0932,1.0,en_c0539073.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,1.0,1.0,en_c41d1bc5.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0303,1.0,en_cb5bbac6.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.1206,1.0,en_d12fb722.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0014,0.9998,en_d87dd93d.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0571,1.0,en_dc2cc2de.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0515,1.0,en_dcc4a1ba.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.9218,1.0,en_e35bdad2.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.9999,1.0,en_e6dc4094.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.2435,1.0,en_ec55b4e4.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0141,1.0,en_ed0a2f2a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0105,1.0,en_ed6549a2.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0115,1.0,en_ede27d45.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.9645,1.0,en_f40b9686.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0064,0.9999,en_f876051a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0121,1.0,en_f9a2c77a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.9643,1.0,en_faad800d.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AriaNeural,1,0.0739,1.0,en_fd0d531e.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.8237,1.0,en_0119b787.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0018,0.8175,en_01c2b840.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0691,1.0,en_07fe2d97.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0151,1.0,en_08dacea0.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.9995,0.9998,en_0bac0666.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0028,0.7859,en_1134711a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0022,0.9994,en_12676925.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.9931,1.0,en_158bc914.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0027,0.7711,en_1c653120.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,1.0,1.0,en_1e86d797.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0058,0.9953,en_236d8791.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0231,1.0,en_2f531447.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.693,1.0,en_2f86ff8a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0266,1.0,en_35768d1f.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0131,1.0,en_3ac83072.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.9949,1.0,en_4c52787f.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.6943,0.992,en_5a1dc5ef.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.7662,0.9868,en_5bffb748.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0028,0.9999,en_5d0462c2.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0036,1.0,en_5d84cef9.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0119,0.9944,en_6c82bb70.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0057,1.0,en_8105ee02.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.9992,1.0,en_889776f9.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0054,0.9986,en_95d9ddd4.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.7335,1.0,en_a043f0f8.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0067,0.9993,en_ad71107d.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.2831,1.0,en_be70b54a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,1.0,1.0,en_c41d1bc5.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0231,0.9899,en_cd899dd0.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.008,0.9956,en_d12aad4e.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.2457,0.9997,en_e16f6da3.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.9991,1.0,en_e249e1ec.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0016,0.9925,en_e31d80d9.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0189,0.9999,en_e35bdad2.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.9995,0.9999,en_ea2b0170.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0018,0.9695,en_edff0372.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,1.0,1.0,en_f07ff498.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.5664,1.0,en_f2ef4aed.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.3081,1.0,en_f9a2c77a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0008,0.8592,en_fef4c915.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-AvaNeural,1,0.0078,0.9771,en_ff87f59f.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_12676925.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_173d531b.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9977,1.0,en_20d0ba86.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.1869,1.0,en_29329879.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_2f86ff8a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9709,1.0,en_3021a055.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_35768d1f.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9953,1.0,en_3ac83072.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_3ee0756a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9959,1.0,en_43f77e49.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_59ab67ad.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.0892,1.0,en_61505f5b.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_687e4d64.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_6b626988.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.987,1.0,en_6d0a4ad1.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.7662,1.0,en_6ff320ec.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.0329,1.0,en_749d9c86.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_7d7be6f8.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_7e8a0505.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_84a141d1.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.4393,1.0,en_866769f3.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_9418427e.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_95d9ddd4.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_a043f0f8.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_ad71107d.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_b1633258.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.8728,1.0,en_b8fd96b6.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_c000a663.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_c11fee5b.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_c41d1bc5.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9978,1.0,en_c7ef7660.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9602,1.0,en_cb5bbac6.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_cd899dd0.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_d3c54856.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_d7e6f382.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9982,1.0,en_dcc4a1ba.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_e6dc4094.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9949,1.0,en_edff0372.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_f086fc19.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_f2ef4aed.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_f40b9686.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_f411a6bc.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_f876051a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,0.9496,1.0,en_f9a2c77a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-EricNeural,1,1.0,1.0,en_fd45a51a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0164,1.0,en_01c2b840.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.2241,1.0,en_07fe2d97.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.784,1.0,en_0bac0666.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0011,1.0,en_105c0ca0.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.8305,1.0,en_158bc914.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0039,1.0,en_173d531b.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0266,1.0,en_2f531447.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0109,1.0,en_2f86ff8a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.1156,1.0,en_35a5d106.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0257,1.0,en_3ee0756a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0199,1.0,en_59ab67ad.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0023,1.0,en_5bffb748.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0106,1.0,en_5d84cef9.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.047,1.0,en_6a16cf69.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.3926,1.0,en_6b09e522.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.2138,1.0,en_7a3c27af.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0352,1.0,en_8105ee02.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.9954,1.0,en_84a141d1.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.9643,1.0,en_913c0eaa.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0096,1.0,en_95d9ddd4.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0181,1.0,en_a65615d9.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.2954,1.0,en_ad70b34a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.9936,1.0,en_ad71107d.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.979,1.0,en_aeb9816c.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.1562,1.0,en_b057c694.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.1339,1.0,en_b214005a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0177,1.0,en_b8981851.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0109,1.0,en_bcbca229.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.998,1.0,en_bd02a647.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.764,1.0,en_be70b54a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0067,1.0,en_c000a663.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0146,1.0,en_c0539073.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.008,1.0,en_c11fee5b.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,1.0,1.0,en_c7ef7660.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0653,1.0,en_dc2cc2de.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.8148,1.0,en_dcc4a1ba.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.8667,1.0,en_e249e1ec.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0138,1.0,en_e6dc4094.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,1.0,1.0,en_e86e59e6.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.9717,1.0,en_ea2b0170.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.356,1.0,en_ede27d45.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0015,1.0,en_f40b9686.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0078,1.0,en_f9a2c77a.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.008,1.0,en_faad800d.mp3
+"seen engine, unseen voice/text: edge",edge,en-US-MichelleNeural,1,0.0352,1.0,en_fef4c915.mp3
+unseen engine: gtts,gtts,en-ca,1,0.7936,1.0,en_15f813ac.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0066,1.0,en_1c653120.mp3
+unseen engine: gtts,gtts,en-ca,1,0.1284,1.0,en_29329879.mp3
+unseen engine: gtts,gtts,en-ca,1,0.9998,1.0,en_3021a055.mp3
+unseen engine: gtts,gtts,en-ca,1,0.9754,1.0,en_43f77e49.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0333,1.0,en_45a813b7.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0064,1.0,en_4defa496.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0405,1.0,en_5d0462c2.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0382,1.0,en_68b3d5c5.mp3
+unseen engine: gtts,gtts,en-ca,1,0.6943,1.0,en_6b626988.mp3
+unseen engine: gtts,gtts,en-ca,1,1.0,1.0,en_6c82bb70.mp3
+unseen engine: gtts,gtts,en-ca,1,1.0,1.0,en_6d0a4ad1.mp3
+unseen engine: gtts,gtts,en-ca,1,0.9979,1.0,en_6ff320ec.mp3
+unseen engine: gtts,gtts,en-ca,1,0.5942,1.0,en_749d9c86.mp3
+unseen engine: gtts,gtts,en-ca,1,0.22,1.0,en_7f2d2ec3.mp3
+unseen engine: gtts,gtts,en-ca,1,0.3616,1.0,en_889776f9.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0229,1.0,en_97f5ce97.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0584,1.0,en_99c7c14f.mp3
+unseen engine: gtts,gtts,en-ca,1,0.9083,1.0,en_ad70b34a.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0476,1.0,en_aeb9816c.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0168,1.0,en_b214005a.mp3
+unseen engine: gtts,gtts,en-ca,1,0.9968,1.0,en_be70b54a.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0231,1.0,en_c0539073.mp3
+unseen engine: gtts,gtts,en-ca,1,0.9953,1.0,en_c41d1bc5.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0028,1.0,en_d5a1c337.mp3
+unseen engine: gtts,gtts,en-ca,1,1.0,1.0,en_d7e6f382.mp3
+unseen engine: gtts,gtts,en-ca,1,0.8625,1.0,en_dcc4a1ba.mp3
+unseen engine: gtts,gtts,en-ca,1,0.3316,1.0,en_ed0a2f2a.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0179,1.0,en_f411a6bc.mp3
+unseen engine: gtts,gtts,en-ca,1,0.0067,1.0,en_f9a2c77a.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_0119b787.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_105c0ca0.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_158bc914.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_1e86d797.mp3
+unseen engine: gtts,gtts,en-co.in,1,0.9993,1.0,en_20d0ba86.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_29329879.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_2f86ff8a.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_3aa2039a.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_3f945ab0.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_5530a812.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_5d84cef9.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_61901881.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_68b3d5c5.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_82925420.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_85e58489.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_889776f9.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_93a3e93c.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_97f5ce97.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_a7ae32b2.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_ad1812eb.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_bb80f8dd.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_be6aa786.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_c000a663.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_ea2b0170.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_ede27d45.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_edff0372.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_f40b9686.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_f411a6bc.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_faad800d.mp3
+unseen engine: gtts,gtts,en-co.in,1,1.0,1.0,en_fef4c915.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0034,0.9997,en_08dacea0.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.248,1.0,en_0f231115.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.9855,1.0,en_236d8791.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0061,1.0,en_2f86ff8a.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0127,1.0,en_3021a055.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0333,0.9999,en_3928eb2f.mp3
+unseen engine: gtts,gtts,en-co.uk,1,1.0,1.0,en_3ee0756a.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0723,1.0,en_43f77e49.mp3
+unseen engine: gtts,gtts,en-co.uk,1,1.0,1.0,en_555dd905.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0492,1.0,en_5a1dc5ef.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0952,1.0,en_6163bbe4.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.8898,1.0,en_61901881.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0243,1.0,en_63ad3c5d.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.9995,1.0,en_68b3d5c5.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0104,1.0,en_7e8a0505.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0061,0.9999,en_9468d395.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0017,1.0,en_95d9ddd4.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.1027,1.0,en_99c7c14f.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0102,1.0,en_a7ae32b2.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0015,0.9998,en_aeb9816c.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.5157,1.0,en_b214005a.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.9999,1.0,en_bc8ceaa5.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0115,1.0,en_c2d090c5.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.017,1.0,en_cf2feaac.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.9653,1.0,en_d7e6f382.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0015,0.9996,en_d87dd93d.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0021,1.0,en_e31d80d9.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0115,1.0,en_e35bdad2.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.1943,1.0,en_ede27d45.mp3
+unseen engine: gtts,gtts,en-co.uk,1,0.0009,0.9994,en_f07ff498.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0025,1.0,en_01c2b840.mp3
+unseen engine: gtts,gtts,en-co.za,1,1.0,1.0,en_0bac0666.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.248,1.0,en_0f231115.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.8837,1.0,en_12676925.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0299,1.0,en_35768d1f.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.9248,1.0,en_35a5d106.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.41,1.0,en_3ac83072.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0029,1.0,en_433d97b1.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0013,1.0,en_4c52787f.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.4275,1.0,en_562136ce.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.6284,1.0,en_61505f5b.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0243,1.0,en_63ad3c5d.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.8522,1.0,en_687e4d64.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.9991,1.0,en_6a16cf69.mp3
+unseen engine: gtts,gtts,en-co.za,1,1.0,1.0,en_6c82bb70.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0853,1.0,en_749d9c86.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.079,1.0,en_7a3c27af.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0835,1.0,en_913c0eaa.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.1027,1.0,en_99c7c14f.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0033,1.0,en_b8981851.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0042,1.0,en_bd02a647.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0029,1.0,en_c11fee5b.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0148,1.0,en_c7ef7660.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0139,1.0,en_cb5bbac6.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.017,1.0,en_cf2feaac.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.0015,0.9996,en_d87dd93d.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.9811,1.0,en_dc2cc2de.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.1943,1.0,en_ede27d45.mp3
+unseen engine: gtts,gtts,en-co.za,1,0.8083,1.0,en_f2ef4aed.mp3
+unseen engine: gtts,gtts,en-co.za,1,1.0,1.0,en_f876051a.mp3
+unseen engine: gtts,gtts,en-com,1,0.1206,1.0,en_0693d3b2.mp3
+unseen engine: gtts,gtts,en-com,1,1.0,1.0,en_0bac0666.mp3
+unseen engine: gtts,gtts,en-com,1,1.0,1.0,en_1134711a.mp3
+unseen engine: gtts,gtts,en-com,1,0.3728,1.0,en_215d83c0.mp3
+unseen engine: gtts,gtts,en-com,1,1.0,1.0,en_2f531447.mp3
+unseen engine: gtts,gtts,en-com,1,0.0061,1.0,en_2f86ff8a.mp3
+unseen engine: gtts,gtts,en-com,1,0.0333,0.9999,en_3928eb2f.mp3
+unseen engine: gtts,gtts,en-com,1,0.0029,1.0,en_433d97b1.mp3
+unseen engine: gtts,gtts,en-com,1,0.6955,1.0,en_595d0098.mp3
+unseen engine: gtts,gtts,en-com,1,0.0492,1.0,en_5a1dc5ef.mp3
+unseen engine: gtts,gtts,en-com,1,0.9578,1.0,en_5d0462c2.mp3
+unseen engine: gtts,gtts,en-com,1,0.6284,1.0,en_61505f5b.mp3
+unseen engine: gtts,gtts,en-com,1,0.9995,1.0,en_68b3d5c5.mp3
+unseen engine: gtts,gtts,en-com,1,1.0,1.0,en_7d7be6f8.mp3
+unseen engine: gtts,gtts,en-com,1,0.0008,0.9987,en_866769f3.mp3
+unseen engine: gtts,gtts,en-com,1,0.3869,1.0,en_889776f9.mp3
+unseen engine: gtts,gtts,en-com,1,0.0076,1.0,en_93a3e93c.mp3
+unseen engine: gtts,gtts,en-com,1,0.0017,1.0,en_95d9ddd4.mp3
+unseen engine: gtts,gtts,en-com,1,0.0181,1.0,en_a043f0f8.mp3
+unseen engine: gtts,gtts,en-com,1,0.0064,1.0,en_ad1812eb.mp3
+unseen engine: gtts,gtts,en-com,1,0.0033,1.0,en_b8981851.mp3
+unseen engine: gtts,gtts,en-com,1,0.9999,1.0,en_bc8ceaa5.mp3
+unseen engine: gtts,gtts,en-com,1,1.0,1.0,en_bcbca229.mp3
+unseen engine: gtts,gtts,en-com,1,0.0042,1.0,en_bd02a647.mp3
+unseen engine: gtts,gtts,en-com,1,0.0764,1.0,en_be6aa786.mp3
+unseen engine: gtts,gtts,en-com,1,0.0039,1.0,en_cb9212a9.mp3
+unseen engine: gtts,gtts,en-com,1,0.0115,1.0,en_e35bdad2.mp3
+unseen engine: gtts,gtts,en-com,1,0.0011,0.9999,en_e528843f.mp3
+unseen engine: gtts,gtts,en-com,1,0.9971,1.0,en_f086fc19.mp3
+unseen engine: gtts,gtts,en-com,1,0.8083,1.0,en_f2ef4aed.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.9984,1.0,en_0119b787.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_02815165.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.9917,1.0,en_1e86d797.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_3f945ab0.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_433d97b1.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_4c52787f.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.0921,1.0,en_555dd905.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.0739,1.0,en_595d0098.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.4158,1.0,en_5d0462c2.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_6b626988.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_6c82bb70.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_7d93520e.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.8944,1.0,en_8105ee02.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.9993,1.0,en_913c0eaa.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.8874,1.0,en_9418427e.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.4216,1.0,en_9468d395.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.7672,1.0,en_a7ae32b2.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.9992,1.0,en_ad1812eb.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_bc8ceaa5.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.2348,1.0,en_c0539073.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.3784,1.0,en_cb5bbac6.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.93,1.0,en_cb9212a9.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.9967,1.0,en_cf2feaac.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.9487,1.0,en_d12fb722.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_e16f6da3.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_ea2b0170.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.786,1.0,en_f07ff498.mp3
+unseen engine: gtts,gtts,en-com.au,1,0.983,1.0,en_f411a6bc.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_f9a2c77a.mp3
+unseen engine: gtts,gtts,en-com.au,1,1.0,1.0,en_fd45a51a.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0083,0.9991,en_07fe2d97.mp3
+unseen engine: gtts,gtts,en-ie,1,0.3107,1.0,en_15f813ac.mp3
+unseen engine: gtts,gtts,en-ie,1,0.935,1.0,en_169d56dd.mp3
+unseen engine: gtts,gtts,en-ie,1,1.0,1.0,en_3ee0756a.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0029,1.0,en_433d97b1.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0013,1.0,en_4c52787f.mp3
+unseen engine: gtts,gtts,en-ie,1,0.001,1.0,en_5530a812.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0022,0.9972,en_5bffb748.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0243,1.0,en_63ad3c5d.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0021,1.0,en_6b09e522.mp3
+unseen engine: gtts,gtts,en-ie,1,1.0,1.0,en_6d0a4ad1.mp3
+unseen engine: gtts,gtts,en-ie,1,0.795,1.0,en_6ff320ec.mp3
+unseen engine: gtts,gtts,en-ie,1,0.079,1.0,en_7a3c27af.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0104,1.0,en_7e8a0505.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0835,1.0,en_913c0eaa.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0022,1.0,en_97f5ce97.mp3
+unseen engine: gtts,gtts,en-ie,1,1.0,1.0,en_b1633258.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0199,1.0,en_be70b54a.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0029,1.0,en_c11fee5b.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0041,1.0,en_c161d8d4.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0148,1.0,en_c7ef7660.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0131,1.0,en_d12fb722.mp3
+unseen engine: gtts,gtts,en-ie,1,0.9141,1.0,en_d3c54856.mp3
+unseen engine: gtts,gtts,en-ie,1,0.998,1.0,en_e16f6da3.mp3
+unseen engine: gtts,gtts,en-ie,1,0.8774,1.0,en_e6dc4094.mp3
+unseen engine: gtts,gtts,en-ie,1,0.2391,1.0,en_edff0372.mp3
+unseen engine: gtts,gtts,en-ie,1,0.8083,1.0,en_f2ef4aed.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0066,1.0,en_f40b9686.mp3
+unseen engine: gtts,gtts,en-ie,1,0.0062,1.0,en_fd0d531e.mp3
+unseen engine: gtts,gtts,en-ie,1,0.1469,1.0,en_fd45a51a.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_22eac309.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_236ff1e9.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_238fc4a4.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_26cb9ce2.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_3112727f.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_32a96c81.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_34fe5226.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_3f46c00a.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_5070a143.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_58550d5c.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_587b0e82.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_5e9fd783.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_696dd000.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_6a88481e.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_715170e5.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_8eb2790a.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_96fd807a.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_9b61e322.mp3
+unseen engine: gtts,gtts,hi-co.in,1,0.9993,1.0,hi_b7560891.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_b88ab404.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_bd64a747.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_c13f74d7.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_c167f43d.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_c3671ec4.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_c96371b2.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_cd2ecf68.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_d853c950.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_e1c3588a.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_fb11e39d.mp3
+unseen engine: gtts,gtts,hi-co.in,1,1.0,1.0,hi_fc5105ef.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_00fe8e11.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_08cfe462.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_105c95c2.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_1875aded.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_1f6ef4b9.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_398ccec3.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_46ae8866.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_56ea0f7b.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_650bf5aa.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_6d295324.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_74b1a83f.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_7f0a5229.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_871cadd2.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_896737ec.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_8fb8e623.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_906fd77a.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_90d926c5.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_95f5d304.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_a38f70eb.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_a85860a4.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_b15d6e21.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_b1a008e3.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_cc63be4f.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_ce3038b4.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_d8b5a08b.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_e114eae6.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_eb41820f.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_f5961f74.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_f9939791.mp3
+unseen engine: gtts,gtts,ur-com,1,1.0,1.0,ur_fa1afd35.mp3
+unseen engine: kokoro,kokoro,af_bella,1,0.0056,1.0,en_0d1c9939.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0009,0.987,en_1134711a.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0005,0.5919,en_236d8791.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0032,0.999,en_23f2b673.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0584,1.0,en_35a5d106.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0006,0.179,en_5530a812.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0036,0.2992,en_5bffb748.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0003,0.3044,en_5d0462c2.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0006,0.465,en_68b3d5c5.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0172,0.9997,en_6a16cf69.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0014,0.9996,en_6c82bb70.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0028,0.9763,en_6d0a4ad1.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0005,0.9909,en_75245046.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0009,0.9989,en_7d7be6f8.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0064,1.0,en_9468d395.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0016,0.9989,en_a043f0f8.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0002,0.2571,en_aeb9816c.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0037,0.9809,en_b8fd96b6.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0031,0.9911,en_bc8ceaa5.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0008,1.0,en_be70b54a.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0007,0.9665,en_c0539073.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0007,0.9907,en_c161d8d4.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0009,0.9787,en_e528843f.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0007,0.9314,en_e86e59e6.wav
+unseen engine: kokoro,kokoro,af_bella,1,0.0011,0.9581,en_edff0372.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0047,0.9992,en_0693d3b2.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0009,1.0,en_0d1c9939.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0017,0.9964,en_236d8791.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0028,1.0,en_2f531447.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0079,1.0,en_3ac83072.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.001,1.0,en_3c0341e2.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0006,0.9923,en_3f945ab0.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0002,0.9999,en_4c52787f.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0004,0.9996,en_595d0098.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0031,0.9987,en_5d84cef9.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0023,0.9995,en_6163bbe4.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0005,0.9656,en_63ad3c5d.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0012,0.9998,en_6c82bb70.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0006,1.0,en_7d7be6f8.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0009,0.9983,en_82925420.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0021,1.0,en_889776f9.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0026,1.0,en_a65615d9.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0078,1.0,en_ad70b34a.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0009,0.9999,en_c0539073.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0028,1.0,en_d7e6f382.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0764,1.0,en_e249e1ec.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0007,1.0,en_ed6549a2.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.001,0.9999,en_f086fc19.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0006,0.9987,en_f411a6bc.wav
+unseen engine: kokoro,kokoro,af_heart,1,0.0008,1.0,en_fcd97902.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0166,0.4439,en_08dacea0.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0038,0.3937,en_0f231115.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0064,0.7755,en_43f77e49.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0038,0.3097,en_4c52787f.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.3728,0.9734,en_5a1dc5ef.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0042,0.3711,en_5c1c3016.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0058,0.6512,en_5d84cef9.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0014,0.0686,en_6163bbe4.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0075,0.1769,en_6c82bb70.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0052,0.1074,en_710ade5c.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0038,0.0858,en_75245046.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0074,0.1431,en_7f2d2ec3.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.9985,0.9701,en_82925420.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0067,0.2592,en_913c0eaa.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.047,0.4695,en_93a3e93c.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0481,0.8387,en_99c7c14f.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0013,0.0841,en_a7ae32b2.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0344,0.6191,en_ad1812eb.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0039,0.7355,en_c11fee5b.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.144,0.9492,en_e249e1ec.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0125,0.9383,en_e6dc4094.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0007,0.0371,en_ea2b0170.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0476,0.9523,en_f876051a.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0226,0.3794,en_f9a2c77a.wav
+unseen engine: kokoro,kokoro,af_nicole,1,0.0007,0.1886,en_fd45a51a.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0691,1.0,en_02815165.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.6057,1.0,en_0693d3b2.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0052,1.0,en_105c0ca0.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0545,1.0,en_1134711a.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.9956,1.0,en_158bc914.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.1168,1.0,en_43f77e49.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.1454,1.0,en_4646bf37.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0058,0.9998,en_4c52787f.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0022,1.0,en_4defa496.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0962,0.9997,en_6163bbe4.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0035,0.9963,en_710ade5c.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0015,0.9597,en_7a3c27af.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.8915,1.0,en_85e58489.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0289,1.0,en_889776f9.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0039,1.0,en_913c0eaa.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0545,1.0,en_9418427e.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0058,1.0,en_ad71107d.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0085,1.0,en_b1633258.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0138,1.0,en_b8fd96b6.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0024,1.0,en_bb80f8dd.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.011,1.0,en_bc8ceaa5.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0611,1.0,en_be70b54a.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0021,1.0,en_d12fb722.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0014,0.9997,en_f9a2c77a.wav
+unseen engine: kokoro,kokoro,am_adam,1,0.0008,0.9998,en_faad800d.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0027,1.0,en_0119b787.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0033,1.0,en_0bac0666.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.1454,1.0,en_0c9700df.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0208,1.0,en_20d0ba86.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0021,1.0,en_215d83c0.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.888,1.0,en_35a5d106.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0044,1.0,en_3c0341e2.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0336,1.0,en_3ee0756a.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0226,1.0,en_5530a812.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0131,1.0,en_68b3d5c5.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0632,1.0,en_6b626988.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0391,1.0,en_7f2d2ec3.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0151,1.0,en_82925420.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0424,1.0,en_85e58489.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0013,1.0,en_913c0eaa.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.2283,1.0,en_9468d395.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0434,1.0,en_a7ae32b2.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0183,1.0,en_b057c694.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0361,1.0,en_b8981851.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0035,1.0,en_c0539073.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0043,1.0,en_c11fee5b.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0127,1.0,en_d12fb722.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0006,0.9996,en_d87dd93d.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.9108,1.0,en_ec55b4e4.wav
+unseen engine: kokoro,kokoro,am_fenrir,1,0.0028,1.0,en_ed0a2f2a.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0002,0.0426,en_01c2b840.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0002,0.04,en_07fe2d97.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0002,0.1028,en_08dacea0.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0009,0.7417,en_0f231115.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0004,0.159,en_236d8791.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0011,0.4633,en_2f531447.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0004,0.1081,en_3c0341e2.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0005,0.7471,en_3ee0756a.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0002,0.0719,en_59ab67ad.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0003,0.1886,en_61901881.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0005,0.0809,en_68b3d5c5.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0003,0.0904,en_6c82bb70.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0003,0.0768,en_7e8a0505.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0003,0.2095,en_99c7c14f.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0004,0.3385,en_ad70b34a.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0002,0.0783,en_c161d8d4.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0009,0.3736,en_cf2feaac.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0004,0.082,en_dc2cc2de.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0032,0.9232,en_dcc4a1ba.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0022,0.0634,en_e16f6da3.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0007,0.5094,en_ec55b4e4.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0011,0.7243,en_ede27d45.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0007,0.7743,en_f2ef4aed.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0008,0.6407,en_faad800d.wav
+unseen engine: kokoro,kokoro,am_michael,1,0.0006,0.0814,en_fd45a51a.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0006,1.0,en_0d1c9939.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0015,1.0,en_173d531b.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0005,0.9015,en_1c653120.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0015,0.9995,en_2f531447.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.002,0.9999,en_35a5d106.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0004,0.998,en_3f945ab0.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0007,0.9944,en_5d84cef9.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0003,0.9775,en_69537654.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0004,0.9844,en_749d9c86.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0003,1.0,en_7d7be6f8.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0003,0.1346,en_7d93520e.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0003,0.9198,en_7e8a0505.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0013,0.9986,en_8105ee02.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0008,1.0,en_9418427e.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0004,0.9987,en_95d9ddd4.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.001,0.9904,en_a043f0f8.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0006,0.9454,en_a65615d9.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0005,0.7055,en_b214005a.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0042,0.9869,en_b8fd96b6.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0005,0.9978,en_bc8ceaa5.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0036,0.9991,en_cf2feaac.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0027,1.0,en_dcc4a1ba.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0357,1.0,en_e249e1ec.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.001,0.9934,en_e31d80d9.wav
+unseen engine: kokoro,kokoro,bf_emma,1,0.0002,0.7299,en_e86e59e6.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0333,1.0,en_02815165.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0007,0.3587,en_07fe2d97.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.046,0.251,en_236d8791.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0012,0.9493,en_3928eb2f.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0037,0.9791,en_3c0341e2.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0012,0.9279,en_433d97b1.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0023,0.6633,en_4646bf37.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0011,0.9989,en_61901881.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0009,0.4766,en_687e4d64.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0439,1.0,en_68b3d5c5.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0052,0.9791,en_7f2d2ec3.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0023,0.9997,en_866769f3.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0048,0.9997,en_ad70b34a.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.001,0.3158,en_c000a663.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0003,0.9337,en_c0539073.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0041,0.9974,en_cd899dd0.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0006,0.9468,en_d12fb722.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0071,1.0,en_dcc4a1ba.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0465,1.0,en_e249e1ec.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0002,0.9345,en_e6dc4094.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0022,0.6149,en_ea2b0170.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0032,1.0,en_ede27d45.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0008,0.9936,en_f40b9686.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0008,0.5466,en_f9a2c77a.wav
+unseen engine: kokoro,kokoro,bf_isabella,1,0.0008,0.6308,en_fef4c915.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0042,1.0,en_158bc914.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0139,1.0,en_173d531b.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0122,1.0,en_236d8791.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0299,1.0,en_43f77e49.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0419,1.0,en_45a813b7.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0038,0.9975,en_4c52787f.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0454,1.0,en_5a1dc5ef.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0243,1.0,en_6a16cf69.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0148,1.0,en_6b09e522.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0028,1.0,en_6c82bb70.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.2348,1.0,en_7d7be6f8.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0808,1.0,en_a043f0f8.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0036,1.0,en_ad71107d.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0031,1.0,en_aeb9816c.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0028,1.0,en_b057c694.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0032,1.0,en_c11fee5b.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0325,1.0,en_c2d090c5.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0257,1.0,en_cb5bbac6.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0293,1.0,en_d87dd93d.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0817,1.0,en_e249e1ec.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0015,1.0,en_e31d80d9.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0044,1.0,en_e6dc4094.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0344,1.0,en_e86e59e6.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.8735,1.0,en_f2ef4aed.wav
+unseen engine: kokoro,kokoro,bm_george,1,0.0039,1.0,en_fcd97902.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0185,1.0,en_0f231115.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.2831,0.9978,en_169d56dd.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.1833,1.0,en_1e86d797.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.9985,1.0,en_35a5d106.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0039,0.9974,en_595d0098.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.9985,0.9995,en_6163bbe4.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.6492,0.9999,en_61901881.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0033,0.9719,en_6b09e522.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0307,0.9836,en_6b626988.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0183,0.9995,en_7f2d2ec3.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0005,0.7853,en_913c0eaa.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0113,0.9999,en_97f5ce97.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.047,0.9949,en_ad1812eb.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0133,0.9992,en_ad71107d.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.1339,1.0,en_b214005a.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0019,0.9999,en_b8981851.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0045,0.9981,en_c2d090c5.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.4129,0.9984,en_cb5bbac6.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.9999,1.0,en_cd899dd0.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.2098,1.0,en_cf2feaac.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.1906,1.0,en_dcc4a1ba.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0074,1.0,en_e35bdad2.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.9273,1.0,en_ede27d45.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0177,0.9999,en_f876051a.wav
+unseen engine: kokoro,kokoro,bm_lewis,1,0.0121,0.9837,en_fef87fc3.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.7574,1.0,hi_0ff18af6.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.6086,1.0,hi_1030ca22.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.9982,1.0,hi_173a75b3.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.8347,1.0,hi_1925005c.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.1049,1.0,hi_22eac309.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.8904,1.0,hi_238fc4a4.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.0952,1.0,hi_28e58c74.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.0251,1.0,hi_34fe5226.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.059,1.0,hi_38712b97.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.0282,1.0,hi_54ac1b66.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.2413,1.0,hi_584fd8e1.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.5767,1.0,hi_587b0e82.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.9989,1.0,hi_696dd000.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.9037,1.0,hi_6de6b6d9.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.1284,1.0,hi_715170e5.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.9073,1.0,hi_87fe9bc5.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,1.0,1.0,hi_8eb2790a.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.9981,1.0,hi_bd64a747.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.5366,1.0,hi_c3429484.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.0122,1.0,hi_cd2ecf68.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.0632,1.0,hi_d2b24ca3.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.6917,1.0,hi_d853c950.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.8331,1.0,hi_ef669103.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,1.0,1.0,hi_fa257ad1.wav
+unseen engine: kokoro,kokoro,hf_alpha,1,0.9308,1.0,hi_fc5105ef.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0391,1.0,hi_01a8f9d0.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0344,1.0,hi_0ff18af6.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0254,1.0,hi_22eac309.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0336,1.0,hi_26cb9ce2.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.1107,1.0,hi_28184124.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0015,1.0,hi_32a96c81.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.007,0.9999,hi_34fe5226.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0067,1.0,hi_3f46c00a.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0257,1.0,hi_5070a143.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0092,1.0,hi_55d3fb7f.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0106,1.0,hi_58550d5c.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0597,1.0,hi_6a88481e.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0187,1.0,hi_6de6b6d9.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.6852,1.0,hi_715170e5.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.3898,1.0,hi_72749126.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0144,1.0,hi_781180c2.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.4187,1.0,hi_8eb2790a.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.017,1.0,hi_9b5b555c.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.6943,1.0,hi_a021e773.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0208,0.9949,hi_aeb4bedf.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.0444,1.0,hi_b77c1232.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.9209,1.0,hi_b8515cf3.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.337,1.0,hi_c13f74d7.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.166,1.0,hi_ee1ba04b.wav
+unseen engine: kokoro,kokoro,hm_omega,1,0.1193,1.0,hi_fb11e39d.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_0119b787.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9514,1.0,en_01c2b840.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_02815165.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9037,1.0,en_0693d3b2.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_07fe2d97.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_08dacea0.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.885,0.9989,en_0bac0666.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_0c9700df.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_0d1c9939.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_0f231115.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.6637,0.8148,en_105c0ca0.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9844,1.0,en_1134711a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_12676925.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9979,en_158bc914.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_15f813ac.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_169d56dd.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_173d531b.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_1c653120.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_1e86d797.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.3211,0.999,en_20d0ba86.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_215d83c0.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9994,en_236d8791.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_23f2b673.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_29329879.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_2f531447.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_2f86ff8a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_3021a055.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_35768d1f.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_35a5d106.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_3928eb2f.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_3aa2039a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_3ac83072.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.8468,1.0,en_3c0341e2.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_3ee0756a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_3f945ab0.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.4158,1.0,en_433d97b1.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9959,1.0,en_43f77e49.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9999,1.0,en_45a813b7.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_4646bf37.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.1311,0.9859,en_4c52787f.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_4defa496.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_5530a812.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_555dd905.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9974,1.0,en_562136ce.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9754,1.0,en_595d0098.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_59ab67ad.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_5a1dc5ef.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_5bffb748.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_5c1c3016.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.1981,0.9391,en_5d0462c2.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_5d84cef9.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9999,0.9988,en_61505f5b.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.2849,0.9999,en_6163bbe4.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_61901881.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_63ad3c5d.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_687e4d64.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.8944,1.0,en_68b3d5c5.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_69537654.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_6a16cf69.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_6b09e522.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_6b626988.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_6c82bb70.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_6d0a4ad1.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9997,1.0,en_6ff320ec.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.4542,1.0,en_710ade5c.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9992,1.0,en_749d9c86.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_75245046.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.2331,0.9979,en_7a3c27af.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_7d7be6f8.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_7d93520e.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_7e8a0505.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_7f2d2ec3.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9985,1.0,en_8105ee02.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_82925420.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_84a141d1.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_85e58489.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_866769f3.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_889776f9.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_913c0eaa.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_93a3e93c.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_9418427e.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_9468d395.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_95d9ddd4.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9196,0.9999,en_97f5ce97.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_99c7c14f.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_a043f0f8.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9999,en_a65615d9.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9905,0.9999,en_a7ae32b2.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_ad1812eb.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_ad70b34a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.4886,0.9971,en_ad71107d.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_aeb9816c.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9679,0.9999,en_b057c694.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_b1633258.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9985,1.0,en_b214005a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_b8981851.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_b8fd96b6.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_bb80f8dd.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9993,0.9999,en_bc8ceaa5.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9999,0.9958,en_bcbca229.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_bd02a647.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_be6aa786.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9999,en_be70b54a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_bef7d80d.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_c000a663.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_c0539073.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_c11fee5b.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9662,0.9994,en_c161d8d4.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_c2d090c5.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_c41d1bc5.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_c7ef7660.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_cb5bbac6.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_cb9212a9.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_cd899dd0.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9997,0.9996,en_cf2feaac.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9997,en_d12aad4e.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_d12fb722.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9999,en_d3c54856.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9834,1.0,en_d5a1c337.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_d7e6f382.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9999,en_d87dd93d.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9998,1.0,en_dc2cc2de.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_dcc4a1ba.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e16f6da3.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e249e1ec.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e31d80d9.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e35bdad2.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e528843f.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e6dc4094.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e86e59e6.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_e9047be8.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9342,1.0,en_ea2b0170.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_ec55b4e4.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.999,1.0,en_ed0a2f2a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.949,1.0,en_ed6549a2.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_ede27d45.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_edff0372.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_f07ff498.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_f086fc19.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9995,1.0,en_f2ef4aed.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_f40b9686.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_f411a6bc.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_f876051a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,0.9999,en_f9a2c77a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.9992,1.0,en_faad800d.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_fcd97902.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_fd0d531e.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_fd45a51a.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_fef4c915.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,0.8793,1.0,en_fef87fc3.wav
+"seen engine, unseen voice/text: mms",mms,mms-eng,1,1.0,1.0,en_ff87f59f.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_01a8f9d0.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_02459fe6.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_0ed5b971.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9822,1.0,hi_0ff18af6.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_1030ca22.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9999,1.0,hi_173a75b3.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_17a9f72d.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_1925005c.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_194c7d95.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_1daab9a3.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_22eac309.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_236ff1e9.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_238fc4a4.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9996,1.0,hi_26cb9ce2.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_28184124.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_28e58c74.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_2cdffe88.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_3112727f.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_32a96c81.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_34fe5226.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_38712b97.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.052,1.0,hi_3e59b2b2.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_3f46c00a.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_5070a143.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_54ac1b66.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_55d3fb7f.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9983,1.0,hi_584fd8e1.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_58550d5c.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_587b0e82.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.8423,1.0,hi_5e9fd783.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_696dd000.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.2098,1.0,hi_6a88481e.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.171,1.0,hi_6de6b6d9.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_715170e5.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9703,1.0,hi_72749126.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_781180c2.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_7a492fbd.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_80cf26c6.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.8725,1.0,hi_867b3d67.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_87fe9bc5.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_896b4371.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9917,1.0,hi_8bec765a.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_8eb2790a.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9872,1.0,hi_96fd807a.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_9814d797.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_9b5b555c.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9902,1.0,hi_9b61e322.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.945,1.0,hi_9f0a7462.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_a021e773.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_aeb4bedf.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_b436f5af.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_b6b42856.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9885,1.0,hi_b7560891.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.3211,1.0,hi_b77c1232.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9996,1.0,hi_b8515cf3.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_b88ab404.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_bd64a747.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9671,1.0,hi_c13f74d7.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.1318,1.0,hi_c167f43d.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9282,1.0,hi_c1c8309c.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_c3429484.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_c3671ec4.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_c96371b2.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_cd2ecf68.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_d2b24ca3.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.9882,1.0,hi_d853c950.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_dd5ee20e.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,0.7031,1.0,hi_e1c3588a.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_ea15488a.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_ee1ba04b.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_ef669103.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_f39e5257.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_fa257ad1.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_fb11e39d.wav
+"seen engine, unseen voice/text: mms",mms,mms-hin,1,1.0,1.0,hi_fc5105ef.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_0c9700df.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_0d1c9939.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9996,0.999,en_15f813ac.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.0373,0.9165,en_169d56dd.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_2f86ff8a.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.6735,0.9859,en_3c0341e2.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_3ee0756a.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_3f945ab0.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_433d97b1.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_555dd905.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.4305,1.0,en_5a1dc5ef.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9782,1.0,en_61505f5b.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_6163bbe4.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9907,1.0,en_61901881.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_687e4d64.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_69537654.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_7a3c27af.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_7f2d2ec3.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.8356,1.0,en_8105ee02.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_913c0eaa.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9998,1.0,en_9418427e.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9924,1.0,en_95d9ddd4.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.8603,0.9997,en_99c7c14f.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9929,1.0,en_a043f0f8.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.1084,0.9984,en_ad71107d.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_b214005a.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9651,1.0,en_bcbca229.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_c11fee5b.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9965,1.0,en_c2d090c5.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_c7ef7660.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9924,1.0,en_cb9212a9.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.7347,1.0,en_d7e6f382.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9293,1.0,en_e35bdad2.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.4721,0.9998,en_e528843f.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9821,1.0,en_ed6549a2.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9962,1.0,en_edff0372.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.9823,0.9973,en_f07ff498.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.0826,0.9995,en_faad800d.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,0.3898,0.9999,en_fef87fc3.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-alan-medium,1,1.0,1.0,en_ff87f59f.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_0693d3b2.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,0.9997,1.0,en_158bc914.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_173d531b.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_23f2b673.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_2f531447.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_35a5d106.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_3928eb2f.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_3ee0756a.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_4646bf37.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_555dd905.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_595d0098.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_59ab67ad.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_5d0462c2.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_5d84cef9.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_61505f5b.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_6a16cf69.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_6d0a4ad1.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,0.9993,1.0,en_6ff320ec.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_75245046.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_7e8a0505.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_7f2d2ec3.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_82925420.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_84a141d1.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_889776f9.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,0.9438,1.0,en_99c7c14f.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_b057c694.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_b1633258.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_b8fd96b6.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_cb5bbac6.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_cb9212a9.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,0.9948,1.0,en_d12fb722.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_dcc4a1ba.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_e16f6da3.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_e249e1ec.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_e31d80d9.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_ec55b4e4.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_f876051a.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_fd45a51a.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_fef4c915.wav
+"seen engine, unseen voice/text: piper",piper,en_GB-vctk-medium,1,1.0,1.0,en_fef87fc3.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_0119b787.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_08dacea0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.98,1.0,en_1c653120.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_3928eb2f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_3aa2039a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_3c0341e2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9999,1.0,en_3f945ab0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_433d97b1.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_4c52787f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_555dd905.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_562136ce.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_595d0098.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_5a1dc5ef.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_5d0462c2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_8105ee02.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_84a141d1.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_889776f9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_95d9ddd4.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9996,1.0,en_97f5ce97.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9682,1.0,en_a65615d9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9613,1.0,en_aeb9816c.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9979,1.0,en_b057c694.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_bb80f8dd.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9999,1.0,en_bc8ceaa5.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_be70b54a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_d3c54856.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_d5a1c337.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_dcc4a1ba.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_e249e1ec.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9999,1.0,en_e31d80d9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_e528843f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_ec55b4e4.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_ed0a2f2a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_ede27d45.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_edff0372.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_f086fc19.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_f40b9686.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,0.9998,1.0,en_f411a6bc.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_f9a2c77a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-amy-medium,1,1.0,1.0,en_faad800d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0584,1.0,en_0119b787.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.1762,1.0,en_0bac0666.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.8522,1.0,en_105c0ca0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0077,1.0,en_1134711a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_1e86d797.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0102,0.9999,en_236d8791.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.01,0.9998,en_23f2b673.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_3c0341e2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9999,1.0,en_3f945ab0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_433d97b1.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_43f77e49.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.007,1.0,en_4646bf37.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9643,1.0,en_59ab67ad.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9999,1.0,en_5d84cef9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.329,1.0,en_61505f5b.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9192,1.0,en_61901881.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0124,1.0,en_6d0a4ad1.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9406,1.0,en_6ff320ec.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0773,1.0,en_75245046.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_7d7be6f8.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_85e58489.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_9418427e.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0691,1.0,en_a7ae32b2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_ad1812eb.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_ad70b34a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.1727,1.0,en_ad71107d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9952,1.0,en_b057c694.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_b8981851.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_be70b54a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9976,1.0,en_c11fee5b.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_cb9212a9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0699,1.0,en_cf2feaac.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_d12aad4e.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.0121,1.0,en_e35bdad2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9949,1.0,en_e528843f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_ec55b4e4.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9998,1.0,en_f876051a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.1005,1.0,en_fcd97902.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,0.9997,1.0,en_fd45a51a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-hfc_male-medium,1,1.0,1.0,en_fef4c915.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_02815165.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_0f231115.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_105c0ca0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_158bc914.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_15f813ac.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_20d0ba86.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_236d8791.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_23f2b673.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_2f531447.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_3ee0756a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_3f945ab0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_45a813b7.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_4defa496.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_555dd905.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,0.9989,1.0,en_5a1dc5ef.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,0.9997,1.0,en_68b3d5c5.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_6b626988.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_6ff320ec.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,0.9996,1.0,en_7a3c27af.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_82925420.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_84a141d1.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_85e58489.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_ad71107d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_aeb9816c.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_b057c694.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_bd02a647.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_be70b54a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_c000a663.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_cb9212a9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_d3c54856.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_e35bdad2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_e6dc4094.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_e86e59e6.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_e9047be8.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_ed6549a2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_edff0372.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_f086fc19.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_f2ef4aed.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_f411a6bc.wav
+"seen engine, unseen voice/text: piper",piper,en_US-john-medium,1,1.0,1.0,en_fd0d531e.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.8271,0.9999,en_0693d3b2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_07fe2d97.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9496,1.0,en_08dacea0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.3081,0.9858,en_0bac0666.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9919,1.0,en_0d1c9939.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_1e86d797.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9888,0.9996,en_20d0ba86.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9987,1.0,en_29329879.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_2f86ff8a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_3928eb2f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9768,1.0,en_3f945ab0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_4646bf37.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9987,1.0,en_4defa496.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9993,1.0,en_562136ce.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_5d0462c2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9978,1.0,en_5d84cef9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9999,0.9981,en_6163bbe4.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_7f2d2ec3.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9963,1.0,en_82925420.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.6588,0.9998,en_866769f3.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9712,1.0,en_99c7c14f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9982,1.0,en_a043f0f8.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_a65615d9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_ad70b34a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_be70b54a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_c0539073.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9205,1.0,en_c161d8d4.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_c2d090c5.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9999,1.0,en_cb9212a9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_d12fb722.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.996,1.0,en_d7e6f382.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_e249e1ec.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.118,0.9999,en_e528843f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_e6dc4094.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9335,1.0,en_e86e59e6.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_edff0372.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,0.9999,0.9986,en_f07ff498.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_f411a6bc.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_fcd97902.wav
+"seen engine, unseen voice/text: piper",piper,en_US-kathleen-low,1,1.0,1.0,en_fef4c915.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9979,1.0,en_01c2b840.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9862,1.0,en_105c0ca0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9813,1.0,en_3021a055.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9985,1.0,en_3928eb2f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0618,1.0,en_433d97b1.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_4defa496.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_5530a812.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.1925,1.0,en_562136ce.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.6284,1.0,en_595d0098.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0208,1.0,en_59ab67ad.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0223,1.0,en_5d84cef9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0194,1.0,en_68b3d5c5.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.6396,1.0,en_6a16cf69.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.3237,1.0,en_6b626988.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9957,1.0,en_710ade5c.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0307,1.0,en_82925420.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_866769f3.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0429,1.0,en_913c0eaa.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9527,1.0,en_9468d395.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.4886,1.0,en_97f5ce97.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0248,1.0,en_a043f0f8.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0817,1.0,en_ad71107d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9971,1.0,en_b214005a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_b8981851.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.017,1.0,en_be6aa786.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9942,1.0,en_bef7d80d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.8806,1.0,en_c0539073.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9977,1.0,en_c41d1bc5.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_c7ef7660.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9984,1.0,en_cb9212a9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.1038,1.0,en_d12aad4e.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.9895,1.0,en_d7e6f382.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.0013,0.9998,en_d87dd93d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.5854,1.0,en_e528843f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_ec55b4e4.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_ed6549a2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_ede27d45.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.7683,1.0,en_f07ff498.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,1.0,1.0,en_f9a2c77a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-lessac-medium,1,0.8735,1.0,en_ff87f59f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.6852,1.0,en_0bac0666.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_0d1c9939.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_105c0ca0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_169d56dd.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_215d83c0.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_23f2b673.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_29329879.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_35768d1f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_3aa2039a.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_3ac83072.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_562136ce.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.0872,1.0,en_595d0098.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_59ab67ad.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.9936,1.0,en_5d84cef9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_61505f5b.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_687e4d64.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_69537654.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_6b09e522.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_6ff320ec.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_75245046.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_7f2d2ec3.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.9992,1.0,en_84a141d1.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.9999,1.0,en_889776f9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_9468d395.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_99c7c14f.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.9999,1.0,en_a65615d9.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.5441,1.0,en_ad71107d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_c11fee5b.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_c2d090c5.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_c7ef7660.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.9945,1.0,en_d12aad4e.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.9986,1.0,en_d12fb722.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.0273,0.6447,en_d87dd93d.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.9999,1.0,en_dc2cc2de.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,0.6981,1.0,en_ea2b0170.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_ed6549a2.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_edff0372.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_f40b9686.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_fcd97902.wav
+"seen engine, unseen voice/text: piper",piper,en_US-libritts_r-medium,1,1.0,1.0,en_fef87fc3.wav
+real: ASVspoof 5 eval (clean),bonafide,E_4954,0,0.0002,0.0224,E_0000017572.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1654,0,0.001,0.0167,E_0000069514.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4145,0,0.0027,0.2155,E_0000106887.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0623,0,0.0004,0.0049,E_0000014877.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0357,0,0.0009,0.0052,E_0001088982.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4290,0,0.0031,0.0881,E_0000023694.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2775,0,0.0144,0.5032,E_0001117185.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1010,0,0.0003,0.0494,E_0000185234.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4007,0,0.0033,0.236,E_0001078432.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3982,0,0.0011,0.8761,E_0001129842.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3979,0,0.0266,0.1396,E_0001119609.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1591,0,0.0002,0.0326,E_0001029659.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5130,0,0.1119,0.0724,E_0000082917.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4658,0,0.0003,0.0076,E_0000123618.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5395,0,0.0001,0.0095,E_0001193733.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5356,0,0.0093,0.5014,E_0000042635.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0799,0,0.0011,0.0056,E_0000166140.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2405,0,0.0063,0.1021,E_0001049633.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2192,0,0.0006,0.0331,E_0001172355.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5336,0,0.0025,0.1074,E_0001101352.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1980,0,0.1546,0.1431,E_0001157855.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3687,0,0.0119,0.1174,E_0000076386.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3717,0,0.0002,0.0053,E_0001100480.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1075,0,0.0017,0.0112,E_0001102413.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4849,0,0.0002,0.0039,E_0001142842.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2349,0,0.0005,0.0119,E_0000173917.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1607,0,0.0527,0.0933,E_0001175017.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4732,0,0.005,0.1015,E_0001063109.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2921,0,0.0001,0.002,E_0001022333.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2986,0,0.0004,0.0118,E_0000076964.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2555,0,0.1403,0.0592,E_0001079981.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0434,0,0.0009,0.0098,E_0000151112.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1591,0,0.0061,0.1329,E_0001091678.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0465,0,0.0009,0.0087,E_0001040002.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0472,0,0.0019,0.5624,E_0000106142.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3601,0,0.0001,0.0077,E_0000117202.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3304,0,0.001,0.097,E_0001062770.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1162,0,0.0003,0.0177,E_0001042911.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1075,0,0.0029,0.0048,E_0001151208.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3647,0,0.1578,0.0562,E_0000201382.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5097,0,0.0028,0.0108,E_0000055293.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2680,0,0.0003,0.0115,E_0001215417.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4413,0,0.0004,0.012,E_0000102709.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0924,0,0.0003,0.0132,E_0000053706.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1638,0,0.0206,0.9984,E_0000069004.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2175,0,0.0196,0.0511,E_0000202152.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2847,0,0.0017,0.0096,E_0001034463.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3858,0,0.0487,0.7622,E_0000184700.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4064,0,0.0001,0.0205,E_0000210015.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0597,0,0.0095,0.0139,E_0000018858.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3131,0,0.0001,0.0095,E_0000162798.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4435,0,0.0016,0.0056,E_0000132271.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5271,0,0.0012,0.3853,E_0000090597.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1980,0,0.5351,0.0118,E_0000213850.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5237,0,0.0004,0.01,E_0000057895.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0257,0,0.0033,0.0057,E_0000054557.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1489,0,0.0024,0.0153,E_0000061426.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2680,0,0.0003,0.0103,E_0000002171.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2783,0,0.0005,0.0129,E_0000029907.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5266,0,0.1594,0.2084,E_0001093390.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0214,0,0.0034,0.113,E_0000068509.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0879,0,0.0023,0.3174,E_0000068451.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0016,0,0.0003,0.011,E_0000018004.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0355,0,0.0005,0.0232,E_0001049646.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0202,0,0.0141,0.0724,E_0001150644.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0413,0,0.0058,0.9655,E_0000063574.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3440,0,0.0002,0.0048,E_0000151202.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1178,0,0.0021,0.0142,E_0000194881.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2926,0,0.0008,0.0251,E_0001213787.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1170,0,0.0006,0.2484,E_0001040774.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1591,0,0.0006,0.0456,E_0000087746.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2754,0,0.0001,0.0315,E_0000094581.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4808,0,0.8129,0.2504,E_0000134051.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4760,0,0.0005,0.0284,E_0000090721.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3680,0,0.0047,1.0,E_0000113582.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0682,0,0.0003,0.0141,E_0001168877.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4779,0,0.0012,0.0136,E_0000000863.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5298,0,0.0015,0.0621,E_0001068482.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2779,0,0.0019,0.0081,E_0001190866.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3552,0,0.0014,0.8851,E_0000066802.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3084,0,0.0007,0.0709,E_0001079935.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4186,0,0.1745,0.0236,E_0001045653.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3094,0,0.0056,0.3546,E_0000210792.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4792,0,0.0003,0.005,E_0000202646.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3148,0,0.0001,0.0322,E_0000038044.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4901,0,0.0041,0.6308,E_0001196653.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4119,0,0.171,0.8368,E_0001199282.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2926,0,0.0013,0.0601,E_0000108481.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3130,0,0.0019,0.0444,E_0000079298.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3200,0,0.0037,0.0331,E_0001085541.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3790,0,0.0014,0.0178,E_0000044407.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0954,0,0.0002,0.0096,E_0000160232.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5218,0,0.0036,0.0491,E_0000096707.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2099,0,0.0016,0.0144,E_0001098474.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3441,0,0.0001,0.0042,E_0001177339.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0986,0,0.0051,0.0138,E_0000094936.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0611,0,0.006,0.0484,E_0001213988.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2664,0,0.0248,0.0221,E_0000101351.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4760,0,0.0005,0.0074,E_0000088586.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0286,0,0.0005,0.0065,E_0001165268.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5190,0,0.0014,0.0183,E_0000110963.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3548,0,0.5781,0.2999,E_0000002881.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0723,0,0.0002,0.0032,E_0000039917.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4556,0,0.011,0.0847,E_0000096017.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0369,0,0.0002,0.0088,E_0001074055.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2018,0,0.0012,0.0256,E_0000137085.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1707,0,0.0004,0.0067,E_0000150455.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5187,0,0.0128,0.0129,E_0001102446.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4041,0,0.0016,0.0272,E_0000101567.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4408,0,0.0003,0.0438,E_0001070577.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0829,0,0.001,0.6225,E_0001208297.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3750,0,0.0007,0.0387,E_0001100460.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5293,0,0.0002,0.0114,E_0000191569.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0135,0,0.0138,0.0429,E_0000136293.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0355,0,0.0011,0.0253,E_0000067894.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0984,0,0.0008,0.4325,E_0001035975.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2690,0,0.0,0.0068,E_0001123848.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0658,0,0.0002,0.006,E_0001077709.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1758,0,0.0042,0.0175,E_0001190354.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5342,0,0.0747,0.0101,E_0001107001.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1607,0,0.2078,0.5077,E_0000052246.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3675,0,0.0004,0.014,E_0001105819.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3130,0,0.0844,0.1362,E_0000075911.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1879,0,0.0033,0.1673,E_0001101556.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1099,0,0.0005,0.0178,E_0000103511.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0929,0,0.6086,0.0952,E_0000058798.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1758,0,0.0025,0.0069,E_0000189695.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1075,0,0.0003,0.0093,E_0000030270.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0124,0,0.0003,0.0417,E_0000198701.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1099,0,0.0106,0.0097,E_0001056420.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0089,0,0.0144,0.026,E_0001149822.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3575,0,0.0019,0.4642,E_0000097190.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4433,0,0.0056,0.0709,E_0001205545.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0257,0,0.002,0.0032,E_0000074192.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0167,0,0.0006,0.0111,E_0000166808.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4572,0,0.0002,0.0073,E_0000132631.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1065,0,0.0012,0.0111,E_0001145202.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1568,0,0.0002,0.0127,E_0000047426.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4290,0,0.001,0.0224,E_0000181693.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4041,0,0.0013,0.0267,E_0001086058.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1773,0,0.0016,0.0065,E_0000022159.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3439,0,0.0003,0.0033,E_0001039780.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2886,0,0.0058,0.0459,E_0001199208.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4849,0,0.0007,0.005,E_0000126981.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2945,0,0.0118,0.5885,E_0001168584.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2550,0,0.001,0.0051,E_0000056237.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4570,0,0.0001,0.0034,E_0000014049.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0954,0,0.0008,0.0082,E_0000125915.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1085,0,0.0023,0.0409,E_0001083432.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1594,0,0.0003,0.0058,E_0000038628.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4328,0,0.0053,0.3037,E_0001046433.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3208,0,0.0016,0.0263,E_0000013780.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2681,0,0.0012,0.0161,E_0000163092.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3680,0,0.0063,0.8761,E_0000125164.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1803,0,0.0107,0.0773,E_0000020507.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3678,0,0.0035,0.0206,E_0000186801.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3476,0,0.01,0.1265,E_0000003837.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0147,0,0.0019,0.011,E_0001179616.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0110,0,0.0001,0.0033,E_0001034949.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2409,0,0.0013,0.0165,E_0000074725.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0312,0,0.0063,0.2977,E_0001206660.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5302,0,0.0013,0.2179,E_0000143743.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0465,0,0.0004,0.0037,E_0000090992.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4954,0,0.0029,0.0069,E_0000002361.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1975,0,0.0008,0.054,E_0000086079.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0365,0,0.0033,0.0164,E_0000022523.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2755,0,0.0031,0.0056,E_0000204810.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4779,0,0.0028,0.0547,E_0001150372.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1298,0,0.0002,0.0049,E_0001107309.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3706,0,0.0009,0.0098,E_0000074066.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0135,0,0.0009,0.0098,E_0001062685.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0203,0,0.0303,0.4615,E_0001164349.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4391,0,0.0107,0.0258,E_0000061362.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3200,0,0.0019,0.0601,E_0001063098.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3553,0,0.0011,0.0081,E_0001147321.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3234,0,0.0007,0.0159,E_0000199912.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2618,0,0.0034,0.0194,E_0001084356.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5425,0,0.0005,0.0111,E_0000015818.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0369,0,0.0018,0.0352,E_0001121222.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4538,0,0.0015,0.0144,E_0001107475.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2471,0,0.0025,0.0525,E_0001063890.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0148,0,0.1745,0.4195,E_0001028683.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3647,0,0.3506,0.6577,E_0000117651.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4118,0,0.0006,0.0159,E_0001062984.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3973,0,0.0022,0.0112,E_0000041081.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3297,0,0.0001,0.0034,E_0000006848.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2579,0,0.1515,0.0095,E_0000157160.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2606,0,0.0001,0.0036,E_0000003489.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4413,0,0.0016,0.0349,E_0000167097.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5187,0,0.0009,0.0058,E_0001198975.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2430,0,1.0,0.6927,E_0000138550.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0915,0,0.0036,0.0165,E_0001200540.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5371,0,0.0005,0.0039,E_0000183987.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3676,0,0.001,0.0384,E_0001023617.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0653,0,0.0001,0.0038,E_0000113481.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3858,0,0.0007,0.0605,E_0000105257.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4024,0,0.0653,0.0468,E_0001166384.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3659,0,0.0013,0.0447,E_0000100219.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2720,0,0.0002,0.0581,E_0001157294.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3247,0,0.0036,0.0205,E_0001205529.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2404,0,0.0009,0.1116,E_0000165154.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5042,0,0.0026,0.2228,E_0000140930.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4720,0,0.0017,0.9054,E_0001142272.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5149,0,0.4453,0.3259,E_0000131635.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2926,0,0.0001,0.04,E_0001088023.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2409,0,0.0177,0.0102,E_0001098953.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5382,0,0.0022,0.0189,E_0000046909.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4739,0,0.0027,0.0127,E_0001142626.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1865,0,0.0984,0.0409,E_0001183794.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2223,0,0.0038,0.0155,E_0000202455.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2755,0,0.0434,0.0121,E_0001074464.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4315,0,0.001,0.0094,E_0001197986.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0784,0,0.0002,0.0349,E_0000115768.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3268,0,0.0002,0.0185,E_0000163385.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2018,0,0.0005,0.0198,E_0000060057.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3709,0,0.0006,0.0106,E_0001182834.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1242,0,0.0008,0.022,E_0000078993.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3268,0,0.0004,0.026,E_0001057047.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1675,0,0.0141,0.0313,E_0001189445.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3079,0,0.9312,0.3727,E_0000061529.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2720,0,0.0424,0.9987,E_0000018620.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1931,0,0.0011,0.1047,E_0001204589.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2099,0,0.0015,0.0177,E_0001189249.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2720,0,0.0002,0.0211,E_0000118821.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1477,0,0.0012,0.012,E_0000115968.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3154,0,0.0138,0.0298,E_0001208737.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0611,0,0.0036,0.1068,E_0000031013.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2501,0,0.0023,0.0164,E_0000212069.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4793,0,0.0042,0.03,E_0001141665.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3176,0,0.01,0.0186,E_0000010779.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4492,0,0.0042,0.0366,E_0000108873.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0929,0,0.0088,0.0231,E_0000150996.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4145,0,0.0072,0.0719,E_0001157410.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1229,0,0.0003,0.007,E_0001021972.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0408,0,0.8886,0.2399,E_0000129664.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4790,0,0.0081,0.0176,E_0001207890.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3878,0,0.0079,0.0183,E_0000131714.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1705,0,0.1231,0.2234,E_0000111185.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3973,0,0.0081,0.0251,E_0001020861.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0876,0,0.0029,0.028,E_0000046646.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1224,0,0.2369,0.3267,E_0000149613.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2333,0,0.0036,0.1166,E_0001075110.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3268,0,0.0004,0.0414,E_0000006576.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4290,0,0.0206,0.0892,E_0000214972.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0893,0,0.2118,0.8373,E_0000006445.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1170,0,0.009,0.4509,E_0000081078.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4290,0,0.0098,0.1034,E_0000117430.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1269,0,0.0127,0.0939,E_0000162749.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0738,0,0.0004,0.0032,E_0000124627.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3330,0,0.0006,0.0201,E_0000017215.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3623,0,0.0011,0.0175,E_0001096309.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2726,0,0.0025,0.0377,E_0001171570.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4873,0,0.0021,0.8021,E_0001114072.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1563,0,0.0002,0.097,E_0000163221.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2881,0,0.61,0.2173,E_0000142991.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2750,0,0.0006,0.0242,E_0001190847.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5371,0,0.0009,0.0038,E_0001096144.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2056,0,0.0064,0.0135,E_0001142290.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2040,0,0.0009,0.014,E_0001042774.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0990,0,0.0021,0.0058,E_0001109180.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5298,0,0.0042,0.1924,E_0001047147.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4690,0,0.9592,0.6672,E_0000093951.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2296,0,0.0192,0.0175,E_0000164617.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1162,0,0.0003,0.0347,E_0000088904.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4720,0,0.0085,0.9181,E_0000123684.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2076,0,0.001,0.0271,E_0001107726.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3739,0,0.0004,0.0234,E_0000007387.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3441,0,0.001,0.7207,E_0000085443.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3410,0,0.0023,0.1297,E_0001122337.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3498,0,0.0007,0.0103,E_0000040090.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1060,0,0.0008,0.0352,E_0000070526.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3695,0,0.0007,0.0456,E_0000021431.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3687,0,0.0229,0.404,E_0001185313.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1099,0,0.0025,0.7383,E_0001125526.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0728,0,0.0008,0.0064,E_0000149435.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5356,0,0.0074,0.0647,E_0001062793.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5320,0,0.024,0.0319,E_0000121587.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2959,0,0.0053,0.0122,E_0000209714.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3203,0,0.0121,0.1088,E_0000178701.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2963,0,0.0067,0.0052,E_0000039025.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5363,0,0.0017,0.028,E_0001141205.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2682,0,0.0042,0.0183,E_0001183708.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5298,0,0.0001,0.0137,E_0000178420.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2813,0,0.0008,0.0081,E_0000045515.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1387,0,0.0007,0.0202,E_0000091333.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3117,0,0.0004,0.0105,E_0000012733.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4460,0,0.0213,0.0577,E_0000178215.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0915,0,0.8755,0.0601,E_0001189565.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4238,0,0.0018,0.0249,E_0000194631.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0114,0,0.0023,0.0145,E_0000213606.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1686,0,0.0025,0.0131,E_0001130153.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0042,0,0.0013,0.0904,E_0000047760.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2040,0,0.0044,0.0319,E_0000159037.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4428,0,0.0003,0.0182,E_0000050807.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3790,0,0.0172,0.0246,E_0000099263.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3878,0,0.0004,0.0096,E_0001059010.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2223,0,0.0017,0.0187,E_0000118662.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4855,0,0.0012,0.6048,E_0000211840.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2838,0,0.0006,0.1529,E_0001215272.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4171,0,0.0248,0.0379,E_0001101903.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4922,0,0.0196,0.1021,E_0000042810.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3310,0,0.0018,0.2845,E_0001116261.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1773,0,0.0007,0.0371,E_0001125845.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0990,0,0.0003,0.0151,E_0000184480.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2868,0,0.0001,0.0057,E_0001042867.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3717,0,0.0003,0.0062,E_0001095378.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3069,0,0.0012,0.3151,E_0000068801.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4793,0,0.0047,0.0468,E_0001030223.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3327,0,0.0509,0.0836,E_0000050184.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4961,0,0.0005,0.3669,E_0000194444.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1525,0,0.006,0.0432,E_0001095563.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3025,0,0.0003,0.0491,E_0000196867.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0317,0,0.0019,0.159,E_0000173972.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2783,0,0.002,0.0258,E_0001146902.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0505,0,0.0008,0.4492,E_0001167986.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5425,0,0.0003,0.0234,E_0001086839.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1746,0,0.0213,0.6398,E_0000072931.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3110,0,0.0006,0.0131,E_0001118193.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4779,0,0.0016,0.0435,E_0000139062.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1734,0,0.0003,0.0098,E_0001213957.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2612,0,0.0043,0.0347,E_0000050715.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1400,0,0.0021,0.0223,E_0000093717.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2431,0,0.0046,0.1203,E_0001117307.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4818,0,0.013,0.0366,E_0000170404.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2560,0,0.0016,0.0141,E_0001103812.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4849,0,0.0002,0.0468,E_0000004532.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4608,0,0.0029,0.572,E_0001043572.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3669,0,0.0061,0.0494,E_0001104471.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3377,0,0.0185,0.0412,E_0001168007.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2550,0,0.0052,0.0847,E_0001167243.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2602,0,0.0002,0.007,E_0001199436.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0344,0,0.0045,0.0241,E_0000011585.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2681,0,0.0006,0.0208,E_0001204452.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3130,0,0.0085,0.2014,E_0001037305.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0472,0,0.0013,0.0349,E_0001119779.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2680,0,0.0065,0.0102,E_0001042118.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0893,0,0.0157,0.3571,E_0001067511.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0253,0,0.0043,0.0333,E_0000011559.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4544,0,0.0002,0.0138,E_0000170010.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5042,0,0.0026,0.0613,E_0001142792.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3244,0,0.0004,0.0118,E_0001184721.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1229,0,0.0109,0.0133,E_0000164139.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4283,0,0.6114,0.7798,E_0001028687.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2155,0,0.0002,0.0102,E_0001179084.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4774,0,0.004,0.6258,E_0000183476.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0211,0,0.0023,0.0398,E_0001099766.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3130,0,0.0251,0.1081,E_0001091003.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4041,0,0.0006,0.0092,E_0001041156.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4298,0,0.0007,0.0331,E_0000179951.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1832,0,0.0003,0.0773,E_0000126275.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2405,0,0.0007,0.013,E_0001162529.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0463,0,0.0006,0.0536,E_0000055530.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1746,0,0.0005,0.0232,E_0000071589.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3806,0,0.0009,0.0236,E_0001031366.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0597,0,0.0005,0.0081,E_0001179024.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0379,0,0.0648,0.0141,E_0001152873.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3640,0,0.0084,0.0768,E_0001201084.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0148,0,0.0237,0.3861,E_0000213529.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2779,0,0.0005,0.0095,E_0000014426.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2579,0,0.0056,0.0131,E_0000024162.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3310,0,0.0031,0.0354,E_0001101381.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5371,0,0.0074,0.0673,E_0001168344.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1383,0,0.0962,0.1484,E_0000090485.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2633,0,0.0001,0.0211,E_0001154091.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0465,0,0.003,0.0898,E_0001157684.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2447,0,0.0025,0.0164,E_0000204273.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1571,0,0.0234,0.1562,E_0001106676.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4961,0,0.0025,0.4134,E_0001212731.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5418,0,0.0003,0.083,E_0000023201.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4704,0,0.0033,0.0177,E_0000151398.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5118,0,0.002,0.0137,E_0001208908.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0706,0,0.0002,0.0054,E_0001098031.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4610,0,0.0004,0.0237,E_0000197373.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4266,0,0.0344,0.0904,E_0000129549.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0148,0,0.0756,0.1439,E_0001037214.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3291,0,0.0004,0.005,E_0001115534.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2021,0,0.0071,0.0195,E_0000060611.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2258,0,0.0273,0.16,E_0000119213.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3706,0,0.0004,0.0158,E_0000098205.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0219,0,0.0038,0.0655,E_0000210669.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1877,0,0.2039,0.0605,E_0001138589.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3297,0,0.0004,0.0035,E_0001208597.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2632,0,0.0017,0.9894,E_0000100558.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3234,0,0.0003,0.0108,E_0001202663.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4181,0,0.0008,0.0043,E_0000122443.flac
+real: ASVspoof 5 eval (clean),bonafide,E_3695,0,0.0231,0.291,E_0000094788.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0025,0,0.0001,0.002,E_0000144199.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4525,0,0.0095,0.0105,E_0001196443.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0759,0,0.0003,0.012,E_0000027409.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1554,0,0.0032,0.029,E_0000083432.flac
+real: ASVspoof 5 eval (clean),bonafide,E_2682,0,0.0661,0.0096,E_0001083904.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1591,0,0.0013,0.0371,E_0000167266.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0369,0,0.0042,0.0682,E_0001202522.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0394,0,0.0011,0.0092,E_0000195312.flac
+real: ASVspoof 5 eval (clean),bonafide,E_0266,0,0.0011,0.0459,E_0000055322.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5312,0,0.0016,0.0326,E_0000006687.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1191,0,0.0141,0.0217,E_0001050464.flac
+real: ASVspoof 5 eval (clean),bonafide,E_1021,0,0.0003,0.008,E_0000164961.flac
+real: ASVspoof 5 eval (clean),bonafide,E_5414,0,0.0007,0.0714,E_0001098658.flac
+real: ASVspoof 5 eval (clean),bonafide,E_4790,0,0.0015,0.0319,E_0001111509.flac
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.4548,0.4796,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0731,0.113,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.5922,0.6916,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0029,0.0126,276.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.002,0.0286,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0111,0.0075,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.9671,0.8535,267.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.337,0.2794,259.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0092,0.0758,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.3005,0.0167,263.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0529,0.1162,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.556,0.1405,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0296,0.0886,29.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.1425,0.2457,107.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.8663,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0192,0.1101,301.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0226,0.0218,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.2954,0.0638,29.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.9412,0.2209,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.9998,0.7894,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0221,0.0677,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.6354,0.3481,104.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.1396,0.054,11.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0293,0.0758,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.7559,0.4827,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.641,0.8382,267.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0031,0.0529,302.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0004,0.012,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1271,0.4943,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0004,0.0074,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0103,0.0178,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.3171,0.1571,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.1119,0.1843,275.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0019,0.0359,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0011,0.0094,265.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.7238,0.9941,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.9986,0.9811,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.9941,0.6341,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0254,0.0613,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0049,0.019,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.3159,0.1619,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0109,0.0144,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.682,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1447,0.1368,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.3688,0.0759,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.5634,0.4934,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.4691,0.521,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.1311,0.0139,274.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9915,0.5738,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.529,0.6186,273.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0151,0.0574,113.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0038,0.045,115.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0223,0.1159,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.821,0.958,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0465,0.1614,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0289,0.0317,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.274,0.4347,11.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.7192,0.1137,277.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.8812,0.923,277.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9451,0.4659,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0245,0.8121,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.7462,0.429,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0226,0.0209,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0911,0.3369,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0352,0.0569,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.1594,0.7577,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.1095,0.1313,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1298,0.9892,202.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0006,0.0037,267.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0131,0.0387,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0002,0.0049,106.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.1797,0.0927,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.2348,0.3306,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0031,0.0267,275.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0329,0.0342,104.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.3911,0.6532,112.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.1271,0.0605,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0146,0.0361,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0007,0.0126,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0439,0.1181,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.002,0.0498,12.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1676,0.6688,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0419,0.2723,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0009,0.026,13.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0203,0.1067,273.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0118,0.1466,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.2429,0.5074,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0014,0.0099,263.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0293,0.0131,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.5678,0.3571,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0117,0.0419,306.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0511,0.0482,12.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1962,0.2366,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.118,0.4783,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0332,0.0265,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.6601,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.1367,0.3441,28.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.109,0.1107,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0773,0.0265,274.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0076,0.1219,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0036,0.322,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.838,0.572,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.2794,0.9296,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0026,0.0804,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0022,0.0691,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.7662,0.8088,12.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.1736,0.3684,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0109,0.0178,265.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9795,0.4229,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.1727,0.1643,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0773,0.1958,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.1869,0.2646,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0371,0.1052,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0997,0.0309,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0682,0.0083,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0375,0.1246,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.2158,0.2247,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.1693,0.7964,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.1578,0.0251,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.6615,0.7982,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.9671,0.715,277.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0224,0.0326,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9256,0.2852,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0281,0.1449,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.1469,0.3788,202.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.8484,0.7424,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.9497,0.8837,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0654,0.018,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0032,0.0369,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0453,0.0737,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0581,0.1588,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0251,0.0135,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0349,0.1215,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0844,0.3322,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.3424,0.863,258.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0527,0.1688,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0192,0.0252,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.7081,0.3346,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.1562,0.0655,302.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0312,0.0838,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.034,0.0465,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9481,0.5316,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1527,0.0639,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.1325,0.2537,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.4393,0.0218,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0015,0.0989,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1095,0.8989,138.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.8596,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0067,0.1095,28.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0391,0.0326,138.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.2369,0.2054,306.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.264,0.0836,110.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.9529,0.6407,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.118,0.1713,301.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.5869,0.3912,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.6465,0.9224,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.5933,0.384,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0019,0.0412,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.001,0.0034,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1481,0.0544,259.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.9766,0.4177,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.7507,0.8767,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0511,0.1644,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.3329,0.4315,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.6242,0.0763,274.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9991,0.4659,289.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0715,0.3878,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0234,0.029,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.7651,0.9093,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.1171,0.0371,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0296,0.5937,107.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.5515,0.4005,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.1635,0.4511,259.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.017,0.1638,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.4041,0.9835,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.8715,0.6107,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.1381,0.4544,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.026,0.0347,267.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0155,0.0361,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.8589,0.7953,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0075,0.0743,115.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9987,0.8062,138.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0012,0.0342,110.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.8715,0.4413,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0244,0.0683,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.9768,0.6569,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9997,0.7334,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9971,0.3828,115.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.9496,0.5493,138.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.791,0.416,106.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.1562,0.2544,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0196,0.0374,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.1038,0.0709,29.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.6628,0.8575,258.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0023,0.0366,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.5366,0.07,300.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0037,0.014,273.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.4246,0.4247,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.15,0.9573,259.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.9372,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0038,0.0256,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0003,0.0077,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.2941,0.6575,277.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0731,0.0841,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0032,0.0664,267.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0194,0.1211,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0808,0.0322,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0004,0.0518,306.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0212,0.0335,110.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0194,0.0763,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0211,0.0239,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.2159,0.9421,106.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0385,0.0485,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0266,0.1422,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1762,0.1908,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0237,0.0115,274.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0577,0.3786,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.9087,0.8746,258.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.013,0.0589,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.9953,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0739,0.2137,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.004,0.0339,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0166,0.5851,301.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0042,0.0337,28.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.9571,0.976,12.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.4863,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.4542,0.2107,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1527,0.0925,115.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.026,0.0301,138.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.6515,0.3472,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.475,0.7467,263.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0208,0.2139,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.2904,0.0925,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.303,0.0799,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0125,0.1629,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.7192,0.7257,113.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.4512,0.1493,298.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.2704,0.1208,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0683,0.1379,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.8938,0.4264,112.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0307,0.0773,259.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0279,0.0958,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0639,0.4091,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.4559,0.4812,265.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.1981,0.2441,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0021,0.0081,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.41,0.0728,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.9578,0.0503,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.1392,0.0531,263.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.9155,0.544,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0639,0.7017,276.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.1271,0.8373,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0515,0.0263,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0026,0.2874,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0083,0.0128,302.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0764,0.1337,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.3132,0.7363,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.1562,0.0705,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.7106,0.787,263.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.5155,0.1509,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.9975,0.9949,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0251,0.3393,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.789,0.1159,28.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.5021,0.3181,258.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.9982,0.9871,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.337,0.3433,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.5212,0.9901,115.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0047,0.0898,298.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9712,0.4757,202.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.1325,0.0581,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0138,0.2859,275.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.9651,0.0841,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0741,0.0561,276.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.4071,0.6233,113.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.3828,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.41,0.3988,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.9556,0.4899,276.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.4482,0.579,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0314,0.0569,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0181,0.1102,106.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.6601,0.3275,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.5232,0.7699,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0231,0.3074,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.3269,0.1395,289.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9778,0.3022,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.288,0.1658,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.2354,301.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0405,0.039,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0016,0.0377,264.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.5085,114.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0369,0.1354,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1454,0.4518,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.372,0.9742,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.04,0.0098,289.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.4871,0.5781,101.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.7192,0.4615,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.2363,0.6445,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0016,0.0182,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.0606,0.111,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0002,0.0186,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1238,0.0435,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.983,0.1054,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.1005,0.0768,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.0014,0.1354,139.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0439,0.0621,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.288,0.2517,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0646,0.1152,138.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.4991,0.1571,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.047,0.3385,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.8574,0.8077,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0833,0.2677,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.3316,0.1188,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0013,0.0799,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.999,0.9759,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1016,0.082,29.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0148,0.1305,273.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.2179,0.8692,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.002,0.0294,301.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0144,0.0799,112.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.9743,0.9719,115.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0019,0.0083,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.0037,0.0125,10.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9866,0.3298,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0081,0.0705,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0068,0.0573,116.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0731,0.8972,202.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.7036,0.1973,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0071,0.045,263.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.034,0.0275,110.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0001,0.0036,11.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.1925,0.3954,298.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.7056,0.091,302.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.1098,0.5844,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0007,0.0804,129.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.9571,0.3912,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1143,0.9048,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0571,0.0791,102.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.4051,0.6028,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.8331,0.8972,111.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.011,0.0632,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0023,0.0522,28.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.016,0.0167,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.9889,0.9651,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.1967,0.732,138.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.9324,0.1748,300.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0498,0.7091,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.1887,0.2143,29.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.5247,0.0768,289.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.1643,0.2888,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.003,0.0093,274.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.1736,0.0833,15.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.988,0.8444,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9959,0.2444,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0157,0.0593,302.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.1594,0.5041,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0731,0.0709,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0584,0.2328,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.8074,0.4065,261.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.4334,0.2431,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.1546,0.4589,249.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0715,0.7924,17.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.041,0.0322,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0018,0.0158,16.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.4931,0.3067,14.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0723,0.6183,110.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0221,0.022,13.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1828,0.0941,277.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.4661,0.9488,262.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.0952,0.2161,202.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0003,0.0359,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.5097,0.2341,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.7947,112.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.2059,0.1821,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.1851,0.1116,265.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0799,0.04,216.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0257,0.1226,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.9877,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0067,0.0051,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_04,0,0.61,0.7761,128.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.1016,0.0714,11.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.9545,0.6216,112.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_08,0,0.0289,0.6577,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_13,0,0.1635,0.2193,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,0.9999,0.9052,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.3289,0.0724,260.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_01,0,0.786,0.4343,276.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.8578,0.2603,274.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0248,0.2438,303.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0307,0.0429,248.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.6324,106.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.9925,107.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.4216,0.3369,104.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_05,0,0.0185,0.0609,103.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_06,0,0.0166,0.0153,117.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.0273,0.0288,105.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_12,0,0.0013,0.0166,258.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_14,0,0.191,0.5327,275.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_09,0,0.0226,0.7622,288.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_17,0,1.0,0.497,100.wav
+"real: Urdu, held-out speakers",bonafide,Speaker_03,0,0.248,0.0432,248.wav

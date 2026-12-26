@@ -33,7 +33,7 @@ def rdir(*p) -> Path:
 
 def load_scores(model: str, man: pd.DataFrame) -> pd.DataFrame | None:
     parts = []
-    for c in ["dev", "eval", "urdu_test"]:
+    for c in ["dev", "eval", "urdu_test", "tts_val"]:
         p = Path(config.path("results")) / "scores" / f"{model}_{c}.csv"
         if p.exists():
             s = pd.read_csv(p)
@@ -53,10 +53,18 @@ def evaluate_model(model: str, man: pd.DataFrame) -> dict | None:
     if S is None or not (S.cache == "dev").any():
         return None
     dev, ev, ur = S[S.cache == "dev"], S[S.cache == "eval"], S[S.cache == "urdu_test"]
-    cal = metrics.Calibrator.fit(dev.score.values, dev.label.values)
-    _, thr_raw = metrics.eer(dev.score.values, dev.label.values)
-    thr = float(cal.prob(thr_raw))  # chosen threshold (dev EER point), probability space
-    R = {"model": model, "calibration": cal.to_dict(), "threshold_prob": thr, "dev": block(dev, cal, thr)}
+    tv = S[S.cache == "tts_val"]
+    # calibration set: dev, plus the modern TTS validation fakes when this model was trained with them (v0.3)
+    cs = pd.concat([dev, tv]) if len(tv) else dev
+    cal = metrics.Calibrator.fit(cs.score.values, cs.label.values)
+    _, thr_raw = metrics.eer(cs.score.values, cs.label.values)
+    thr = float(cal.prob(thr_raw))  # chosen threshold (EER point on the calibration set), probability space
+    cd = cal.to_dict()
+    if len(tv):
+        cd["method"] = "platt_balanced_on_dev_plus_tts_val"
+    R = {"model": model, "calibration": cd, "threshold_prob": thr, "dev": block(dev, cal, thr)}
+    if len(tv):
+        R["tts_val"] = block(pd.concat([dev[dev.label == 0], tv]), cal, thr)
     ev_b = ev[ev.label == 0]
     if len(ev):
         R["eval_all"] = block(ev, cal, thr)

@@ -98,6 +98,15 @@ def main():
     UH = json.loads((RD / "urdu_heldout_before.json").read_text()) if (RD / "urdu_heldout_before.json").exists() else {}
     AB = pd.read_csv(RD / "ablation.csv") if (RD / "ablation.csv").exists() else pd.DataFrame()
     CH = json.loads((RD / "channel_calibration.json").read_text()) if (RD / "channel_calibration.json").exists() else {}
+    MT = json.loads((RD / "modern_tts_eval.json").read_text()) if (RD / "modern_tts_eval.json").exists() else {}
+    mtd = pd.DataFrame(MT.get("rows", []))
+
+    def mt_rate(prefix, v=None, col="flagged"):
+        if mtd.empty:
+            return None
+        v = v or res["model_version"]
+        d = mtd[mtd.group.str.startswith(prefix) & (mtd.version == v)]
+        return float((d[col] * d.n).sum() / max(1, d.n.sum())) if len(d) else None
     M = res["models"]
     models = [m for m in ["lfcc_rf", "aasist", "xlsr"] if m in M]
     dep = res.get("deployed", {})
@@ -204,7 +213,10 @@ def main():
              f"or voice-conversion (VC) synthesis, and evaluate it as a security control rather than a classifier alone. Three models of increasing capacity "
              f"(LFCC + Random Forest, AASIST, XLS-R + AASIST) are trained on ASVspoof 5 plus 6 Urdu speakers and tested on 16 attacks never seen in training, including adversarial attacks, "
              f"on phone and messaging codecs, and on Urdu speech from the LUMS Urdu deepfake set. The deployed model ({NICE[best]}, selected on dev) reaches an EER of "
-             f"{pct(e_best.get('eer'))} on the English eval subset. {sent_urdu()} Results feed a three-band response procedure (hold and verify, human review, proceed with care) "
+             f"{pct(e_best.get('eer'))} on the English eval subset. {sent_urdu()} "
+             + (f"Version 0.3 adds speech from five current TTS engines; on whole files from two engines never used in training (Google TTS, Kokoro-82M) it flags "
+                f"{pct(mt_rate('unseen'))} as synthetic, against {pct(mt_rate('unseen', 'pehchaan-voice-0.2'))} for v0.2. " if mt_rate('unseen') is not None else "")
+             + f"Results feed a three-band response procedure (hold and verify, human review, proceed with care) "
              f"with a hashed evidence report, served through a FastAPI endpoint and an MCP tool.</p>")
 
     H.append("<h2>1. Introduction: problem definition and threat model</h2>")
@@ -292,7 +304,9 @@ def main():
              "The XLS-R front end was <b>frozen</b> (only the layer weights and back end were trained) to fit 8 GB of GPU memory. " if xl.get("freeze_frontend", True) else "") +
              "Each run has a wall-clock budget; the stop reason of every run is in the experiment log. Scores are calibrated with Platt scaling fitted on dev "
              "(balanced class weights, so the output is the probability of synthetic speech at equal priors), and the decision threshold is the dev EER point. "
-             "A recording's score is its highest 4-second segment score.</p>")
+             "A recording's score is its highest 4-second segment score. "
+             + ("Version 0.3 continues training from v0.2's weights with the modern TTS clips added; checkpoint selection and calibration use dev plus a validation tenth "
+                "of those clips (Section V-L)." if mt_rate('unseen') is not None else "") + "</p>")
     if len(log):
         rows = []
         for _, r in log.iterrows():
@@ -403,6 +417,46 @@ def main():
                  "operating threshold with one global calibration and with per-channel calibration.</p>"
                  + table(["Codec", "n", "Routed as phone", "FPR global", "FPR per-channel", "FNR global", "FNR per-channel"], rows, "small"))
 
+    if MT.get("rows"):
+        mt = pd.DataFrame(MT["rows"])
+        vers = list(dict.fromkeys(mt.version))
+        tts = man[man.dataset == "modern_tts"] if "dataset" in man else man.iloc[:0]
+        gen_rows = []
+        for g, sub in tts.groupby("generator"):
+            n_tr = int(sub[sub.cache != "tts_test"].file.nunique())
+            gen_rows.append([esc(g), sub.speaker.nunique(), n_tr, int((sub.cache == "tts_test").sum()),
+                             "never (held out)" if g in ("gtts", "kokoro") else "yes, test voices and texts held out"])
+        rows = []
+        for gname, sub in mt.groupby("group", sort=False):
+            r = [esc(gname), int(sub.n.iloc[0])]
+            for v in vers:
+                x = sub[sub.version == v].iloc[0]
+                r.append(f"{pct(x.flagged)} ({pct(x.flagged_ci_low)}–{pct(x.flagged_ci_high)})")
+            x = sub[sub.version == vers[-1]].iloc[0]
+            r.append(pct(x.flagged_or_inconclusive))
+            rows.append(r)
+        def rate(prefix, v, col="flagged"):
+            d = mt[mt.group.str.startswith(prefix) & (mt.version == v)]
+            return float((d[col] * d.n).sum() / max(1, d.n.sum())) if len(d) else None
+        H.append("<h3>5.12 Modern TTS engines (v0.3)</h3><p>A manual check of v0.2 found a gap the benchmarks did not show: a clip from Google Translate's English voice "
+                 "scored 0.007 (no signs detected). ASVspoof 5 and LUMS Urdu were built with research systems up to 2023, so we generated speech from current engines: "
+                 "Microsoft Azure neural voices (via edge-tts), Piper (VITS), Meta MMS-TTS (VITS), Google Translate TTS and Kokoro-82M (StyleTTS 2, 2025), in English, Urdu and Hindi, "
+                 "reading Wikipedia text and scam-call scripts. Splits were fixed before synthesis: a fifth of the texts and about a quarter of each trained engine's voices are test-only, "
+                 "and two engines (Google TTS and Kokoro) are never used in training. Version 0.3 continues training v0.2's XLS-R + AASIST on the old data plus up to three "
+                 "4-second windows per new clip (start, middle, end), with the same augmentation; checkpoint selection and calibration use dev plus a validation tenth of the new training clips.</p>"
+                 + table(["Engine", "Voices", "Training files", "Test files", "Used in training"], gen_rows, "small")
+                 + "<p>Every test file is scored the way the API scores an upload (4 s windows, 2 s hop, highest window), by both versions. "
+                   "\"Flagged\" is a score of at least 0.7 (signs consistent with AI generation); for real speech it is a false alarm.</p>"
+                 + table(["Test set", "Files"] + [f"Flagged, {esc(v.replace('pehchaan-voice-', 'v'))} (95% CI)" for v in vers] + [f"Flagged or inconclusive, {esc(vers[-1].replace('pehchaan-voice-', 'v'))}"], rows, "small"))
+        if len(vers) > 1:
+            a, b = vers[0], vers[-1]
+            H.append(f"<p><b>Reading the table.</b> On engines never seen in training, v0.3 flags {pct(rate('unseen', b))} of files against {pct(rate('unseen', a))} for v0.2; "
+                     f"on unseen voices of the trained engines, {pct(rate('seen', b))} against {pct(rate('seen', a))}. "
+                     f"File-level false alarms on real English speech rise from {pct(rate('real: ASVspoof', a))} to {pct(rate('real: ASVspoof', b))}, "
+                     f"while on real Urdu speech they fall from {pct(rate('real: Urdu', a))} to {pct(rate('real: Urdu', b))}. "
+                     "Held-out engines are the honest test of generalisation: gains on trained engines partly reflect having seen those engines. "
+                     "Commercial voice-cloning services (for example ElevenLabs) could not be tested without an account and remain the main open risk.</p>")
+
     u_b, e_b = rB.get("urdu_all", {}), rB.get("eval_all", {})
     u0 = UH.get("baseline v0.1")
     base_u, base_e = 0.50, 0.29
@@ -485,13 +539,18 @@ def main():
     H.append("<p><b>Limitations.</b> (i) Training uses one of the five ASVspoof 5 training archives (about a fifth of the training set), limited by download bandwidth; "
              "(ii) each run has a wall-clock budget, and only the top 4 of XLS-R's 24 layers are fine-tuned; "
              "(iii) the Urdu set has 17 speakers (6 used for training, 11 for testing) and only two generators, and contains some duplicate files; (iv) replay and partial fakes are out of scope; "
-             "(v) the consented WhatsApp round-trip test and Swagger screenshots are pending; (vi) LUMS Urdu is non-commercial, so a commercial version must re-source Urdu data.</p>")
+             "(v) the consented WhatsApp round-trip test and Swagger screenshots are pending; (vi) LUMS Urdu is non-commercial, so a commercial version must re-source Urdu data"
+             + ("; (vii) v0.3 buys coverage of modern engines with some benchmark accuracy: its ASVspoof 5 eval EER and false-alarm rate on real speech are higher than v0.2's (Section V-A), "
+                "and commercial voice-cloning services such as ElevenLabs were not tested" if mt_rate('unseen') is not None else "") + ".</p>")
 
     H.append("<h2>9. Conclusion and next steps</h2>")
     H.append(f"<p>We built a working, versioned voice-screening component (<code>{esc(res['model_version'])}</code>) with one shared preprocessing path, three models, "
              "a full evaluation on unseen attacks, codecs, adversarial attacks and Urdu, and a security response that turns scores into actions and evidence. "
              "Version 0.2 fine-tunes the top XLS-R layers, trains on 4.5 times more data and on 6 Urdu speakers, and adds per-channel calibration for phone audio (Sections V-J and V-K). "
-             "Next: train on all five ASVspoof 5 training archives and fine-tune more of XLS-R; replace LUMS Urdu with consented, licensed Urdu speech; run the consented WhatsApp round-trip test; "
+             + (f"Version 0.3 adds five current TTS engines and lifts detection on engines it never trained on from "
+                f"{pct(mt_rate('unseen', 'pehchaan-voice-0.2'))} to {pct(mt_rate('unseen'))} of files (Section V-L). " if mt_rate('unseen') is not None else "")
+             + "Next: add consented real speech from phones and microphones to bring false alarms back down; test commercial cloning services; "
+             "train on all five ASVspoof 5 training archives and fine-tune more of XLS-R; replace LUMS Urdu with consented, licensed Urdu speech; run the consented WhatsApp round-trip test; "
              "live enrolment for speaker matching; streaming scoring during calls; and merging with the face module under one Pehchaan API with C2PA checks and CEREBRO integration.</p>")
 
     H.append("<h2>References</h2><ol style='font-size:9.5pt'>"

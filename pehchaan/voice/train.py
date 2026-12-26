@@ -63,11 +63,29 @@ def train_arrays(man: pd.DataFrame):
         arrays.append(data.load_cache("urdu_train")); ys.append(yu)
         if aug and (cache / "urdu_train_aug.npy").exists():
             arrays.append(np.load(cache / "urdu_train_aug.npy", mmap_mode="r")); ys.append(yu)
+    # modern TTS engines (scripts/make_modern_tts.py + add_modern_tts.py), repeated tts_repeat times
+    tt = man[man.cache == "tts_train"].sort_values("cache_index")
+    if config.load().subset.get("modern_tts") and len(tt):
+        yt = tt.label.to_numpy()
+        for _ in range(int(config.load().subset.get("tts_repeat", 1))):
+            arrays.append(data.load_cache("tts_train")); ys.append(yt)
+            if aug and (cache / "tts_train_aug.npy").exists():
+                arrays.append(np.load(cache / "tts_train_aug.npy", mmap_mode="r")); ys.append(yt)
     return arrays, np.concatenate(ys)
 
 
+def selection_set(man: pd.DataFrame):
+    """Checkpoint selection data: dev, plus the modern TTS validation clips (fakes) when present."""
+    dev = man[man.cache == "dev"].sort_values("cache_index")
+    X, y = [np.asarray(data.load_cache("dev"))], [dev.label.values]
+    tv = man[man.cache == "tts_val"].sort_values("cache_index")
+    if config.load().subset.get("modern_tts") and len(tv):
+        X.append(np.asarray(data.load_cache("tts_val"))); y.append(tv.label.values)
+    return np.concatenate(X), np.concatenate(y)
+
+
 def caches_to_score(man: pd.DataFrame) -> list[str]:
-    return [c for c in ["dev", "eval", "urdu_test"] if (man.cache == c).any()]
+    return [c for c in ["dev", "eval", "urdu_test", "tts_val"] if (man.cache == c).any()]
 
 
 # --------------------------------------------------------------------------- LFCC + RF
@@ -123,7 +141,12 @@ def run_neural(name: str, man: pd.DataFrame, max_minutes: float | None = None):
     c = cfg.models[name]
     seed_all(cfg.seed)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    model = build(name).to(device)
+    model = build(name)
+    if c.get("init_from"):  # continue from an earlier version's weights (e.g. v0.3 starts from v0.2)
+        init = Path(config.path("models")) / c["init_from"]
+        model.load_state_dict(torch.load(init, map_location="cpu", weights_only=True))
+        print(f"[{name}] initialised from {init}")
+    model = model.to(device)
     arrays, y = train_arrays(man)
     idx = [(a, i) for a, A in enumerate(arrays) for i in range(len(A))]
     pos_w = torch.tensor([(y == 0).sum() / max(1, (y == 1).sum())], device=device, dtype=torch.float32)
@@ -137,8 +160,7 @@ def run_neural(name: str, man: pd.DataFrame, max_minutes: float | None = None):
         groups = [{"params": params, "lr": c["lr"]}]
     opt = torch.optim.Adam(groups, weight_decay=c["weight_decay"])
     scaler = torch.amp.GradScaler("cuda", enabled=device.type == "cuda")
-    dev = man[man.cache == "dev"].sort_values("cache_index")
-    Xdev, ydev = data.load_cache("dev"), dev.label.values
+    Xsel, ysel = selection_set(man)
     best, bad, ep, t0 = 1.0, 0, 0, time.time()
     budget = (max_minutes or c.get("max_minutes") or 1e9) * 60
     rng = np.random.default_rng(cfg.seed)
@@ -163,9 +185,8 @@ def run_neural(name: str, man: pd.DataFrame, max_minutes: float | None = None):
             tot += float(loss); nb += 1
             if time.time() - t0 > budget:
                 break
-        sdev = predict(model, Xdev, device)
-        e, _ = metrics.eer(sdev, ydev)
-        print(f"[{name}] epoch {ep} loss {tot / max(1, nb):.4f} dev EER {e:.4f}")
+        e, _ = metrics.eer(predict(model, Xsel, device), ysel)
+        print(f"[{name}] epoch {ep} loss {tot / max(1, nb):.4f} selection EER {e:.4f}")
         if e < best:
             best, bad = e, 0
             torch.save(model.state_dict(), model_dir(name) / "model.pt")
@@ -181,6 +202,8 @@ def run_neural(name: str, man: pd.DataFrame, max_minutes: float | None = None):
         sub = man[man.cache == cc].sort_values("cache_index")
         s = predict(model, data.load_cache(cc), device)
         pd.DataFrame({"sha256": sub.sha256.values, "score": s}).to_csv(score_dir() / f"{name}_{cc}.csv", index=False)
+    dev = man[man.cache == "dev"].sort_values("cache_index")
+    ydev = dev.label.values
     sdev = pd.read_csv(score_dir() / f"{name}_dev.csv").score.values
     e, thr = metrics.eer(sdev, ydev)
     f1 = metrics.at_threshold(sdev, ydev, thr)["f1"]

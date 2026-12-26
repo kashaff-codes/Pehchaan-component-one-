@@ -1,5 +1,5 @@
 # Hugging Face Space (Docker SDK, free CPU). Self-contained: code, config and the deployed
-# pehchaan-voice-0.2 weights are copied in; nothing is mounted. Built by scripts/deploy_space.py.
+# pehchaan-voice-0.3 weights are copied in; nothing is mounted. Built by scripts/deploy_space.py.
 FROM python:3.11-slim
 
 RUN pip install --no-cache-dir torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu && \

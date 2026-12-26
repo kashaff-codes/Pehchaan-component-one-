@@ -5,9 +5,9 @@
     "xlsr"
   ],
   "weights": {
-    "lfcc_rf": 1.0595,
-    "aasist": -0.1734,
-    "xlsr": 3.0846
+    "lfcc_rf": 0.8258,
+    "aasist": -0.3497,
+    "xlsr": 1.8786
   },
-  "bias": 12.2309
+  "bias": 5.4504
 }
