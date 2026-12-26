@@ -58,10 +58,13 @@
   recBtn.addEventListener('click', async () => {
     if (rec && rec.state === 'recording') { rec.stop(); return; }
     let stream;
-    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    try { stream = await navigator.mediaDevices.getUserMedia({
+      // raw microphone audio: the browser's noise suppression, echo cancellation and auto-gain rewrite the signal the detector reads
+      audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 },
+    }); }
     catch { say('Microphone access was refused. Allow it in the browser, or upload a file instead.', true); return; }
     chunks = [];
-    rec = new MediaRecorder(stream);
+    rec = new MediaRecorder(stream, MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? { mimeType: 'audio/webm;codecs=opus', audioBitsPerSecond: 128000 } : undefined);
     rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
     rec.onstop = async () => {
       stream.getTracks().forEach((t) => t.stop());
